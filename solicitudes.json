@@ -1211,5 +1211,95 @@
       "to": "573217805821"
     },
     "actualizado": "2026-11-26T17:31:28.002Z"
+  },
+  {
+    "id": "SOL-1795915117107-he6z1",
+    "estado": "pendiente",
+    "creado": "2026-11-29T01:18:37.107Z",
+    "cliente": {
+      "nombre": "Juan Pablo Lopez muñoz",
+      "tipo_documento": "13",
+      "documento": "71294655",
+      "email": "juanpalm2023@outlook.com",
+      "celular": "3014202209",
+      "ciudad": "Medellín",
+      "direccion": "Cra 45 N 1-59 apartamento 410 torres del futuro",
+      "observaciones": ""
+    },
+    "productos": [
+      {
+        "sku": "BBO",
+        "nombre": "Blend Bourbon",
+        "presentacion": "100g",
+        "molienda": "grano",
+        "cantidad": 2,
+        "precio": 26000
+      },
+      {
+        "sku": "CHLA",
+        "nombre": "Chiroso Lavado",
+        "presentacion": "100g",
+        "molienda": "grano",
+        "cantidad": 1,
+        "precio": 20000
+      },
+      {
+        "sku": "BHO120",
+        "nombre": "Honey 120 Horas",
+        "presentacion": "100g",
+        "molienda": "grano",
+        "cantidad": 1,
+        "precio": 20000
+      },
+      {
+        "sku": "CMA",
+        "nombre": "Maracuyá",
+        "presentacion": "100g",
+        "molienda": "grano",
+        "cantidad": 1,
+        "precio": 23000
+      },
+      {
+        "sku": "BRO",
+        "nombre": "Bourbon Rosado",
+        "presentacion": "100g",
+        "molienda": "grano",
+        "cantidad": 1,
+        "precio": 38000
+      },
+      {
+        "sku": "PANA",
+        "nombre": "Papayo Natural",
+        "presentacion": "100g",
+        "molienda": "grano",
+        "cantidad": 1,
+        "precio": 38000
+      },
+      {
+        "sku": "BSIN",
+        "nombre": "Bourbon Sidra",
+        "presentacion": "100g",
+        "molienda": "grano",
+        "cantidad": 2,
+        "precio": 38000
+      }
+    ],
+    "total_estimado": 267000,
+    "siigo_customer_found": false,
+    "siigo_customer_id": "",
+    "envio": {
+      "registered_address": "Cra 45 N 1-59 apartamento 410 torres del futuro",
+      "shipping_address_same_as_registered": true,
+      "shipping_address": "Cra 45 N 1-59 apartamento 410 torres del futuro",
+      "customer_overrode_address": false,
+      "shipping_method": "Envío nacional por transportadora",
+      "shipping_base_cost": 18000,
+      "shipping_cost": 0,
+      "free_shipping": true,
+      "shipping_departamento": "Antioquia",
+      "shipping_ciudad": "Medellín",
+      "cod_dpto_envio": "05",
+      "cod_ciudad_envio": "05001"
+    }
   }
 ]
