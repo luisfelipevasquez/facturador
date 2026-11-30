@@ -1214,7 +1214,7 @@
   },
   {
     "id": "SOL-1795915117107-he6z1",
-    "estado": "pendiente",
+    "estado": "revisado",
     "creado": "2026-11-29T01:18:37.107Z",
     "cliente": {
       "nombre": "Juan Pablo Lopez muñoz",
@@ -1306,7 +1306,8 @@
       "status": "sent",
       "wamid": "wamid.HBgMNTczMDE0MjAyMjA5FQIAERgSNDc5RDExMTU5MTAzMTY2RDgzAA==",
       "to": "573014202209"
-    }
+    },
+    "actualizado": "2026-11-30T23:43:14.329Z"
   },
   {
     "id": "SOL-1796075844338-9wp2q",
