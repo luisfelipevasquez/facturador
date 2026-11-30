@@ -17229,5 +17229,30 @@
         "molienda": "molido medio"
       }
     ]
+  },
+  {
+    "consecutivo": 3205,
+    "fecha": "2026-11-30",
+    "tercero": "Miguel Angel Noreña Calle",
+    "identificacion": "1020102755",
+    "productos": "RLAA 500g x500, SURU 250g x250",
+    "domicilio": "Local Mensajero",
+    "total": 148000,
+    "forma_pago": "T. Débito",
+    "status": "En proceso",
+    "client_type": "Antiguo",
+    "recoge": "No",
+    "items_molienda": [
+      {
+        "sku": "RLAA",
+        "presentacion": "500g",
+        "molienda": "grano"
+      },
+      {
+        "sku": "SURU",
+        "presentacion": "250g",
+        "molienda": "grano"
+      }
+    ]
   }
 ]
