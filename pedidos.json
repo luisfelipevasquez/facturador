@@ -17359,5 +17359,55 @@
         "molienda": "grano"
       }
     ]
+  },
+  {
+    "consecutivo": 3208,
+    "fecha": "2026-11-30",
+    "tercero": "Juan Pablo Lopez muñoz",
+    "identificacion": "71294655",
+    "productos": "BBO 100g x200, CHLA 100g x100, BHO120 100g x100, CMA 100g x100, BRO 100g x100, PANA 100g x100, BSIN 100g x200",
+    "domicilio": "",
+    "total": 269000,
+    "forma_pago": "T. Débito",
+    "status": "En proceso",
+    "client_type": "Nuevo",
+    "recoge": "No",
+    "items_molienda": [
+      {
+        "sku": "BBO",
+        "presentacion": "100g",
+        "molienda": "grano"
+      },
+      {
+        "sku": "CHLA",
+        "presentacion": "100g",
+        "molienda": "grano"
+      },
+      {
+        "sku": "BHO120",
+        "presentacion": "100g",
+        "molienda": "grano"
+      },
+      {
+        "sku": "CMA",
+        "presentacion": "100g",
+        "molienda": "grano"
+      },
+      {
+        "sku": "BRO",
+        "presentacion": "100g",
+        "molienda": "grano"
+      },
+      {
+        "sku": "PANA",
+        "presentacion": "100g",
+        "molienda": "grano"
+      },
+      {
+        "sku": "BSIN",
+        "presentacion": "100g",
+        "molienda": "grano"
+      }
+    ]
   }
 ]
