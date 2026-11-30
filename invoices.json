@@ -35358,7 +35358,12 @@
       "codigo": 3,
       "valor": 99000
     },
-    "observaciones": ""
+    "observaciones": "",
+    "siigoId": "da378717-99d1-4132-b75e-3afb404ddc09",
+    "siigoNumber": "FV-2-3180",
+    "cufe": null,
+    "siigoStatus": "Sincronizado",
+    "siigoSyncedAt": "2026-11-30T07:33:55.161Z"
   },
   {
     "consecutivo": 3177,
@@ -35444,7 +35449,12 @@
       "codigo": 1,
       "valor": 192000
     },
-    "observaciones": ""
+    "observaciones": "",
+    "siigoId": "c7c7d3aa-6e6d-4f03-ad67-db16439d969a",
+    "siigoNumber": "FV-2-3181",
+    "cufe": null,
+    "siigoStatus": "Sincronizado",
+    "siigoSyncedAt": "2026-11-30T07:33:56.697Z"
   },
   {
     "consecutivo": 3178,
@@ -35480,7 +35490,12 @@
       "codigo": 3,
       "valor": 153000
     },
-    "observaciones": ""
+    "observaciones": "",
+    "siigoId": "4392b27f-9d4a-4ef7-becb-ae038351c1f6",
+    "siigoNumber": "FV-2-3182",
+    "cufe": null,
+    "siigoStatus": "Sincronizado",
+    "siigoSyncedAt": "2026-11-30T07:33:57.519Z"
   },
   {
     "consecutivo": 3179,
@@ -35516,7 +35531,12 @@
       "codigo": 3,
       "valor": 70000
     },
-    "observaciones": ""
+    "observaciones": "",
+    "siigoId": "53c2caa2-f861-4c3a-b618-55c6cdbdacc8",
+    "siigoNumber": "FV-2-3183",
+    "cufe": null,
+    "siigoStatus": "Sincronizado",
+    "siigoSyncedAt": "2026-11-30T07:34:54.747Z"
   },
   {
     "consecutivo": 3180,
@@ -35552,7 +35572,12 @@
       "codigo": 3,
       "valor": 178000
     },
-    "observaciones": "Lo lleva Pipe"
+    "observaciones": "Lo lleva Pipe",
+    "siigoId": "f99987b5-c082-44b4-b6db-39c86250772c",
+    "siigoNumber": "FV-2-3184",
+    "cufe": null,
+    "siigoStatus": "Sincronizado",
+    "siigoSyncedAt": "2026-11-30T07:34:55.760Z"
   },
   {
     "consecutivo": 3181,
@@ -35598,6 +35623,11 @@
       "codigo": 3,
       "valor": 90000
     },
-    "observaciones": "Molidos moka"
+    "observaciones": "Molidos moka",
+    "siigoId": "b42f378b-4e38-48d8-a139-320e9c5418e2",
+    "siigoNumber": "FV-2-3185",
+    "cufe": null,
+    "siigoStatus": "Sincronizado",
+    "siigoSyncedAt": "2026-11-30T07:34:56.842Z"
   }
 ]
