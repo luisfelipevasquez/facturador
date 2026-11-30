@@ -1388,6 +1388,12 @@
       "shipping_ciudad": "San Juan del Cesar",
       "cod_dpto_envio": "44",
       "cod_ciudad_envio": "44650"
+    },
+    "wa": {
+      "at": "2026-11-30T21:57:26.791Z",
+      "status": "sent",
+      "wamid": "wamid.HBgMNTczMDE2OTQzODU3FQIAERgSNkQ0RjVGMkQzOTYzM0U4QkIzAA==",
+      "to": "573016943857"
     }
   }
 ]
