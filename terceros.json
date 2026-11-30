@@ -3054,5 +3054,21 @@
     "Teléfono móvil de contacto": "3002701222",
     "Estado": "Activo",
     "siigoId": "0c384266-10e0-4194-ac82-838a30b8936c"
+  },
+  {
+    "Nombre tercero": "Juan Pablo Lopez muñoz",
+    "Tipo de identificación": "13",
+    "Identificación": "71294655",
+    "Dirección": "Cra 45 N 1-59 apartamento 410 torres del futuro",
+    "Ciudad": "Medellín",
+    "Código departamento": "05",
+    "Código ciudad": "05001",
+    "Teléfono.": "3014202209",
+    "Correo electrónico": "juanpalm2023@outlook.com",
+    "Nombres contacto": "Juan Pablo",
+    "Teléfono de oficina contacto": null,
+    "Teléfono móvil de contacto": "3014202209",
+    "Estado": "Activo",
+    "siigoId": "1811c736-c980-4d89-8c88-42952e083cfd"
   }
 ]
