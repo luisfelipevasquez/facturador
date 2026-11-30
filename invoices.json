@@ -34846,7 +34846,8 @@
         "iva_pct": 5,
         "total": 0,
         "descuento_pct": 100,
-        "descuento_valor": 40000
+        "descuento_valor": 40000,
+        "molienda": "grano"
       },
       {
         "sku": "RLAC",
@@ -34858,7 +34859,8 @@
         "iva_pct": 5,
         "total": 0,
         "descuento_pct": 100,
-        "descuento_valor": 55238.09523809524
+        "descuento_valor": 55238.09523809524,
+        "molienda": "grano"
       },
       {
         "sku": "CGA",
@@ -34870,7 +34872,8 @@
         "iva_pct": 5,
         "total": 0,
         "descuento_pct": 100,
-        "descuento_valor": 21904.761904761905
+        "descuento_valor": 21904.761904761905,
+        "molienda": "grano"
       },
       {
         "sku": "DOM",
