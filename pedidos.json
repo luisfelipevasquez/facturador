@@ -17209,5 +17209,25 @@
         "molienda": "molido fino"
       }
     ]
+  },
+  {
+    "consecutivo": 3204,
+    "fecha": "2026-11-30",
+    "tercero": "Arley Esteban Restrepo López",
+    "identificacion": "1152703590",
+    "productos": "MNA 340g x340",
+    "domicilio": "Local Mensajero",
+    "total": 111000.00000000001,
+    "forma_pago": "T. Débito",
+    "status": "En proceso",
+    "client_type": "Antiguo",
+    "recoge": "No",
+    "items_molienda": [
+      {
+        "sku": "MNA",
+        "presentacion": "340g",
+        "molienda": "molido medio"
+      }
+    ]
   }
 ]
