@@ -1307,5 +1307,87 @@
       "wamid": "wamid.HBgMNTczMDE0MjAyMjA5FQIAERgSNDc5RDExMTU5MTAzMTY2RDgzAA==",
       "to": "573014202209"
     }
+  },
+  {
+    "id": "SOL-1796075844338-9wp2q",
+    "estado": "pendiente",
+    "creado": "2026-11-30T21:57:24.338Z",
+    "cliente": {
+      "nombre": "Diana Marcela Sarmiento González",
+      "tipo_documento": "13",
+      "documento": "56079340",
+      "email": "dmarcelasarmiento@outlook.com",
+      "celular": "57 3016943857",
+      "ciudad": "San Juan del Cesar",
+      "direccion": "Carrera 14 N 10 sur 15 barrio San Juan Bautista /Guajira",
+      "observaciones": ""
+    },
+    "productos": [
+      {
+        "sku": "BRO",
+        "nombre": "Bourbon Rosado",
+        "presentacion": "100g",
+        "molienda": "grano",
+        "cantidad": 1,
+        "precio": 38000
+      },
+      {
+        "sku": "CHLA",
+        "nombre": "Chiroso Lavado",
+        "presentacion": "100g",
+        "molienda": "grano",
+        "cantidad": 1,
+        "precio": 20000
+      },
+      {
+        "sku": "RLAC",
+        "nombre": "Regional Lavado Nueces",
+        "presentacion": "500g",
+        "molienda": "grano",
+        "cantidad": 1,
+        "precio": 58000
+      },
+      {
+        "sku": "RLAA",
+        "nombre": "Regional Lavado Frutos Verdes",
+        "presentacion": "250g",
+        "molienda": "grano",
+        "cantidad": 1,
+        "precio": 38000
+      },
+      {
+        "sku": "RLAS",
+        "nombre": "Regional Lavado Frutos Amarillos",
+        "presentacion": "250g",
+        "molienda": "grano",
+        "cantidad": 1,
+        "precio": 38000
+      },
+      {
+        "sku": "RLAS",
+        "nombre": "Regional Lavado Frutos Amarillos",
+        "presentacion": "250g",
+        "molienda": "molido medio",
+        "cantidad": 1,
+        "precio": 38000
+      }
+    ],
+    "total_estimado": 230000,
+    "siigo_customer_found": true,
+    "siigo_customer_id": "c831d379-3bd9-48a0-a4b2-24128438f48c",
+    "envio": {
+      "registered_address": "Carrera 14 N 10 sur 15 barrio San Juan Bautista /Guajira",
+      "shipping_address_same_as_registered": true,
+      "shipping_address": "Carrera 14 N 10 sur 15 barrio San Juan Bautista /Guajira",
+      "customer_overrode_address": false,
+      "shipping_method": "Envío nacional por transportadora",
+      "shipping_base_cost": 18000,
+      "shipping_cost": 0,
+      "free_shipping": true,
+      "shipping_departamento": "La Guajira",
+      "shipping_ciudad": "San Juan del Cesar",
+      "cod_dpto_envio": "44",
+      "cod_ciudad_envio": "44650"
+    }
   }
 ]
