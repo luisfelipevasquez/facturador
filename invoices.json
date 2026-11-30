@@ -35979,5 +35979,91 @@
       "valor": 198011.5
     },
     "observaciones": ""
+  },
+  {
+    "consecutivo": 3208,
+    "tipo_comprobante": 2,
+    "identificacion_tercero": "71294655",
+    "nombre_tercero": "Juan Pablo Lopez muñoz",
+    "fecha_elaboracion": "2026-11-30",
+    "identificacion_vendedor": "901906362",
+    "items": [
+      {
+        "sku": "BBO",
+        "producto": "Blend Bourbon",
+        "presentacion": "100g",
+        "cantidad": 200,
+        "valor_unitario": 247.61904761904762,
+        "iva": 2476.1904761904766,
+        "iva_pct": 5,
+        "total": 52000
+      },
+      {
+        "sku": "CHLA",
+        "producto": "Chiroso Lavado",
+        "presentacion": "100g",
+        "cantidad": 100,
+        "valor_unitario": 209.52380952380952,
+        "iva": 1047.6190476190475,
+        "iva_pct": 5,
+        "total": 21999.999999999996
+      },
+      {
+        "sku": "BHO120",
+        "producto": "Blend Honey 120h",
+        "presentacion": "100g",
+        "cantidad": 100,
+        "valor_unitario": 190.47619047619048,
+        "iva": 952.3809523809525,
+        "iva_pct": 5,
+        "total": 20000.000000000004
+      },
+      {
+        "sku": "CMA",
+        "producto": "Cofermentado Maracuyá",
+        "presentacion": "100g",
+        "cantidad": 100,
+        "valor_unitario": 219.04761904761904,
+        "iva": 1095.2380952380952,
+        "iva_pct": 5,
+        "total": 23000
+      },
+      {
+        "sku": "BRO",
+        "producto": "Bourbon Rosado",
+        "presentacion": "100g",
+        "cantidad": 100,
+        "valor_unitario": 361.90476190476187,
+        "iva": 1809.5238095238092,
+        "iva_pct": 5,
+        "total": 37999.99999999999
+      },
+      {
+        "sku": "PANA",
+        "producto": "Papayo Natural",
+        "presentacion": "100g",
+        "cantidad": 100,
+        "valor_unitario": 361.90476190476187,
+        "iva": 1809.5238095238092,
+        "iva_pct": 5,
+        "total": 37999.99999999999
+      },
+      {
+        "sku": "BSIN",
+        "producto": "Bourbon Sidra",
+        "presentacion": "100g",
+        "cantidad": 200,
+        "valor_unitario": 361.90476190476187,
+        "iva": 3619.0476190476184,
+        "iva_pct": 5,
+        "total": 75999.99999999999
+      }
+    ],
+    "iva_total": 12809.52380952381,
+    "forma_pago": {
+      "codigo": 3,
+      "valor": 269000
+    },
+    "observaciones": ""
   }
 ]
