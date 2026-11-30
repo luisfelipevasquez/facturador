@@ -3038,5 +3038,21 @@
     "Teléfono móvil de contacto": "3182351920",
     "Estado": "Activo",
     "siigoId": "273531b2-0c57-4bb1-ac98-7d5b8e830a28"
+  },
+  {
+    "Nombre tercero": "Tatiana Torres",
+    "Tipo de identificación": "13",
+    "Identificación": "1042769634",
+    "Dirección": "Carrera 39 número 5a-61 Apartamento 606",
+    "Ciudad": "Medellín",
+    "Código departamento": "05",
+    "Código ciudad": "05001",
+    "Teléfono.": "3002701222",
+    "Correo electrónico": "tatitorres1214@gmail.com",
+    "Nombres contacto": "Tatiana",
+    "Teléfono de oficina contacto": null,
+    "Teléfono móvil de contacto": "3002701222",
+    "Estado": "Activo",
+    "siigoId": "0c384266-10e0-4194-ac82-838a30b8936c"
   }
 ]
