@@ -37106,5 +37106,51 @@
       "valor": 121999.99999999999
     },
     "observaciones": ""
+  },
+  {
+    "consecutivo": 3226,
+    "tipo_comprobante": 2,
+    "identificacion_tercero": "1104937239",
+    "nombre_tercero": "Juan Pablo Torres Arias",
+    "fecha_elaboracion": "2026-12-01",
+    "identificacion_vendedor": "901906362",
+    "items": [
+      {
+        "sku": "RLAC",
+        "producto": "Regional Lavado Caicedo",
+        "presentacion": "500g",
+        "cantidad": 500,
+        "valor_unitario": 110.47619047619047,
+        "iva": 2761.904761904762,
+        "iva_pct": 5,
+        "total": 58000
+      },
+      {
+        "sku": "CMA",
+        "producto": "Cofermentado Maracuyá",
+        "presentacion": "100g",
+        "cantidad": 100,
+        "valor_unitario": 219.04761904761904,
+        "iva": 1095.2380952380952,
+        "iva_pct": 5,
+        "total": 23000
+      },
+      {
+        "sku": "DOM",
+        "producto": "Domicilio",
+        "presentacion": "Nacional Transportadora",
+        "cantidad": 1,
+        "valor_unitario": 18000,
+        "iva": 0,
+        "iva_pct": 0,
+        "total": 18000
+      }
+    ],
+    "iva_total": 3857.142857142857,
+    "forma_pago": {
+      "codigo": 3,
+      "valor": 99000
+    },
+    "observaciones": ""
   }
 ]
