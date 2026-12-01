@@ -3070,5 +3070,21 @@
     "Teléfono móvil de contacto": "3014202209",
     "Estado": "Activo",
     "siigoId": "1811c736-c980-4d89-8c88-42952e083cfd"
+  },
+  {
+    "Nombre tercero": "Valentina Henao Arango",
+    "Tipo de identificación": "13",
+    "Identificación": "1035440926",
+    "Dirección": "Diag 115A #70f-35 Apto 509 Flores Bilbao Santa Rosa Bogota",
+    "Ciudad": "Bogotá D.C.",
+    "Código departamento": "11",
+    "Código ciudad": "11001",
+    "Teléfono.": "3137811096",
+    "Correo electrónico": "valentinahenao487@gmail.com",
+    "Nombres contacto": "Valentina",
+    "Teléfono de oficina contacto": null,
+    "Teléfono móvil de contacto": "3137811096",
+    "Estado": "Activo",
+    "siigoId": "05bc8bee-7ef4-443e-972c-fd04278227d7"
   }
 ]
