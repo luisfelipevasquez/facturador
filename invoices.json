@@ -37060,5 +37060,51 @@
       "valor": 130000
     },
     "observaciones": ""
+  },
+  {
+    "consecutivo": 3225,
+    "tipo_comprobante": 2,
+    "identificacion_tercero": "1019067984",
+    "nombre_tercero": "Jorge Mario Hernández Aranda",
+    "fecha_elaboracion": "2026-12-01",
+    "identificacion_vendedor": "901906362",
+    "items": [
+      {
+        "sku": "CGA",
+        "producto": "Cofermentado Galleta",
+        "presentacion": "250g",
+        "cantidad": 250,
+        "valor_unitario": 198.09523809523807,
+        "iva": 2476.190476190476,
+        "iva_pct": 5,
+        "total": 51999.99999999999
+      },
+      {
+        "sku": "CGA",
+        "producto": "Cofermentado Galleta",
+        "presentacion": "250g",
+        "cantidad": 250,
+        "valor_unitario": 198.09523809523807,
+        "iva": 2476.190476190476,
+        "iva_pct": 5,
+        "total": 51999.99999999999
+      },
+      {
+        "sku": "DOM",
+        "producto": "Domicilio",
+        "presentacion": "Nacional Transportadora",
+        "cantidad": 1,
+        "valor_unitario": 18000,
+        "iva": 0,
+        "iva_pct": 0,
+        "total": 18000
+      }
+    ],
+    "iva_total": 4952.380952380952,
+    "forma_pago": {
+      "codigo": 3,
+      "valor": 121999.99999999999
+    },
+    "observaciones": ""
   }
 ]
