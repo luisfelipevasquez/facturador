@@ -17769,5 +17769,65 @@
         "molienda": "grano"
       }
     ]
+  },
+  {
+    "consecutivo": 3223,
+    "fecha": "2026-12-01",
+    "tercero": "Emmanuel josue Fernández florez",
+    "identificacion": "1004702527",
+    "productos": "RLAS 100g x100, BNA 100g x100, BHO72 100g x100, CHLA 100g x100, PANA 100g x100, BRO 100g x100, CGA 100g x100, GELA 100g x100, CMA 100g x100, CAMA Sachet x1",
+    "domicilio": "Local Mensajero",
+    "total": 218011.5,
+    "forma_pago": "T. Débito",
+    "status": "En proceso",
+    "client_type": "Nuevo",
+    "recoge": "No",
+    "items_molienda": [
+      {
+        "sku": "RLAS",
+        "presentacion": "100g",
+        "molienda": "molido grueso"
+      },
+      {
+        "sku": "BNA",
+        "presentacion": "100g",
+        "molienda": "molido fino"
+      },
+      {
+        "sku": "BHO72",
+        "presentacion": "100g",
+        "molienda": "molido fino"
+      },
+      {
+        "sku": "CHLA",
+        "presentacion": "100g",
+        "molienda": "molido grueso"
+      },
+      {
+        "sku": "PANA",
+        "presentacion": "100g",
+        "molienda": "molido fino"
+      },
+      {
+        "sku": "BRO",
+        "presentacion": "100g",
+        "molienda": "molido grueso"
+      },
+      {
+        "sku": "CGA",
+        "presentacion": "100g",
+        "molienda": "molido fino"
+      },
+      {
+        "sku": "GELA",
+        "presentacion": "100g",
+        "molienda": "molido grueso"
+      },
+      {
+        "sku": "CMA",
+        "presentacion": "100g",
+        "molienda": "molido grueso"
+      }
+    ]
   }
 ]
