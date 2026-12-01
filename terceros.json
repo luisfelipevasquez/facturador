@@ -3086,5 +3086,21 @@
     "Teléfono móvil de contacto": "3137811096",
     "Estado": "Activo",
     "siigoId": "05bc8bee-7ef4-443e-972c-fd04278227d7"
+  },
+  {
+    "Nombre tercero": "Johanna Gaitan",
+    "Tipo de identificación": "13",
+    "Identificación": "52258925",
+    "Dirección": "Calle 97 #70c-69 TO7 Portal de Pontevedra I Apto1202",
+    "Ciudad": "Bogotá D.C.",
+    "Código departamento": "11",
+    "Código ciudad": "11001",
+    "Teléfono.": "3103229265",
+    "Correo electrónico": "jgaitanlopez@gmail.com",
+    "Nombres contacto": "Johanna",
+    "Teléfono de oficina contacto": null,
+    "Teléfono móvil de contacto": "3103229265",
+    "Estado": "Activo",
+    "siigoId": "ba815a7f-e4b2-4191-a58a-09bcd455e069"
   }
 ]
