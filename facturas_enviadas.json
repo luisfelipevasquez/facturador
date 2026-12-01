@@ -1360,5 +1360,17 @@
     "siigo_id": "7c5cb845-92b5-4a3d-89ab-4cff30db846b",
     "siigo_numero": "FV-2-3200",
     "cufe": ""
+  },
+  {
+    "plataforma": "shopify",
+    "clave": "shopify:7494407651574",
+    "consecutivo": 1113,
+    "pedido": "#1113",
+    "fecha_woo": "2026-11-30",
+    "nombre": "Juan Felipe Parra Barrera",
+    "identificacion": "1020777792",
+    "total": 123000,
+    "estado": "enviando",
+    "reservado_at": "2026-12-01T03:57:31.194Z"
   }
 ]
