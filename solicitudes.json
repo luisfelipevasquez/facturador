@@ -1559,6 +1559,12 @@
       "shipping_ciudad": "Bello",
       "cod_dpto_envio": "05",
       "cod_ciudad_envio": "05088"
+    },
+    "wa": {
+      "at": "2026-12-01T21:32:49.026Z",
+      "status": "sent",
+      "wamid": "wamid.HBgMNTczMTA1MTk0NjM0FQIAERgSREEwODNFNDg4QjU4NUU4QUJBAA==",
+      "to": "573105194634"
     }
   }
 ]
