@@ -1454,5 +1454,55 @@
       "to": "573002701222"
     },
     "actualizado": "2026-11-30T23:43:00.433Z"
+  },
+  {
+    "id": "SOL-1796141974283-1irof",
+    "estado": "pendiente",
+    "creado": "2026-12-01T16:19:34.283Z",
+    "cliente": {
+      "nombre": "Ronald Trujllo Ñungo",
+      "tipo_documento": "13",
+      "documento": "9146562",
+      "email": "info.ronaldtrujillo@gmail.com",
+      "celular": "3202527740",
+      "ciudad": "Bogotá D.C.",
+      "direccion": "Cra. 55 No. 235-11 Torre 12 Apto. 301",
+      "observaciones": ""
+    },
+    "productos": [
+      {
+        "sku": "CMA",
+        "nombre": "Maracuyá",
+        "presentacion": "340g",
+        "molienda": "molido medio",
+        "cantidad": 1,
+        "precio": 68000
+      },
+      {
+        "sku": "DOM",
+        "nombre": "Domicilio",
+        "presentacion": "Envío Nacional",
+        "molienda": "",
+        "cantidad": 1,
+        "precio": 18000
+      }
+    ],
+    "total_estimado": 86000,
+    "siigo_customer_found": false,
+    "siigo_customer_id": "",
+    "envio": {
+      "registered_address": "Cra. 55 No. 235-11 Torre 12 Apto. 301",
+      "shipping_address_same_as_registered": true,
+      "shipping_address": "Cra. 55 No. 235-11 Torre 12 Apto. 301",
+      "customer_overrode_address": false,
+      "shipping_method": "Envío nacional por transportadora",
+      "shipping_base_cost": 18000,
+      "shipping_cost": 18000,
+      "free_shipping": false,
+      "shipping_departamento": "Bogotá D.C.",
+      "shipping_ciudad": "Bogotá D.C.",
+      "cod_dpto_envio": "11",
+      "cod_ciudad_envio": "11001"
+    }
   }
 ]
