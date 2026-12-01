@@ -3118,5 +3118,21 @@
     "Teléfono móvil de contacto": "3158081247",
     "Estado": "Activo",
     "siigoId": "8d6b1177-ffaa-4cc7-ba6e-ae1459d42c32"
+  },
+  {
+    "Nombre tercero": "Jorge Mario Hernández Aranda",
+    "Tipo de identificación": "13",
+    "Identificación": "1019067984",
+    "Dirección": "Cra 5A #127b-44 Ed Macae Apto 305",
+    "Ciudad": "Bogotá D.C.",
+    "Código departamento": "11",
+    "Código ciudad": "11001",
+    "Teléfono.": "3189004180",
+    "Correo electrónico": "Georgehdz07@icloud.com",
+    "Nombres contacto": "Jorge Mario",
+    "Teléfono de oficina contacto": null,
+    "Teléfono móvil de contacto": "3189004180",
+    "Estado": "Activo",
+    "siigoId": "81ecc103-cc16-4c10-a4a8-40d33ca795a1"
   }
 ]
