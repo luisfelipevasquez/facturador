@@ -1503,6 +1503,12 @@
       "shipping_ciudad": "Bogotá D.C.",
       "cod_dpto_envio": "11",
       "cod_ciudad_envio": "11001"
+    },
+    "wa": {
+      "at": "2026-12-01T16:19:37.333Z",
+      "status": "sent",
+      "wamid": "wamid.HBgMNTczMjAyNTI3NzQwFQIAERgSMEEwMkU2OTc0NTcxODc0MTZCAA==",
+      "to": "573202527740"
     }
   }
 ]
