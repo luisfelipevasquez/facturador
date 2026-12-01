@@ -3102,5 +3102,21 @@
     "Teléfono móvil de contacto": "3103229265",
     "Estado": "Activo",
     "siigoId": "ba815a7f-e4b2-4191-a58a-09bcd455e069"
+  },
+  {
+    "Nombre tercero": "Martha Lucia Bedoya",
+    "Tipo de identificación": "13",
+    "Identificación": "66950197",
+    "Dirección": "Av 8Norte #56N-197 TO2 Apto 204 Ed Altomenga",
+    "Ciudad": "Cali",
+    "Código departamento": "76",
+    "Código ciudad": "76001",
+    "Teléfono.": "3158081247",
+    "Correo electrónico": "malubebe36@hotmail.com",
+    "Nombres contacto": "Martha",
+    "Teléfono de oficina contacto": null,
+    "Teléfono móvil de contacto": "3158081247",
+    "Estado": "Activo",
+    "siigoId": "8d6b1177-ffaa-4cc7-ba6e-ae1459d42c32"
   }
 ]
