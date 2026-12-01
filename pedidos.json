@@ -17904,5 +17904,25 @@
         "molienda": "molido grueso"
       }
     ]
+  },
+  {
+    "consecutivo": 3227,
+    "fecha": "2026-12-01",
+    "tercero": "Juan David Gomez Vahos",
+    "identificacion": "1033652482",
+    "productos": "RLAC 500g x500",
+    "domicilio": "Local Mensajero",
+    "total": 72000,
+    "forma_pago": "T. Débito",
+    "status": "En proceso",
+    "client_type": "Antiguo",
+    "recoge": "No",
+    "items_molienda": [
+      {
+        "sku": "RLAC",
+        "presentacion": "500g",
+        "molienda": "grano"
+      }
+    ]
   }
 ]
