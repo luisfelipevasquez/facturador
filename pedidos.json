@@ -17829,5 +17829,30 @@
         "molienda": "molido grueso"
       }
     ]
+  },
+  {
+    "consecutivo": 3224,
+    "fecha": "2026-12-01",
+    "tercero": "Gloria Ines Berrio",
+    "identificacion": "42874385",
+    "productos": "RLAA 500g x500, RLAS 500g x500",
+    "domicilio": "Local Mensajero",
+    "total": 130000,
+    "forma_pago": "T. Débito",
+    "status": "En proceso",
+    "client_type": "Nuevo",
+    "recoge": "No",
+    "items_molienda": [
+      {
+        "sku": "RLAA",
+        "presentacion": "500g",
+        "molienda": "grano"
+      },
+      {
+        "sku": "RLAS",
+        "presentacion": "500g",
+        "molienda": "grano"
+      }
+    ]
   }
 ]
