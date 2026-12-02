@@ -17889,7 +17889,7 @@
     "domicilio": "Nacional Transportadora",
     "total": 99000,
     "forma_pago": "T. Débito",
-    "status": "En proceso",
+    "status": "Completado",
     "client_type": "Antiguo",
     "recoge": "No",
     "items_molienda": [
@@ -17921,46 +17921,6 @@
       {
         "sku": "RLAC",
         "presentacion": "500g",
-        "molienda": "grano"
-      }
-    ]
-  },
-  {
-    "consecutivo": 3228,
-    "fecha": "2026-12-02",
-    "tercero": "Catalina Velasquez Castro",
-    "identificacion": "43265404",
-    "productos": "RLAA 100g x100, BNA 100g x100, BBO 100g x100, CGA 100g x100, CMA 100g x100",
-    "domicilio": "Local Mensajero",
-    "total": 123000,
-    "forma_pago": "Efectivo",
-    "status": "En proceso",
-    "client_type": "Antiguo",
-    "recoge": "No",
-    "items_molienda": [
-      {
-        "sku": "RLAA",
-        "presentacion": "100g",
-        "molienda": "grano"
-      },
-      {
-        "sku": "BNA",
-        "presentacion": "100g",
-        "molienda": "grano"
-      },
-      {
-        "sku": "BBO",
-        "presentacion": "100g",
-        "molienda": "grano"
-      },
-      {
-        "sku": "CGA",
-        "presentacion": "100g",
-        "molienda": "grano"
-      },
-      {
-        "sku": "CMA",
-        "presentacion": "100g",
         "molienda": "grano"
       }
     ]
