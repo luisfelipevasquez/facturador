@@ -17839,7 +17839,7 @@
     "domicilio": "Local Mensajero",
     "total": 130000,
     "forma_pago": "T. Débito",
-    "status": "Completado",
+    "status": "En proceso",
     "client_type": "Nuevo",
     "recoge": "No",
     "items_molienda": [
@@ -17934,7 +17934,7 @@
     "domicilio": "Local Mensajero",
     "total": 123000,
     "forma_pago": "T. Débito",
-    "status": "Completado",
+    "status": "En proceso",
     "client_type": "Antiguo",
     "recoge": "No",
     "items_molienda": [
@@ -17992,6 +17992,31 @@
         "sku": "RLAA",
         "presentacion": "250g",
         "molienda": "molido grueso"
+      }
+    ]
+  },
+  {
+    "consecutivo": 3230,
+    "fecha": "2026-12-02",
+    "tercero": "Laura Barrera Arias",
+    "identificacion": "1033769001",
+    "productos": "RLAC 500g x500, BNA 500g x500",
+    "domicilio": "Local Mensajero",
+    "total": 144000,
+    "forma_pago": "T. Débito",
+    "status": "En proceso",
+    "client_type": "Antiguo",
+    "recoge": "No",
+    "items_molienda": [
+      {
+        "sku": "RLAC",
+        "presentacion": "500g",
+        "molienda": "grano"
+      },
+      {
+        "sku": "BNA",
+        "presentacion": "500g",
+        "molienda": "grano"
       }
     ]
   }
