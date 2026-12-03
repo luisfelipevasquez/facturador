@@ -1399,63 +1399,6 @@
     "actualizado": "2026-12-03T04:29:29.008Z"
   },
   {
-    "id": "SOL-1796081069416-ucq1l",
-    "estado": "completado",
-    "creado": "2026-11-30T23:24:29.416Z",
-    "cliente": {
-      "nombre": "Tatiana Torres",
-      "tipo_documento": "13",
-      "documento": "1042769634",
-      "email": "tatitorres1214@gmail.com",
-      "celular": "3002701222",
-      "ciudad": "Medellín",
-      "direccion": "Carrera 39 número 5a-61 Apartamento 606",
-      "observaciones": ""
-    },
-    "productos": [
-      {
-        "sku": "KIT-NOVENARIO-2026",
-        "nombre": "Novenario 2026",
-        "presentacion": "Kit",
-        "molienda": "grano",
-        "cantidad": 1,
-        "precio": 198000
-      },
-      {
-        "sku": "DOM",
-        "nombre": "Domicilio",
-        "presentacion": "Envío Área Metropolitana",
-        "molienda": "",
-        "cantidad": 1,
-        "precio": 14000
-      }
-    ],
-    "total_estimado": 212000,
-    "siigo_customer_found": false,
-    "siigo_customer_id": "",
-    "envio": {
-      "registered_address": "Carrera 39 número 5a-61 Apartamento 606",
-      "shipping_address_same_as_registered": true,
-      "shipping_address": "Carrera 39 número 5a-61 Apartamento 606",
-      "customer_overrode_address": false,
-      "shipping_method": "Medellín y Área Metropolitana (de Bello a La Estrella)",
-      "shipping_base_cost": 14000,
-      "shipping_cost": 14000,
-      "free_shipping": false,
-      "shipping_departamento": "Antioquia",
-      "shipping_ciudad": "Medellín",
-      "cod_dpto_envio": "05",
-      "cod_ciudad_envio": "05001"
-    },
-    "wa": {
-      "at": "2026-11-30T23:24:31.894Z",
-      "status": "sent",
-      "wamid": "wamid.HBgMNTczMDAyNzAxMjIyFQIAERgSRjdCMjkyNDg1MDYzQkJFM0Y0AA==",
-      "to": "573002701222"
-    },
-    "actualizado": "2026-12-03T03:13:19.947Z"
-  },
-  {
     "id": "SOL-1796141974283-1irof",
     "estado": "pendiente",
     "creado": "2026-12-01T16:19:34.283Z",
