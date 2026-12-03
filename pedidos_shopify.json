@@ -1,5 +1,29 @@
 [
   {
+    "uid": "shopify:7501781958902",
+    "plataforma": "shopify",
+    "order_id": "7501781958902",
+    "consecutivo": "1124",
+    "numero_visible": "#1124",
+    "fecha": "2026-12-02",
+    "creado": "2026-12-03T01:28:42Z",
+    "tercero": "Milena Delgado",
+    "identificacion": "1116270334",
+    "productos": "Novenario 2026 9 × 100 g + chocolates / Grano x1",
+    "domicilio": "Envío por transportadora (durante temporada navideña puede haber demoras en las entregas)",
+    "total": 239000,
+    "forma_pago": "Wompi",
+    "estado_financiero": "PAID",
+    "estado_cumplimiento": "UNFULFILLED",
+    "estado_operativo": "processing",
+    "factura_etiqueta": "",
+    "status": "En proceso",
+    "manual": false,
+    "client_type": null,
+    "observaciones": "",
+    "snapshot_at": "2026-12-03T02:17:02.267Z"
+  },
+  {
     "uid": "shopify:7501131743478",
     "plataforma": "shopify",
     "order_id": "7501131743478",
@@ -21,7 +45,7 @@
     "manual": false,
     "client_type": null,
     "observaciones": "",
-    "snapshot_at": "2026-12-02T21:49:01.229Z"
+    "snapshot_at": "2026-12-03T02:17:02.267Z"
   },
   {
     "uid": "shopify:7500936708342",
@@ -45,7 +69,7 @@
     "manual": false,
     "client_type": null,
     "observaciones": "",
-    "snapshot_at": "2026-12-02T21:49:01.229Z"
+    "snapshot_at": "2026-12-03T02:17:02.267Z"
   },
   {
     "uid": "shopify:7499537940726",
@@ -69,7 +93,7 @@
     "manual": true,
     "client_type": null,
     "observaciones": "",
-    "snapshot_at": "2026-12-03T00:19:10.371Z"
+    "snapshot_at": "2026-12-03T02:17:02.267Z"
   },
   {
     "uid": "shopify:7499377770742",
@@ -93,7 +117,7 @@
     "manual": true,
     "client_type": null,
     "observaciones": "",
-    "snapshot_at": "2026-12-03T00:19:10.371Z"
+    "snapshot_at": "2026-12-03T02:17:02.267Z"
   },
   {
     "uid": "shopify:7498959716598",
@@ -117,7 +141,7 @@
     "manual": true,
     "client_type": "Antiguo",
     "observaciones": "",
-    "snapshot_at": "2026-12-03T00:19:10.371Z"
+    "snapshot_at": "2026-12-03T02:17:02.267Z"
   },
   {
     "uid": "shopify:7497739043062",
@@ -141,7 +165,7 @@
     "manual": true,
     "client_type": null,
     "observaciones": "",
-    "snapshot_at": "2026-12-03T00:19:10.371Z"
+    "snapshot_at": "2026-12-03T02:17:02.267Z"
   },
   {
     "uid": "shopify:7496681357558",
@@ -165,7 +189,7 @@
     "manual": true,
     "client_type": null,
     "observaciones": "",
-    "snapshot_at": "2026-12-03T00:19:10.371Z"
+    "snapshot_at": "2026-12-03T02:17:02.267Z"
   },
   {
     "uid": "shopify:7496135835894",
@@ -189,7 +213,7 @@
     "manual": true,
     "client_type": null,
     "observaciones": "",
-    "snapshot_at": "2026-12-03T00:19:10.371Z"
+    "snapshot_at": "2026-12-03T02:17:02.267Z"
   },
   {
     "uid": "shopify:7496024555766",
@@ -213,7 +237,7 @@
     "manual": true,
     "client_type": null,
     "observaciones": "",
-    "snapshot_at": "2026-12-03T00:19:10.371Z"
+    "snapshot_at": "2026-12-03T02:17:02.267Z"
   },
   {
     "uid": "shopify:7495953252598",
@@ -237,7 +261,7 @@
     "manual": true,
     "client_type": "Antiguo",
     "observaciones": "OJO no son 2 Java sino 1 Java y 1 Gesha. Redime 250g natural 120 grano y lleva nueva tarjeta con 2 stickers y 1 suelto para llenar la vieja",
-    "snapshot_at": "2026-12-03T00:19:10.371Z"
+    "snapshot_at": "2026-12-03T02:17:02.267Z"
   },
   {
     "uid": "shopify:7494407651574",
@@ -261,7 +285,7 @@
     "manual": true,
     "client_type": "Antiguo",
     "observaciones": "",
-    "snapshot_at": "2026-12-03T00:19:10.371Z"
+    "snapshot_at": "2026-12-03T02:17:02.267Z"
   },
   {
     "uid": "shopify:7493810651382",
@@ -285,7 +309,7 @@
     "manual": true,
     "client_type": "Antiguo",
     "observaciones": "",
-    "snapshot_at": "2026-12-03T00:19:10.371Z"
+    "snapshot_at": "2026-12-03T02:17:02.267Z"
   },
   {
     "uid": "shopify:7493635866870",
@@ -309,7 +333,7 @@
     "manual": true,
     "client_type": null,
     "observaciones": "",
-    "snapshot_at": "2026-12-03T00:19:10.371Z"
+    "snapshot_at": "2026-12-03T02:17:02.267Z"
   },
   {
     "uid": "shopify:7493622595830",
@@ -333,7 +357,7 @@
     "manual": true,
     "client_type": "Antiguo",
     "observaciones": "",
-    "snapshot_at": "2026-12-03T00:19:10.371Z"
+    "snapshot_at": "2026-12-03T02:17:02.267Z"
   },
   {
     "uid": "shopify:7488229114102",
@@ -357,7 +381,7 @@
     "manual": true,
     "client_type": null,
     "observaciones": "",
-    "snapshot_at": "2026-12-03T00:19:10.371Z"
+    "snapshot_at": "2026-12-03T02:17:02.267Z"
   },
   {
     "uid": "shopify:7483681308918",
@@ -381,7 +405,7 @@
     "manual": true,
     "client_type": "Antiguo",
     "observaciones": "",
-    "snapshot_at": "2026-12-02T21:49:01.229Z"
+    "snapshot_at": "2026-12-03T02:17:02.267Z"
   },
   {
     "uid": "shopify:7477631418614",
@@ -405,7 +429,7 @@
     "manual": true,
     "client_type": "Antiguo",
     "observaciones": "",
-    "snapshot_at": "2026-12-02T21:49:01.229Z"
+    "snapshot_at": "2026-12-03T02:17:02.267Z"
   },
   {
     "uid": "shopify:7476894662902",
@@ -429,7 +453,7 @@
     "manual": true,
     "client_type": null,
     "observaciones": "",
-    "snapshot_at": "2026-12-02T21:49:01.229Z"
+    "snapshot_at": "2026-12-03T02:17:02.267Z"
   },
   {
     "uid": "shopify:7476885913846",
@@ -453,7 +477,7 @@
     "manual": true,
     "client_type": "Antiguo",
     "observaciones": "",
-    "snapshot_at": "2026-12-02T21:49:01.229Z"
+    "snapshot_at": "2026-12-03T02:17:02.267Z"
   },
   {
     "uid": "shopify:7474415730934",
@@ -477,7 +501,7 @@
     "manual": true,
     "client_type": null,
     "observaciones": "",
-    "snapshot_at": "2026-12-02T21:49:01.229Z"
+    "snapshot_at": "2026-12-03T02:17:02.267Z"
   },
   {
     "uid": "shopify:7472994418934",
@@ -501,7 +525,7 @@
     "manual": true,
     "client_type": "Antiguo",
     "observaciones": "",
-    "snapshot_at": "2026-12-02T21:49:01.229Z"
+    "snapshot_at": "2026-12-03T02:17:02.267Z"
   },
   {
     "uid": "shopify:7472773562614",
@@ -525,7 +549,7 @@
     "manual": true,
     "client_type": null,
     "observaciones": "",
-    "snapshot_at": "2026-12-02T21:49:01.229Z"
+    "snapshot_at": "2026-12-03T02:17:02.267Z"
   },
   {
     "uid": "shopify:7472161161462",
@@ -549,7 +573,7 @@
     "manual": true,
     "client_type": null,
     "observaciones": "",
-    "snapshot_at": "2026-12-02T21:49:01.229Z"
+    "snapshot_at": "2026-12-03T02:17:02.267Z"
   },
   {
     "uid": "shopify:7471861006582",
@@ -573,7 +597,7 @@
     "manual": true,
     "client_type": null,
     "observaciones": "",
-    "snapshot_at": "2026-12-02T21:49:01.229Z"
+    "snapshot_at": "2026-12-03T02:17:02.267Z"
   },
   {
     "uid": "shopify:7469816316150",
@@ -597,7 +621,7 @@
     "manual": true,
     "client_type": "Antiguo",
     "observaciones": "",
-    "snapshot_at": "2026-12-02T21:49:01.229Z"
+    "snapshot_at": "2026-12-03T02:17:02.267Z"
   },
   {
     "uid": "shopify:7468277367030",
@@ -621,7 +645,7 @@
     "manual": true,
     "client_type": null,
     "observaciones": "",
-    "snapshot_at": "2026-12-02T21:49:01.229Z"
+    "snapshot_at": "2026-12-03T02:17:02.268Z"
   },
   {
     "uid": "shopify:7467863113974",
@@ -645,7 +669,7 @@
     "manual": true,
     "client_type": "Antiguo",
     "observaciones": "Enviar todo junto cuando este el novenario. En la misma caja, sin bolsa.",
-    "snapshot_at": "2026-12-02T21:49:01.229Z"
+    "snapshot_at": "2026-12-03T02:17:02.268Z"
   },
   {
     "uid": "shopify:7467132256502",
@@ -669,7 +693,7 @@
     "manual": true,
     "client_type": null,
     "observaciones": "",
-    "snapshot_at": "2026-12-02T21:49:01.229Z"
+    "snapshot_at": "2026-12-03T02:17:02.268Z"
   },
   {
     "uid": "shopify:7465753542902",
@@ -693,7 +717,7 @@
     "manual": true,
     "client_type": "Antiguo",
     "observaciones": "",
-    "snapshot_at": "2026-12-02T21:49:01.229Z"
+    "snapshot_at": "2026-12-03T02:17:02.268Z"
   },
   {
     "uid": "shopify:7462584778998",
@@ -717,7 +741,7 @@
     "manual": true,
     "client_type": null,
     "observaciones": "",
-    "snapshot_at": "2026-12-02T21:49:01.229Z"
+    "snapshot_at": "2026-12-03T02:17:02.268Z"
   },
   {
     "uid": "shopify:7461204590838",
@@ -741,7 +765,7 @@
     "manual": true,
     "client_type": "Antiguo",
     "observaciones": "",
-    "snapshot_at": "2026-12-02T21:49:01.229Z"
+    "snapshot_at": "2026-12-03T02:17:02.268Z"
   },
   {
     "uid": "shopify:7459241689334",
@@ -765,7 +789,7 @@
     "manual": true,
     "client_type": null,
     "observaciones": "",
-    "snapshot_at": "2026-12-02T21:49:01.229Z"
+    "snapshot_at": "2026-12-03T02:17:02.268Z"
   },
   {
     "uid": "shopify:7457643331830",
@@ -789,7 +813,7 @@
     "manual": true,
     "client_type": "Antiguo",
     "observaciones": "",
-    "snapshot_at": "2026-12-02T21:49:01.229Z"
+    "snapshot_at": "2026-12-03T02:17:02.268Z"
   },
   {
     "uid": "shopify:7456982925558",
@@ -813,7 +837,7 @@
     "manual": true,
     "client_type": "Antiguo",
     "observaciones": "Enviar honey 56 100g grano obsequio",
-    "snapshot_at": "2026-12-02T21:49:01.229Z"
+    "snapshot_at": "2026-12-03T02:17:02.268Z"
   },
   {
     "uid": "shopify:7454209278198",
@@ -837,7 +861,7 @@
     "manual": true,
     "client_type": null,
     "observaciones": "",
-    "snapshot_at": "2026-12-02T21:49:01.229Z"
+    "snapshot_at": "2026-12-03T02:17:02.268Z"
   },
   {
     "uid": "shopify:7450477297910",
@@ -861,7 +885,7 @@
     "manual": true,
     "client_type": "Antiguo",
     "observaciones": "",
-    "snapshot_at": "2026-12-02T21:49:01.229Z"
+    "snapshot_at": "2026-12-03T02:17:02.268Z"
   },
   {
     "uid": "shopify:7449747226870",
@@ -885,7 +909,7 @@
     "manual": true,
     "client_type": null,
     "observaciones": "",
-    "snapshot_at": "2026-12-02T21:49:01.229Z"
+    "snapshot_at": "2026-12-03T02:17:02.268Z"
   },
   {
     "uid": "shopify:7449704857846",
@@ -909,7 +933,7 @@
     "manual": true,
     "client_type": null,
     "observaciones": "",
-    "snapshot_at": "2026-12-02T21:49:01.229Z"
+    "snapshot_at": "2026-12-03T02:17:02.268Z"
   },
   {
     "uid": "shopify:7446250946806",
@@ -933,7 +957,7 @@
     "manual": true,
     "client_type": null,
     "observaciones": "",
-    "snapshot_at": "2026-12-02T21:49:01.230Z"
+    "snapshot_at": "2026-12-03T02:17:02.268Z"
   },
   {
     "uid": "shopify:7445778497782",
@@ -957,7 +981,7 @@
     "manual": true,
     "client_type": null,
     "observaciones": "",
-    "snapshot_at": "2026-12-02T21:49:01.230Z"
+    "snapshot_at": "2026-12-03T02:17:02.268Z"
   },
   {
     "uid": "shopify:7442669928694",
@@ -981,7 +1005,7 @@
     "manual": true,
     "client_type": "Antiguo",
     "observaciones": "",
-    "snapshot_at": "2026-12-02T21:49:01.230Z"
+    "snapshot_at": "2026-12-03T02:17:02.268Z"
   },
   {
     "uid": "shopify:7440976609526",
@@ -1005,7 +1029,7 @@
     "manual": true,
     "client_type": null,
     "observaciones": "",
-    "snapshot_at": "2026-12-02T21:49:01.230Z"
+    "snapshot_at": "2026-12-03T02:17:02.268Z"
   },
   {
     "uid": "shopify:7440526901494",
@@ -1029,7 +1053,7 @@
     "manual": true,
     "client_type": "Antiguo",
     "observaciones": "",
-    "snapshot_at": "2026-12-02T21:49:01.230Z"
+    "snapshot_at": "2026-12-03T02:17:02.268Z"
   },
   {
     "uid": "shopify:7438943650038",
@@ -1053,7 +1077,7 @@
     "manual": true,
     "client_type": null,
     "observaciones": "",
-    "snapshot_at": "2026-12-02T21:49:01.230Z"
+    "snapshot_at": "2026-12-03T02:17:02.268Z"
   },
   {
     "uid": "shopify:7437494943990",
@@ -1077,7 +1101,7 @@
     "manual": true,
     "client_type": "Antiguo",
     "observaciones": "",
-    "snapshot_at": "2026-12-02T21:49:01.230Z"
+    "snapshot_at": "2026-12-03T02:17:02.268Z"
   },
   {
     "uid": "shopify:7437449494774",
@@ -1101,7 +1125,7 @@
     "manual": true,
     "client_type": null,
     "observaciones": "",
-    "snapshot_at": "2026-12-02T21:49:01.230Z"
+    "snapshot_at": "2026-12-03T02:17:02.268Z"
   },
   {
     "uid": "shopify:7436125339894",
@@ -1125,7 +1149,7 @@
     "manual": true,
     "client_type": "Antiguo",
     "observaciones": "",
-    "snapshot_at": "2026-12-02T21:49:01.230Z"
+    "snapshot_at": "2026-12-03T02:17:02.268Z"
   },
   {
     "uid": "shopify:7435487576310",
@@ -1149,7 +1173,7 @@
     "manual": true,
     "client_type": null,
     "observaciones": "",
-    "snapshot_at": "2026-12-02T21:49:01.230Z"
+    "snapshot_at": "2026-12-03T02:17:02.268Z"
   },
   {
     "uid": "shopify:7434795942134",
@@ -1173,7 +1197,7 @@
     "manual": true,
     "client_type": "Antiguo",
     "observaciones": "",
-    "snapshot_at": "2026-12-02T21:49:01.230Z"
+    "snapshot_at": "2026-12-03T02:17:02.268Z"
   },
   {
     "uid": "shopify:7434718576886",
@@ -1197,7 +1221,7 @@
     "manual": true,
     "client_type": "Antiguo",
     "observaciones": "",
-    "snapshot_at": "2026-12-02T21:49:01.230Z"
+    "snapshot_at": "2026-12-03T02:17:02.268Z"
   },
   {
     "uid": "shopify:7424605487350",
@@ -1221,7 +1245,7 @@
     "manual": true,
     "client_type": null,
     "observaciones": "",
-    "snapshot_at": "2026-12-02T21:49:01.230Z"
+    "snapshot_at": "2026-12-03T02:17:02.268Z"
   },
   {
     "uid": "shopify:7422795743478",
@@ -1245,7 +1269,7 @@
     "manual": true,
     "client_type": null,
     "observaciones": "",
-    "snapshot_at": "2026-12-02T21:49:01.230Z"
+    "snapshot_at": "2026-12-03T02:17:02.268Z"
   },
   {
     "uid": "shopify:7422567940342",
@@ -1269,7 +1293,7 @@
     "manual": false,
     "client_type": null,
     "observaciones": "",
-    "snapshot_at": "2026-12-02T21:49:01.230Z"
+    "snapshot_at": "2026-12-03T02:17:02.268Z"
   },
   {
     "uid": "shopify:7419117502710",
@@ -1293,7 +1317,7 @@
     "manual": false,
     "client_type": null,
     "observaciones": "",
-    "snapshot_at": "2026-12-02T21:49:01.230Z"
+    "snapshot_at": "2026-12-03T02:17:02.268Z"
   },
   {
     "uid": "shopify:7418663174390",
@@ -1317,7 +1341,7 @@
     "manual": false,
     "client_type": "Antiguo",
     "observaciones": "",
-    "snapshot_at": "2026-12-02T21:49:01.230Z"
+    "snapshot_at": "2026-12-03T02:17:02.268Z"
   },
   {
     "uid": "shopify:7416719212790",
@@ -1341,7 +1365,7 @@
     "manual": true,
     "client_type": null,
     "observaciones": "",
-    "snapshot_at": "2026-12-02T21:49:01.230Z"
+    "snapshot_at": "2026-12-03T02:17:02.268Z"
   },
   {
     "uid": "shopify:7416558387446",
@@ -1365,7 +1389,7 @@
     "manual": true,
     "client_type": null,
     "observaciones": "",
-    "snapshot_at": "2026-12-02T21:49:01.230Z"
+    "snapshot_at": "2026-12-03T02:17:02.268Z"
   },
   {
     "uid": "shopify:7415797809398",
@@ -1389,7 +1413,7 @@
     "manual": true,
     "client_type": "Antiguo",
     "observaciones": "",
-    "snapshot_at": "2026-12-02T21:49:01.230Z"
+    "snapshot_at": "2026-12-03T02:17:02.268Z"
   },
   {
     "uid": "shopify:7412202766582",
