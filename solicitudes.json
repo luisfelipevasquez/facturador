@@ -1456,7 +1456,7 @@
   },
   {
     "id": "SOL-1796160766450-nx3s5",
-    "estado": "pendiente",
+    "estado": "completado",
     "creado": "2026-12-01T21:32:46.450Z",
     "cliente": {
       "nombre": "Juan David Gómez Vahos",
@@ -1508,7 +1508,8 @@
       "status": "sent",
       "wamid": "wamid.HBgMNTczMTA1MTk0NjM0FQIAERgSREEwODNFNDg4QjU4NUU4QUJBAA==",
       "to": "573105194634"
-    }
+    },
+    "actualizado": "2026-12-03T04:34:25.267Z"
   },
   {
     "id": "SOL-1796242254806-6n5n4",
