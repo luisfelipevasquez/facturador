@@ -1385,8 +1385,11 @@
     "nombre": "Nataly García Lamprea",
     "identificacion": "1054372916",
     "total": 102000,
-    "estado": "enviando",
-    "reservado_at": "2026-12-03T04:51:01.179Z"
+    "estado": "enviada",
+    "enviado_at": "2026-12-03T04:51:05.884Z",
+    "siigo_id": "7eed2017-048c-442a-a200-f51f6e43a1f5",
+    "siigo_numero": "FV-2-3222",
+    "cufe": ""
   },
   {
     "plataforma": "shopify",
@@ -1397,7 +1400,10 @@
     "nombre": "Julian López Muñeton",
     "identificacion": "1001501277",
     "total": 225000,
-    "estado": "enviando",
-    "reservado_at": "2026-12-03T04:51:01.179Z"
+    "estado": "enviada",
+    "enviado_at": "2026-12-03T04:51:05.884Z",
+    "siigo_id": "e33eda4b-a7d9-4dd3-bf2b-be3eb71ee529",
+    "siigo_numero": "FV-2-3223",
+    "cufe": ""
   }
 ]
