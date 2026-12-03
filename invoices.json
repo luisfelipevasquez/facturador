@@ -38245,7 +38245,12 @@
       "codigo": 3,
       "valor": 212011.5
     },
-    "observaciones": ""
+    "observaciones": "",
+    "siigoId": "18ffde34-1a02-456d-9d77-af5b8ee0215d",
+    "siigoNumber": "FV-2-3252",
+    "cufe": null,
+    "siigoStatus": "Sincronizado",
+    "siigoSyncedAt": "2026-12-03T06:45:55.174Z"
   },
   {
     "consecutivo": 3238,
@@ -38369,7 +38374,12 @@
       "codigo": 3,
       "valor": 198011.5
     },
-    "observaciones": ""
+    "observaciones": "",
+    "siigoId": "83282308-042d-468f-a230-8b8d7a4e3d4f",
+    "siigoNumber": "FV-2-3253",
+    "cufe": null,
+    "siigoStatus": "Sincronizado",
+    "siigoSyncedAt": "2026-12-03T06:45:57.010Z"
   },
   {
     "consecutivo": 3239,
@@ -38503,7 +38513,12 @@
       "codigo": 3,
       "valor": 216011.5
     },
-    "observaciones": ""
+    "observaciones": "",
+    "siigoId": "ee926f1f-d435-4c18-8be2-f04c2b820740",
+    "siigoNumber": "FV-2-3254",
+    "cufe": null,
+    "siigoStatus": "Sincronizado",
+    "siigoSyncedAt": "2026-12-03T06:45:58.798Z"
   },
   {
     "consecutivo": 3240,
@@ -38637,7 +38652,12 @@
       "codigo": 3,
       "valor": 212011.5
     },
-    "observaciones": ""
+    "observaciones": "",
+    "siigoId": "d4a19d86-193e-467f-8426-1cc055ee272e",
+    "siigoNumber": "FV-2-3255",
+    "cufe": null,
+    "siigoStatus": "Sincronizado",
+    "siigoSyncedAt": "2026-12-03T06:46:00.490Z"
   },
   {
     "consecutivo": 3241,
@@ -38761,7 +38781,12 @@
       "codigo": 3,
       "valor": 198011.5
     },
-    "observaciones": ""
+    "observaciones": "",
+    "siigoId": "f9128a65-9a8e-4bd8-b2da-b6cc53048f8b",
+    "siigoNumber": "FV-2-3256",
+    "cufe": null,
+    "siigoStatus": "Sincronizado",
+    "siigoSyncedAt": "2026-12-03T06:46:02.591Z"
   },
   {
     "consecutivo": 3242,
