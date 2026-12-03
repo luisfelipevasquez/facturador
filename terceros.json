@@ -3198,5 +3198,21 @@
     "Teléfono móvil de contacto": "3113718590",
     "Estado": "Activo",
     "siigoId": "d86bc8d9-0ed4-46cf-9f7c-488843e19a3c"
+  },
+  {
+    "Nombre tercero": "Adrián Cano",
+    "Tipo de identificación": "13",
+    "Identificación": "71376243",
+    "Dirección": "Cra 45 #26-162 Puerta madera Bl 03 Apto 1723",
+    "Ciudad": "Bello",
+    "Código departamento": "05",
+    "Código ciudad": "05088",
+    "Teléfono.": "333 2400647",
+    "Correo electrónico": "Franco1981@gmail.com",
+    "Nombres contacto": "Adrián",
+    "Teléfono de oficina contacto": null,
+    "Teléfono móvil de contacto": "333 2400647",
+    "Estado": "Activo",
+    "siigoId": "b192cb92-0a7e-46f7-be61-bd3410e5138c"
   }
 ]
