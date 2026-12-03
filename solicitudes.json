@@ -1400,7 +1400,7 @@
   },
   {
     "id": "SOL-1796141974283-1irof",
-    "estado": "pendiente",
+    "estado": "completado",
     "creado": "2026-12-01T16:19:34.283Z",
     "cliente": {
       "nombre": "Ronald Trujllo Ñungo",
@@ -1452,7 +1452,8 @@
       "status": "sent",
       "wamid": "wamid.HBgMNTczMjAyNTI3NzQwFQIAERgSMEEwMkU2OTc0NTcxODc0MTZCAA==",
       "to": "573202527740"
-    }
+    },
+    "actualizado": "2026-12-03T04:34:39.056Z"
   },
   {
     "id": "SOL-1796160766450-nx3s5",
