@@ -18607,5 +18607,65 @@
         "molienda": "grano"
       }
     ]
+  },
+  {
+    "consecutivo": 3242,
+    "fecha": "2026-12-02",
+    "tercero": "Nohemy Silva Garces",
+    "identificacion": "30301227",
+    "productos": "RLAS 100g x100, BNA 100g x100, BHO72 100g x100, CHLA 100g x100, PANA 100g x100, GELA 100g x100, BRO 100g x100, CGA 100g x100, CMA 100g x100",
+    "domicilio": "Local Mensajero",
+    "total": 212011.5,
+    "forma_pago": "T. Débito",
+    "status": "En proceso",
+    "client_type": "Nuevo",
+    "recoge": "No",
+    "items_molienda": [
+      {
+        "sku": "RLAS",
+        "presentacion": "100g",
+        "molienda": "molido medio"
+      },
+      {
+        "sku": "BNA",
+        "presentacion": "100g",
+        "molienda": "molido medio"
+      },
+      {
+        "sku": "BHO72",
+        "presentacion": "100g",
+        "molienda": "molido medio"
+      },
+      {
+        "sku": "CHLA",
+        "presentacion": "100g",
+        "molienda": "molido medio"
+      },
+      {
+        "sku": "PANA",
+        "presentacion": "100g",
+        "molienda": "molido medio"
+      },
+      {
+        "sku": "GELA",
+        "presentacion": "100g",
+        "molienda": "molido medio"
+      },
+      {
+        "sku": "BRO",
+        "presentacion": "100g",
+        "molienda": "molido medio"
+      },
+      {
+        "sku": "CGA",
+        "presentacion": "100g",
+        "molienda": "molido medio"
+      },
+      {
+        "sku": "CMA",
+        "presentacion": "100g",
+        "molienda": "molido medio"
+      }
+    ]
   }
 ]
