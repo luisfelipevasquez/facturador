@@ -17,7 +17,8 @@
         "iva_pct": 5,
         "total": 14084.5,
         "descuento_pct": 17.15,
-        "descuento_valor": 2776.666666666666
+        "descuento_valor": 2776.666666666666,
+        "molienda": "grano"
       },
       {
         "sku": "BNA",
@@ -29,7 +30,8 @@
         "iva_pct": 5,
         "total": 16570.000000000004,
         "descuento_pct": 17.15,
-        "descuento_valor": 3266.6666666666665
+        "descuento_valor": 3266.6666666666665,
+        "molienda": "grano"
       },
       {
         "sku": "BHO72",
@@ -41,7 +43,8 @@
         "iva_pct": 5,
         "total": 16570.000000000004,
         "descuento_pct": 17.15,
-        "descuento_valor": 3266.6666666666665
+        "descuento_valor": 3266.6666666666665,
+        "molienda": "grano"
       },
       {
         "sku": "CHLA",
@@ -53,7 +56,8 @@
         "iva_pct": 5,
         "total": 18227,
         "descuento_pct": 17.15,
-        "descuento_valor": 3593.3333333333326
+        "descuento_valor": 3593.3333333333326,
+        "molienda": "grano"
       },
       {
         "sku": "PANA",
@@ -65,7 +69,8 @@
         "iva_pct": 5,
         "total": 31482.999999999996,
         "descuento_pct": 17.15,
-        "descuento_valor": 6206.666666666665
+        "descuento_valor": 6206.666666666665,
+        "molienda": "grano"
       },
       {
         "sku": "GELA",
@@ -77,7 +82,8 @@
         "iva_pct": 5,
         "total": 31482.999999999996,
         "descuento_pct": 17.15,
-        "descuento_valor": 6206.666666666665
+        "descuento_valor": 6206.666666666665,
+        "molienda": "grano"
       },
       {
         "sku": "BRO",
@@ -89,7 +95,8 @@
         "iva_pct": 5,
         "total": 31482.999999999996,
         "descuento_pct": 17.15,
-        "descuento_valor": 6206.666666666665
+        "descuento_valor": 6206.666666666665,
+        "molienda": "grano"
       },
       {
         "sku": "CGA",
@@ -101,7 +108,8 @@
         "iva_pct": 5,
         "total": 19055.5,
         "descuento_pct": 17.15,
-        "descuento_valor": 3756.6666666666665
+        "descuento_valor": 3756.6666666666665,
+        "molienda": "grano"
       },
       {
         "sku": "CMA",
@@ -113,7 +121,8 @@
         "iva_pct": 5,
         "total": 19055.5,
         "descuento_pct": 17.15,
-        "descuento_valor": 3756.6666666666665
+        "descuento_valor": 3756.6666666666665,
+        "molienda": "grano"
       },
       {
         "sku": "RLAC",
@@ -123,7 +132,20 @@
         "valor_unitario": 161.9047619047619,
         "iva": 809.5238095238095,
         "iva_pct": 5,
-        "total": 17000
+        "total": 17000,
+        "molienda": "grano"
+      },
+      {
+        "sku": "DOM",
+        "producto": "Domicilio",
+        "presentacion": "Local Mensajero",
+        "cantidad": 1,
+        "valor_unitario": 14000,
+        "iva": 0,
+        "iva_pct": 0,
+        "total": 0,
+        "descuento_pct": 100,
+        "descuento_valor": 14000
       }
     ],
     "iva_total": 10238.642857142857,
