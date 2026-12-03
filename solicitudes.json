@@ -1584,5 +1584,63 @@
       "to": "573206995398"
     },
     "actualizado": "2026-12-03T04:39:47.390Z"
+  },
+  {
+    "id": "SOL-1796326363426-cefs2",
+    "estado": "pendiente",
+    "creado": "2026-12-03T19:32:43.426Z",
+    "cliente": {
+      "nombre": "Juan Martínez Restrepo",
+      "tipo_documento": "13",
+      "documento": "71277757",
+      "email": "Jemrpo@gmail.com",
+      "celular": "57 3117327372",
+      "ciudad": "Retiro",
+      "direccion": "Parcelación Horizontes Territorio Campestre vía Don Diego La Ceja KM 2 Casa 217 El Retiro, Antioquia 055437 Colombia",
+      "observaciones": ""
+    },
+    "productos": [
+      {
+        "sku": "RLAC",
+        "nombre": "Regional Lavado Nueces",
+        "presentacion": "500g",
+        "molienda": "grano",
+        "cantidad": 1,
+        "precio": 58000
+      },
+      {
+        "sku": "BNA120",
+        "nombre": "Natural 120 horas",
+        "presentacion": "500g",
+        "molienda": "grano",
+        "cantidad": 1,
+        "precio": 72000
+      },
+      {
+        "sku": "SURU",
+        "nombre": "Sudán Rumé",
+        "presentacion": "340g",
+        "molienda": "grano",
+        "cantidad": 1,
+        "precio": 97000
+      }
+    ],
+    "total_estimado": 227000,
+    "siigo_customer_found": true,
+    "siigo_customer_id": "1e8ef182-c2f5-4230-864b-7649e9661ddf",
+    "envio": {
+      "registered_address": "Cra 81b# 07a-40 Urb Villa verde 1 Casa 21",
+      "shipping_address_same_as_registered": true,
+      "shipping_address": "Parcelación Horizontes Territorio Campestre vía Don Diego La Ceja KM 2 Casa 217 El Retiro, Antioquia 055437 Colombia",
+      "customer_overrode_address": true,
+      "shipping_method": "Envío nacional por transportadora",
+      "shipping_base_cost": 18000,
+      "shipping_cost": 0,
+      "free_shipping": true,
+      "shipping_departamento": "Antioquia",
+      "shipping_ciudad": "Retiro",
+      "cod_dpto_envio": "05",
+      "cod_ciudad_envio": "05607"
+    }
   }
 ]
