@@ -39459,31 +39459,5 @@
     "cufe": null,
     "siigoStatus": "Sincronizado",
     "siigoSyncedAt": "2026-12-03T06:57:05.220Z"
-  },
-  {
-    "consecutivo": 3264,
-    "tipo_comprobante": 2,
-    "identificacion_tercero": "1037628291",
-    "nombre_tercero": "Natalia Vélez López",
-    "fecha_elaboracion": "2026-12-03",
-    "identificacion_vendedor": "901906362",
-    "items": [
-      {
-        "sku": "BNA120",
-        "producto": "Blend Natural 120h",
-        "presentacion": "250g",
-        "cantidad": 250,
-        "valor_unitario": 160,
-        "iva": 2000,
-        "iva_pct": 5,
-        "total": 42000
-      }
-    ],
-    "iva_total": 2000,
-    "forma_pago": {
-      "codigo": 3,
-      "valor": 42000
-    },
-    "observaciones": ""
   }
 ]
