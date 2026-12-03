@@ -37028,7 +37028,12 @@
       "codigo": 3,
       "valor": 218011.5
     },
-    "observaciones": "Novenario"
+    "observaciones": "Novenario",
+    "siigoId": "4de3edf1-5e31-4b77-b92d-0e6e8b5466c6",
+    "siigoNumber": "FV-2-3246",
+    "cufe": null,
+    "siigoStatus": "Sincronizado",
+    "siigoSyncedAt": "2026-12-03T06:33:10.660Z"
   },
   {
     "consecutivo": 3224,
