@@ -21,7 +21,7 @@
     "manual": false,
     "client_type": null,
     "observaciones": "",
-    "snapshot_at": "2026-12-03T04:20:23.576Z"
+    "snapshot_at": "2026-12-03T04:41:34.409Z"
   },
   {
     "uid": "shopify:7501781958902",
@@ -45,7 +45,7 @@
     "manual": false,
     "client_type": null,
     "observaciones": "",
-    "snapshot_at": "2026-12-03T04:20:23.576Z"
+    "snapshot_at": "2026-12-03T04:41:34.409Z"
   },
   {
     "uid": "shopify:7501131743478",
@@ -69,7 +69,7 @@
     "manual": false,
     "client_type": null,
     "observaciones": "",
-    "snapshot_at": "2026-12-03T04:20:23.576Z"
+    "snapshot_at": "2026-12-03T04:41:34.409Z"
   },
   {
     "uid": "shopify:7500936708342",
@@ -93,7 +93,7 @@
     "manual": false,
     "client_type": null,
     "observaciones": "",
-    "snapshot_at": "2026-12-03T04:20:23.576Z"
+    "snapshot_at": "2026-12-03T04:41:34.409Z"
   },
   {
     "uid": "shopify:7499537940726",
@@ -117,7 +117,7 @@
     "manual": true,
     "client_type": null,
     "observaciones": "",
-    "snapshot_at": "2026-12-03T04:20:23.576Z"
+    "snapshot_at": "2026-12-03T04:41:34.409Z"
   },
   {
     "uid": "shopify:7499377770742",
@@ -141,7 +141,7 @@
     "manual": true,
     "client_type": null,
     "observaciones": "",
-    "snapshot_at": "2026-12-03T04:20:23.576Z"
+    "snapshot_at": "2026-12-03T04:41:34.409Z"
   },
   {
     "uid": "shopify:7498959716598",
@@ -165,7 +165,7 @@
     "manual": true,
     "client_type": "Antiguo",
     "observaciones": "",
-    "snapshot_at": "2026-12-03T04:20:23.576Z"
+    "snapshot_at": "2026-12-03T04:41:34.409Z"
   },
   {
     "uid": "shopify:7497739043062",
@@ -189,7 +189,7 @@
     "manual": true,
     "client_type": null,
     "observaciones": "",
-    "snapshot_at": "2026-12-03T04:20:23.576Z"
+    "snapshot_at": "2026-12-03T04:41:34.409Z"
   },
   {
     "uid": "shopify:7496681357558",
@@ -213,7 +213,7 @@
     "manual": true,
     "client_type": null,
     "observaciones": "",
-    "snapshot_at": "2026-12-03T04:20:23.576Z"
+    "snapshot_at": "2026-12-03T04:41:34.409Z"
   },
   {
     "uid": "shopify:7496135835894",
@@ -237,7 +237,7 @@
     "manual": true,
     "client_type": null,
     "observaciones": "",
-    "snapshot_at": "2026-12-03T04:20:23.576Z"
+    "snapshot_at": "2026-12-03T04:41:34.409Z"
   },
   {
     "uid": "shopify:7496024555766",
@@ -261,7 +261,7 @@
     "manual": true,
     "client_type": null,
     "observaciones": "",
-    "snapshot_at": "2026-12-03T04:20:23.576Z"
+    "snapshot_at": "2026-12-03T04:41:34.409Z"
   },
   {
     "uid": "shopify:7495953252598",
@@ -278,14 +278,14 @@
     "total": 225000,
     "forma_pago": "Wompi",
     "estado_financiero": "PAID",
-    "estado_cumplimiento": "UNFULFILLED",
-    "estado_operativo": "processing",
+    "estado_cumplimiento": "FULFILLED",
+    "estado_operativo": "completed",
     "factura_etiqueta": "",
     "status": "Completado",
     "manual": true,
     "client_type": "Antiguo",
     "observaciones": "OJO no son 2 Java sino 1 Java y 1 Gesha. Redime 250g natural 120 grano y lleva nueva tarjeta con 2 stickers y 1 suelto para llenar la vieja",
-    "snapshot_at": "2026-12-03T04:20:23.576Z"
+    "snapshot_at": "2026-12-03T04:41:34.409Z"
   },
   {
     "uid": "shopify:7494407651574",
@@ -302,14 +302,14 @@
     "total": 123000,
     "forma_pago": "Wompi",
     "estado_financiero": "PAID",
-    "estado_cumplimiento": "UNFULFILLED",
-    "estado_operativo": "processing",
+    "estado_cumplimiento": "FULFILLED",
+    "estado_operativo": "completed",
     "factura_etiqueta": "",
     "status": "Completado",
     "manual": true,
     "client_type": "Antiguo",
     "observaciones": "",
-    "snapshot_at": "2026-12-03T04:20:23.576Z"
+    "snapshot_at": "2026-12-03T04:41:34.409Z"
   },
   {
     "uid": "shopify:7493810651382",
@@ -333,7 +333,7 @@
     "manual": true,
     "client_type": "Antiguo",
     "observaciones": "",
-    "snapshot_at": "2026-12-03T04:20:23.576Z"
+    "snapshot_at": "2026-12-03T04:41:34.409Z"
   },
   {
     "uid": "shopify:7493635866870",
@@ -350,14 +350,14 @@
     "total": 236000,
     "forma_pago": "Wompi",
     "estado_financiero": "PAID",
-    "estado_cumplimiento": "UNFULFILLED",
-    "estado_operativo": "processing",
+    "estado_cumplimiento": "FULFILLED",
+    "estado_operativo": "completed",
     "factura_etiqueta": "",
     "status": "Completado",
     "manual": true,
     "client_type": null,
     "observaciones": "",
-    "snapshot_at": "2026-12-03T04:20:23.576Z"
+    "snapshot_at": "2026-12-03T04:41:34.409Z"
   },
   {
     "uid": "shopify:7493622595830",
@@ -374,14 +374,14 @@
     "total": 216000,
     "forma_pago": "Wompi",
     "estado_financiero": "PAID",
-    "estado_cumplimiento": "UNFULFILLED",
-    "estado_operativo": "processing",
+    "estado_cumplimiento": "FULFILLED",
+    "estado_operativo": "completed",
     "factura_etiqueta": "",
     "status": "Completado",
     "manual": true,
     "client_type": "Antiguo",
     "observaciones": "",
-    "snapshot_at": "2026-12-03T04:20:23.576Z"
+    "snapshot_at": "2026-12-03T04:41:34.409Z"
   },
   {
     "uid": "shopify:7488229114102",
