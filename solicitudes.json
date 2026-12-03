@@ -1641,6 +1641,12 @@
       "shipping_ciudad": "Retiro",
       "cod_dpto_envio": "05",
       "cod_ciudad_envio": "05607"
+    },
+    "wa": {
+      "at": "2026-12-03T19:32:46.551Z",
+      "status": "sent",
+      "wamid": "wamid.HBgMNTczMTE3MzI3MzcyFQIAERgSNDkxRkMwOEJBNjJDNTM3NDMxAA==",
+      "to": "573117327372"
     }
   }
 ]
