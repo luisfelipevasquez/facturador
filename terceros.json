@@ -3182,5 +3182,21 @@
     "Teléfono móvil de contacto": "3193971597",
     "Estado": "Activo",
     "siigoId": "0637c69d-f79f-426d-8159-0c7e6aa2549d"
+  },
+  {
+    "Nombre tercero": "Aysha Villamizar R",
+    "Tipo de identificación": "13",
+    "Identificación": "1003242679",
+    "Dirección": "Calle 64c # 94c-07 CASA debajo de Urb Atlantida1",
+    "Ciudad": "Medellín",
+    "Código departamento": "05",
+    "Código ciudad": "05001",
+    "Teléfono.": "3113718590",
+    "Correo electrónico": "aysha.1205_villamizarr@hotmail.com",
+    "Nombres contacto": "Aysha",
+    "Teléfono de oficina contacto": null,
+    "Teléfono móvil de contacto": "3113718590",
+    "Estado": "Activo",
+    "siigoId": "d86bc8d9-0ed4-46cf-9f7c-488843e19a3c"
   }
 ]
