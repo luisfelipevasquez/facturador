@@ -1375,5 +1375,29 @@
     "siigo_id": "23346700-e0f2-409a-b6ef-7ae72e39090c",
     "siigo_numero": "FV-2-3212",
     "cufe": ""
+  },
+  {
+    "plataforma": "shopify",
+    "clave": "shopify:7498959716598",
+    "consecutivo": 1119,
+    "pedido": "#1119",
+    "fecha_woo": "2026-12-01",
+    "nombre": "Nataly García Lamprea",
+    "identificacion": "1054372916",
+    "total": 102000,
+    "estado": "enviando",
+    "reservado_at": "2026-12-03T04:51:01.179Z"
+  },
+  {
+    "plataforma": "shopify",
+    "clave": "shopify:7495953252598",
+    "consecutivo": 1114,
+    "pedido": "#1114",
+    "fecha_woo": "2026-11-30",
+    "nombre": "Julian López Muñeton",
+    "identificacion": "1001501277",
+    "total": 225000,
+    "estado": "enviando",
+    "reservado_at": "2026-12-03T04:51:01.179Z"
   }
 ]
