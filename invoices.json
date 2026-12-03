@@ -36709,7 +36709,12 @@
       "codigo": 3,
       "valor": 210000
     },
-    "observaciones": ""
+    "observaciones": "",
+    "siigoId": "ea516325-2199-4546-b06a-e40bd7d41686",
+    "siigoNumber": "FV-2-3236",
+    "cufe": null,
+    "siigoStatus": "Sincronizado",
+    "siigoSyncedAt": "2026-12-03T06:27:56.058Z"
   },
   {
     "consecutivo": 3221,
@@ -36735,7 +36740,12 @@
       "codigo": 3,
       "valor": 76000
     },
-    "observaciones": ""
+    "observaciones": "",
+    "siigoId": "b4f95107-1636-4cf0-bf2d-deee348b3a3e",
+    "siigoNumber": "FV-2-3237",
+    "cufe": null,
+    "siigoStatus": "Sincronizado",
+    "siigoSyncedAt": "2026-12-03T06:27:57.957Z"
   },
   {
     "consecutivo": 3222,
@@ -36869,7 +36879,12 @@
       "codigo": 3,
       "valor": 212011.5
     },
-    "observaciones": ""
+    "observaciones": "",
+    "siigoId": "f96a0395-94ee-4500-8a33-8073d275136a",
+    "siigoNumber": "FV-2-3238",
+    "cufe": null,
+    "siigoStatus": "Sincronizado",
+    "siigoSyncedAt": "2026-12-03T06:27:59.705Z"
   },
   {
     "consecutivo": 3223,
@@ -37059,7 +37074,12 @@
       "codigo": 3,
       "valor": 130000
     },
-    "observaciones": ""
+    "observaciones": "",
+    "siigoId": "5a628e40-7c7e-4b16-8f9b-9fc1b174e9f8",
+    "siigoNumber": "FV-2-3239",
+    "cufe": null,
+    "siigoStatus": "Sincronizado",
+    "siigoSyncedAt": "2026-12-03T06:28:00.709Z"
   },
   {
     "consecutivo": 3225,
@@ -37105,7 +37125,12 @@
       "codigo": 3,
       "valor": 121999.99999999999
     },
-    "observaciones": ""
+    "observaciones": "",
+    "siigoId": "87945732-c5f4-48bf-b29f-702eedcbc0da",
+    "siigoNumber": "FV-2-3240",
+    "cufe": null,
+    "siigoStatus": "Sincronizado",
+    "siigoSyncedAt": "2026-12-03T06:28:01.479Z"
   },
   {
     "consecutivo": 3226,
@@ -37151,7 +37176,12 @@
       "codigo": 3,
       "valor": 99000
     },
-    "observaciones": ""
+    "observaciones": "",
+    "siigoId": "f61472e2-67ca-43a4-868a-53e3632f067c",
+    "siigoNumber": "FV-2-3241",
+    "cufe": null,
+    "siigoStatus": "Sincronizado",
+    "siigoSyncedAt": "2026-12-03T06:28:02.547Z"
   },
   {
     "consecutivo": 3227,
@@ -37187,7 +37217,12 @@
       "codigo": 3,
       "valor": 72000
     },
-    "observaciones": "Paga contraentrega 72.000 lo lleva PyG en Bello"
+    "observaciones": "Paga contraentrega 72.000 lo lleva PyG en Bello",
+    "siigoId": "b8da3d61-9cae-4c98-a909-cc32367e9ee8",
+    "siigoNumber": "FV-2-3242",
+    "cufe": null,
+    "siigoStatus": "Sincronizado",
+    "siigoSyncedAt": "2026-12-03T06:28:03.245Z"
   },
   {
     "consecutivo": 3229,
@@ -37243,7 +37278,12 @@
       "codigo": 3,
       "valor": 132000
     },
-    "observaciones": ""
+    "observaciones": "",
+    "siigoId": "ca0e015f-bbab-43ce-adee-404ffe8668ee",
+    "siigoNumber": "FV-2-3243",
+    "cufe": null,
+    "siigoStatus": "Sincronizado",
+    "siigoSyncedAt": "2026-12-03T06:28:04.061Z"
   },
   {
     "consecutivo": 3230,
@@ -37289,7 +37329,12 @@
       "codigo": 3,
       "valor": 144000
     },
-    "observaciones": ""
+    "observaciones": "",
+    "siigoId": "1a439577-fd41-4771-848a-68bc92b8727b",
+    "siigoNumber": "FV-2-3244",
+    "cufe": null,
+    "siigoStatus": "Sincronizado",
+    "siigoSyncedAt": "2026-12-03T06:28:04.811Z"
   },
   {
     "consecutivo": 3231,
@@ -37347,7 +37392,12 @@
       "codigo": 3,
       "valor": 170000
     },
-    "observaciones": "Caja pequeña con vaso doble fondo"
+    "observaciones": "Caja pequeña con vaso doble fondo",
+    "siigoId": "415f40c7-a5b6-44c4-9201-22d569562f6b",
+    "siigoNumber": "FV-2-3245",
+    "cufe": null,
+    "siigoStatus": "Sincronizado",
+    "siigoSyncedAt": "2026-12-03T06:28:05.739Z"
   },
   {
     "consecutivo": 3232,
