@@ -38950,5 +38950,129 @@
       "valor": 212011.5
     },
     "observaciones": ""
+  },
+  {
+    "consecutivo": 3244,
+    "tipo_comprobante": 2,
+    "identificacion_tercero": "1152465671",
+    "nombre_tercero": "Ana María Gómez Uribe",
+    "fecha_elaboracion": "2026-12-02",
+    "identificacion_vendedor": "901906362",
+    "items": [
+      {
+        "sku": "RLAS",
+        "producto": "Regional Lavado SurOeste",
+        "presentacion": "100g",
+        "cantidad": 200,
+        "valor_unitario": 161.9047619047619,
+        "iva": 1341.3809523809523,
+        "iva_pct": 5,
+        "total": 28169,
+        "descuento_pct": 17.15,
+        "descuento_valor": 5553.333333333332
+      },
+      {
+        "sku": "BNA",
+        "producto": "Blend Natural 56h",
+        "presentacion": "100g",
+        "cantidad": 200,
+        "valor_unitario": 190.47619047619048,
+        "iva": 1578.0952380952385,
+        "iva_pct": 5,
+        "total": 33140.00000000001,
+        "descuento_pct": 17.15,
+        "descuento_valor": 6533.333333333333
+      },
+      {
+        "sku": "BHO72",
+        "producto": "Blend Honey72h",
+        "presentacion": "100g",
+        "cantidad": 200,
+        "valor_unitario": 190.47619047619048,
+        "iva": 1578.0952380952385,
+        "iva_pct": 5,
+        "total": 33140.00000000001,
+        "descuento_pct": 17.15,
+        "descuento_valor": 6533.333333333333
+      },
+      {
+        "sku": "CHLA",
+        "producto": "Chiroso Lavado",
+        "presentacion": "100g",
+        "cantidad": 200,
+        "valor_unitario": 209.52380952380952,
+        "iva": 1735.904761904762,
+        "iva_pct": 5,
+        "total": 36454,
+        "descuento_pct": 17.15,
+        "descuento_valor": 7186.666666666665
+      },
+      {
+        "sku": "PANA",
+        "producto": "Papayo Natural",
+        "presentacion": "100g",
+        "cantidad": 200,
+        "valor_unitario": 361.90476190476187,
+        "iva": 2998.3809523809523,
+        "iva_pct": 5,
+        "total": 62965.99999999999,
+        "descuento_pct": 17.15,
+        "descuento_valor": 12413.33333333333
+      },
+      {
+        "sku": "BRO",
+        "producto": "Bourbon Rosado",
+        "presentacion": "100g",
+        "cantidad": 200,
+        "valor_unitario": 361.90476190476187,
+        "iva": 2998.3809523809523,
+        "iva_pct": 5,
+        "total": 62965.99999999999,
+        "descuento_pct": 17.15,
+        "descuento_valor": 12413.33333333333
+      },
+      {
+        "sku": "GELA",
+        "producto": "Gesha Lavado",
+        "presentacion": "100g",
+        "cantidad": 200,
+        "valor_unitario": 361.90476190476187,
+        "iva": 2998.3809523809523,
+        "iva_pct": 5,
+        "total": 62965.99999999999,
+        "descuento_pct": 17.15,
+        "descuento_valor": 12413.33333333333
+      },
+      {
+        "sku": "CGA",
+        "producto": "Cofermentado Galleta",
+        "presentacion": "100g",
+        "cantidad": 200,
+        "valor_unitario": 219.04761904761904,
+        "iva": 1814.8095238095239,
+        "iva_pct": 5,
+        "total": 38111,
+        "descuento_pct": 17.15,
+        "descuento_valor": 7513.333333333333
+      },
+      {
+        "sku": "CMA",
+        "producto": "Cofermentado Maracuyá",
+        "presentacion": "100g",
+        "cantidad": 200,
+        "valor_unitario": 219.04761904761904,
+        "iva": 1814.8095238095239,
+        "iva_pct": 5,
+        "total": 38111,
+        "descuento_pct": 17.15,
+        "descuento_valor": 7513.333333333333
+      }
+    ],
+    "iva_total": 18858.238095238095,
+    "forma_pago": {
+      "codigo": 3,
+      "valor": 396023
+    },
+    "observaciones": ""
   }
 ]
