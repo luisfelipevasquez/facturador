@@ -3214,5 +3214,21 @@
     "Teléfono móvil de contacto": "333 2400647",
     "Estado": "Activo",
     "siigoId": "b192cb92-0a7e-46f7-be61-bd3410e5138c"
+  },
+  {
+    "Nombre tercero": "Ronald Trujllo Ñungo",
+    "Tipo de identificación": "13",
+    "Identificación": "9146562",
+    "Dirección": "Cra. 55 No. 235-11 Torre 12 Apto. 301",
+    "Ciudad": "Bogotá D.C.",
+    "Código departamento": "11",
+    "Código ciudad": "11001",
+    "Teléfono.": "3202527740",
+    "Correo electrónico": "info.ronaldtrujillo@gmail.com",
+    "Nombres contacto": "Ronald",
+    "Teléfono de oficina contacto": null,
+    "Teléfono móvil de contacto": "3202527740",
+    "Estado": "Activo",
+    "siigoId": "45284404-469e-44a7-ae79-91066807c435"
   }
 ]
