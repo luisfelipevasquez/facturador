@@ -39380,7 +39380,12 @@
       "codigo": 3,
       "valor": 86000
     },
-    "observaciones": ""
+    "observaciones": "",
+    "siigoId": "fb90ee9b-2269-4876-b3f7-e6b4ca6d6d4f",
+    "siigoNumber": "FV-2-3261",
+    "cufe": null,
+    "siigoStatus": "Sincronizado",
+    "siigoSyncedAt": "2026-12-03T06:57:03.263Z"
   },
   {
     "consecutivo": 3247,
@@ -39448,6 +39453,11 @@
       "codigo": 3,
       "valor": 307420
     },
-    "observaciones": ""
+    "observaciones": "",
+    "siigoId": "57ccee8a-786f-4db3-9c80-0ab344197f76",
+    "siigoNumber": "FV-2-3262",
+    "cufe": null,
+    "siigoStatus": "Sincronizado",
+    "siigoSyncedAt": "2026-12-03T06:57:05.220Z"
   }
 ]
