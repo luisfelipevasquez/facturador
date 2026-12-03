@@ -3150,5 +3150,21 @@
     "Teléfono móvil de contacto": "3046818574",
     "Estado": "Activo",
     "siigoId": "e7e193e7-3972-49a2-ae9c-b31d03692c37"
+  },
+  {
+    "Nombre tercero": "Ricardo calle",
+    "Tipo de identificación": "13",
+    "Identificación": "1152460242",
+    "Dirección": "Calle 53sur #72-65 Casa",
+    "Ciudad": "Medellín",
+    "Código departamento": "05",
+    "Código ciudad": "05001",
+    "Teléfono.": "3108363996",
+    "Correo electrónico": "rickycalle4@gmail.com",
+    "Nombres contacto": "Ricardo",
+    "Teléfono de oficina contacto": null,
+    "Teléfono móvil de contacto": "3108363996",
+    "Estado": "Activo",
+    "siigoId": "3f7feb76-f60e-4832-aff2-b449a2e10a69"
   }
 ]
