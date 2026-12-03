@@ -18907,5 +18907,25 @@
         "molienda": "grano"
       }
     ]
+  },
+  {
+    "consecutivo": 3264,
+    "fecha": "2026-12-03",
+    "tercero": "Laura Muñoz Pérez",
+    "identificacion": "1017225750",
+    "productos": "CHLA 250g x250",
+    "domicilio": "Local Mensajero",
+    "total": 14000,
+    "forma_pago": "T. Débito",
+    "status": "Completado",
+    "client_type": "Antiguo",
+    "recoge": "No",
+    "items_molienda": [
+      {
+        "sku": "CHLA",
+        "presentacion": "250g",
+        "molienda": "grano"
+      }
+    ]
   }
 ]
