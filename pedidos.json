@@ -18907,5 +18907,25 @@
         "molienda": "grano"
       }
     ]
+  },
+  {
+    "consecutivo": 3264,
+    "fecha": "2026-12-03",
+    "tercero": "Natalia Vélez López",
+    "identificacion": "1037628291",
+    "productos": "BNA120 250g x250",
+    "domicilio": "",
+    "total": 42000,
+    "forma_pago": "T. Débito",
+    "status": "En proceso",
+    "client_type": "Antiguo",
+    "recoge": "No",
+    "items_molienda": [
+      {
+        "sku": "BNA120",
+        "presentacion": "250g",
+        "molienda": "molido medio"
+      }
+    ]
   }
 ]
