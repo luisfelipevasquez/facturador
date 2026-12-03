@@ -17926,46 +17926,6 @@
     ]
   },
   {
-    "consecutivo": 3228,
-    "fecha": "2026-12-02",
-    "tercero": "Catalina Velasquez Castro",
-    "identificacion": "43265404",
-    "productos": "RLAA 100g x100, BNA 100g x100, BBO 100g x100, CGA 100g x100, CMA 100g x100",
-    "domicilio": "Local Mensajero",
-    "total": 123000,
-    "forma_pago": "T. Débito",
-    "status": "Completado",
-    "client_type": "Antiguo",
-    "recoge": "No",
-    "items_molienda": [
-      {
-        "sku": "RLAA",
-        "presentacion": "100g",
-        "molienda": "grano"
-      },
-      {
-        "sku": "BNA",
-        "presentacion": "100g",
-        "molienda": "molido grueso"
-      },
-      {
-        "sku": "BBO",
-        "presentacion": "100g",
-        "molienda": "molido grueso"
-      },
-      {
-        "sku": "CGA",
-        "presentacion": "100g",
-        "molienda": "molido grueso"
-      },
-      {
-        "sku": "CMA",
-        "presentacion": "100g",
-        "molienda": "molido grueso"
-      }
-    ]
-  },
-  {
     "consecutivo": 3229,
     "fecha": "2026-12-02",
     "tercero": "Sergio Carvajal",
@@ -18034,6 +17994,66 @@
       {
         "sku": "JNA",
         "presentacion": "250g",
+        "molienda": "grano"
+      }
+    ]
+  },
+  {
+    "consecutivo": 3232,
+    "fecha": "2026-12-02",
+    "tercero": "Andrea Rincón Álvarez",
+    "identificacion": "1037597651",
+    "productos": "RLAS 100g x100, BNA 100g x100, BHO72 100g x100, CHLA 100g x100, PANA 100g x100, GELA 100g x100, BRO 100g x100, CGA 100g x100, CMA 100g x100",
+    "domicilio": "Local Mensajero",
+    "total": 212011.5,
+    "forma_pago": "T. Débito",
+    "status": "En proceso",
+    "client_type": "Nuevo",
+    "recoge": "No",
+    "items_molienda": [
+      {
+        "sku": "RLAS",
+        "presentacion": "100g",
+        "molienda": "grano"
+      },
+      {
+        "sku": "BNA",
+        "presentacion": "100g",
+        "molienda": "grano"
+      },
+      {
+        "sku": "BHO72",
+        "presentacion": "100g",
+        "molienda": "grano"
+      },
+      {
+        "sku": "CHLA",
+        "presentacion": "100g",
+        "molienda": "grano"
+      },
+      {
+        "sku": "PANA",
+        "presentacion": "100g",
+        "molienda": "grano"
+      },
+      {
+        "sku": "GELA",
+        "presentacion": "100g",
+        "molienda": "grano"
+      },
+      {
+        "sku": "BRO",
+        "presentacion": "100g",
+        "molienda": "grano"
+      },
+      {
+        "sku": "CGA",
+        "presentacion": "100g",
+        "molienda": "grano"
+      },
+      {
+        "sku": "CMA",
+        "presentacion": "100g",
         "molienda": "grano"
       }
     ]
