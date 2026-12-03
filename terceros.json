@@ -3134,5 +3134,21 @@
     "Teléfono móvil de contacto": "3189004180",
     "Estado": "Activo",
     "siigoId": "81ecc103-cc16-4c10-a4a8-40d33ca795a1"
+  },
+  {
+    "Nombre tercero": "Andrea Rincón Álvarez",
+    "Tipo de identificación": "13",
+    "Identificación": "1037597651",
+    "Dirección": "Cra 76 #53-89 Parque de los colores Apto 1710",
+    "Ciudad": "Medellín",
+    "Código departamento": "05",
+    "Código ciudad": "05001",
+    "Teléfono.": "3046818574",
+    "Correo electrónico": "andrear.produccion@gmail.com",
+    "Nombres contacto": "Andrea",
+    "Teléfono de oficina contacto": null,
+    "Teléfono móvil de contacto": "3046818574",
+    "Estado": "Activo",
+    "siigoId": "e7e193e7-3972-49a2-ae9c-b31d03692c37"
   }
 ]
