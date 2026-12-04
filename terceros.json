@@ -3230,5 +3230,21 @@
     "Teléfono móvil de contacto": "3202527740",
     "Estado": "Activo",
     "siigoId": "45284404-469e-44a7-ae79-91066807c435"
+  },
+  {
+    "Nombre tercero": "Sandra Paola Peña",
+    "Tipo de identificación": "13",
+    "Identificación": "1031155107",
+    "Dirección": "Calle 18 #29-22 Ed. Premium gold Apto 2205",
+    "Ciudad": "Bucaramanga",
+    "Código departamento": "68",
+    "Código ciudad": "68001",
+    "Teléfono.": "3123099960",
+    "Correo electrónico": "sandrapaope14@gmail.com",
+    "Nombres contacto": "Sandra",
+    "Teléfono de oficina contacto": null,
+    "Teléfono móvil de contacto": "3123099960",
+    "Estado": "Activo",
+    "siigoId": "2a65b954-a4a7-4de7-86b7-15f5ebefb740"
   }
 ]
