@@ -39478,7 +39478,8 @@
         "iva_pct": 5,
         "total": 0,
         "descuento_pct": 100,
-        "descuento_valor": 47619.04761904762
+        "descuento_valor": 47619.04761904762,
+        "molienda": "grano"
       },
       {
         "sku": "DOM",
@@ -39496,6 +39497,6 @@
       "codigo": 3,
       "valor": 14000
     },
-    "observaciones": ""
+    "observaciones": "Redime fidelización. Enviar tarjeta nueva con 1 sticker"
   }
 ]
