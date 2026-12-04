@@ -3246,5 +3246,21 @@
     "Teléfono móvil de contacto": "3123099960",
     "Estado": "Activo",
     "siigoId": "2a65b954-a4a7-4de7-86b7-15f5ebefb740"
+  },
+  {
+    "Nombre tercero": "Roberto Espier Castilla Gutiérrez",
+    "Tipo de identificación": "13",
+    "Identificación": "1045720960",
+    "Dirección": "Cra 73#75-152 Ribera Alta TO 3 Apto 107. Barrio la concepcion",
+    "Ciudad": "Barranquilla",
+    "Código departamento": "08",
+    "Código ciudad": "08001",
+    "Teléfono.": "3057497824",
+    "Correo electrónico": "rcastilla1711@hotmail.com",
+    "Nombres contacto": "Roberto Espier",
+    "Teléfono de oficina contacto": null,
+    "Teléfono móvil de contacto": "3057497824",
+    "Estado": "Activo",
+    "siigoId": "595747f6-3576-4ee8-ba33-b628bc530796"
   }
 ]
