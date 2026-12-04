@@ -39514,7 +39514,8 @@
         "valor_unitario": 110.47619047619047,
         "iva": 2761.904761904762,
         "iva_pct": 5,
-        "total": 58000
+        "total": 58000,
+        "molienda": "grano"
       },
       {
         "sku": "BNA120",
@@ -39524,7 +39525,8 @@
         "valor_unitario": 137.14285714285714,
         "iva": 3428.5714285714284,
         "iva_pct": 5,
-        "total": 72000
+        "total": 72000,
+        "molienda": "grano"
       },
       {
         "sku": "SURU",
@@ -39534,7 +39536,8 @@
         "valor_unitario": 271.7086834733894,
         "iva": 4619.04761904762,
         "iva_pct": 5,
-        "total": 97000.00000000001
+        "total": 97000.00000000001,
+        "molienda": "grano"
       },
       {
         "sku": "DOM",
@@ -39554,6 +39557,6 @@
       "codigo": 3,
       "valor": 227000
     },
-    "observaciones": ""
+    "observaciones": "Redime Blend Bourbon 250g grano"
   }
 ]
