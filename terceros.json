@@ -3262,5 +3262,21 @@
     "Teléfono móvil de contacto": "3057497824",
     "Estado": "Activo",
     "siigoId": "595747f6-3576-4ee8-ba33-b628bc530796"
+  },
+  {
+    "Nombre tercero": "Jessica Madrid",
+    "Tipo de identificación": "13",
+    "Identificación": "43922135",
+    "Dirección": "Circular 73b#39b-87 farmacia tienda de la piel",
+    "Ciudad": "Medellín",
+    "Código departamento": "05",
+    "Código ciudad": "05001",
+    "Teléfono.": "3007028266",
+    "Correo electrónico": "jesumaja84@hotmail.com",
+    "Nombres contacto": "Jessica",
+    "Teléfono de oficina contacto": null,
+    "Teléfono móvil de contacto": "3007028266",
+    "Estado": "Activo",
+    "siigoId": "7dc2f842-4dc3-472f-988f-64b56813c5c8"
   }
 ]
