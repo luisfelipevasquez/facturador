@@ -40137,5 +40137,31 @@
       "valor": 558000
     },
     "observaciones": "Son 6 bolsitas cada una con 1 regional y una caja de chocolates. Aparte un kit sugerido en cajita doblada y los demás de 500g en bolsa tela juntos. Redime 250g galleta y se le envía 1 sticker"
+  },
+  {
+    "consecutivo": 3270,
+    "tipo_comprobante": 2,
+    "identificacion_tercero": "1036634680",
+    "nombre_tercero": "Alejandro Sánchez Alvarez",
+    "fecha_elaboracion": "2026-12-04",
+    "identificacion_vendedor": "901906362",
+    "items": [
+      {
+        "sku": "BHO72",
+        "producto": "Blend Honey72h",
+        "presentacion": "2500g",
+        "cantidad": 2500,
+        "valor_unitario": 110.47619047619047,
+        "iva": 13809.52380952381,
+        "iva_pct": 5,
+        "total": 289999.99999999994
+      }
+    ],
+    "iva_total": 13809.52380952381,
+    "forma_pago": {
+      "codigo": 3,
+      "valor": 289999.99999999994
+    },
+    "observaciones": ""
   }
 ]
