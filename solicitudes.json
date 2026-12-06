@@ -1714,6 +1714,12 @@
       "shipping_ciudad": "Floridablanca",
       "cod_dpto_envio": "68",
       "cod_ciudad_envio": "68296"
+    },
+    "wa": {
+      "at": "2026-12-06T21:24:40.891Z",
+      "status": "sent",
+      "wamid": "wamid.HBgMNTczMDAyNDg2MzM3FQIAERgSRTBEODA0MzgwNDE5MTVEMzA0AA==",
+      "to": "573002486337"
     }
   }
 ]
