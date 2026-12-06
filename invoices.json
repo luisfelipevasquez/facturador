@@ -40450,8 +40450,7 @@
         "iva_pct": 5,
         "total": 14084.5,
         "descuento_pct": 17.15,
-        "descuento_valor": 2776.666666666666,
-        "molienda": "grano"
+        "descuento_valor": 2776.666666666666
       },
       {
         "sku": "BNA",
@@ -40463,8 +40462,7 @@
         "iva_pct": 5,
         "total": 16570.000000000004,
         "descuento_pct": 17.15,
-        "descuento_valor": 3266.6666666666665,
-        "molienda": "grano"
+        "descuento_valor": 3266.6666666666665
       },
       {
         "sku": "BHO72",
@@ -40476,8 +40474,7 @@
         "iva_pct": 5,
         "total": 16570.000000000004,
         "descuento_pct": 17.15,
-        "descuento_valor": 3266.6666666666665,
-        "molienda": "grano"
+        "descuento_valor": 3266.6666666666665
       },
       {
         "sku": "CHLA",
@@ -40489,8 +40486,7 @@
         "iva_pct": 5,
         "total": 18227,
         "descuento_pct": 17.15,
-        "descuento_valor": 3593.3333333333326,
-        "molienda": "grano"
+        "descuento_valor": 3593.3333333333326
       },
       {
         "sku": "PANA",
@@ -40502,8 +40498,7 @@
         "iva_pct": 5,
         "total": 31482.999999999996,
         "descuento_pct": 17.15,
-        "descuento_valor": 6206.666666666665,
-        "molienda": "grano"
+        "descuento_valor": 6206.666666666665
       },
       {
         "sku": "GELA",
@@ -40515,8 +40510,7 @@
         "iva_pct": 5,
         "total": 31482.999999999996,
         "descuento_pct": 17.15,
-        "descuento_valor": 6206.666666666665,
-        "molienda": "grano"
+        "descuento_valor": 6206.666666666665
       },
       {
         "sku": "BRO",
@@ -40528,8 +40522,7 @@
         "iva_pct": 5,
         "total": 31482.999999999996,
         "descuento_pct": 17.15,
-        "descuento_valor": 6206.666666666665,
-        "molienda": "grano"
+        "descuento_valor": 6206.666666666665
       },
       {
         "sku": "CGA",
@@ -40541,8 +40534,7 @@
         "iva_pct": 5,
         "total": 19055.5,
         "descuento_pct": 17.15,
-        "descuento_valor": 3756.6666666666665,
-        "molienda": "grano"
+        "descuento_valor": 3756.6666666666665
       },
       {
         "sku": "CMA",
@@ -40554,8 +40546,7 @@
         "iva_pct": 5,
         "total": 19055.5,
         "descuento_pct": 17.15,
-        "descuento_valor": 3756.6666666666665,
-        "molienda": "grano"
+        "descuento_valor": 3756.6666666666665
       },
       {
         "sku": "DOM",
@@ -40608,6 +40599,32 @@
     "forma_pago": {
       "codigo": 3,
       "valor": 111000.00000000001
+    },
+    "observaciones": ""
+  },
+  {
+    "consecutivo": 3275,
+    "tipo_comprobante": 2,
+    "identificacion_tercero": "79591596",
+    "nombre_tercero": "Jaime Aquiles RINCON",
+    "fecha_elaboracion": "2026-12-06",
+    "identificacion_vendedor": "901906362",
+    "items": [
+      {
+        "sku": "BNA",
+        "producto": "Blend Natural 56h",
+        "presentacion": "500g",
+        "cantidad": 500,
+        "valor_unitario": 137.14285714285714,
+        "iva": 3428.5714285714284,
+        "iva_pct": 5,
+        "total": 72000
+      }
+    ],
+    "iva_total": 3428.5714285714284,
+    "forma_pago": {
+      "codigo": 3,
+      "valor": 72000
     },
     "observaciones": ""
   }
