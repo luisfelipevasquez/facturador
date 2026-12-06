@@ -1649,5 +1649,71 @@
       "to": "573117327372"
     },
     "actualizado": "2026-12-04T01:44:42.003Z"
+  },
+  {
+    "id": "SOL-1796592277276-h42zu",
+    "estado": "pendiente",
+    "creado": "2026-12-06T21:24:37.276Z",
+    "cliente": {
+      "nombre": "Diana Rodríguez Olarte",
+      "tipo_documento": "13",
+      "documento": "1098730613",
+      "email": "drodriguez7982@gmail.com",
+      "celular": "57 3002486337",
+      "ciudad": "Floridablanca",
+      "direccion": "transv 154 # 150-26 Ed. Torres del bosque TO1 Apto 1808. Santander",
+      "observaciones": ""
+    },
+    "productos": [
+      {
+        "sku": "CGA",
+        "nombre": "Galleta Mantequilla",
+        "presentacion": "340g",
+        "molienda": "grano",
+        "cantidad": 2,
+        "precio": 68000
+      },
+      {
+        "sku": "SURU",
+        "nombre": "Sudán Rumé",
+        "presentacion": "100g",
+        "molienda": "grano",
+        "cantidad": 1,
+        "precio": 38000
+      },
+      {
+        "sku": "PNA",
+        "nombre": "Pacamara Natural",
+        "presentacion": "100g",
+        "molienda": "grano",
+        "cantidad": 1,
+        "precio": 38000
+      },
+      {
+        "sku": "BSIN",
+        "nombre": "Bourbon Sidra",
+        "presentacion": "100g",
+        "molienda": "grano",
+        "cantidad": 1,
+        "precio": 38000
+      }
+    ],
+    "total_estimado": 250000,
+    "siigo_customer_found": true,
+    "siigo_customer_id": "b4d250dd-a17f-4e3b-9fe9-a6fc8b89c087",
+    "envio": {
+      "registered_address": "transv 154 # 150-26 Ed. Torres del bosque TO1 Apto 1808. Santander",
+      "shipping_address_same_as_registered": true,
+      "shipping_address": "transv 154 # 150-26 Ed. Torres del bosque TO1 Apto 1808. Santander",
+      "customer_overrode_address": false,
+      "shipping_method": "Envío nacional por transportadora",
+      "shipping_base_cost": 18000,
+      "shipping_cost": 0,
+      "free_shipping": true,
+      "shipping_departamento": "Santander",
+      "shipping_ciudad": "Floridablanca",
+      "cod_dpto_envio": "68",
+      "cod_ciudad_envio": "68296"
+    }
   }
 ]
