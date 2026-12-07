@@ -1587,7 +1587,7 @@
   },
   {
     "id": "SOL-1796326363426-cefs2",
-    "estado": "revisado",
+    "estado": "completado",
     "creado": "2026-12-03T19:32:43.426Z",
     "cliente": {
       "nombre": "Juan Martínez Restrepo",
@@ -1648,7 +1648,7 @@
       "wamid": "wamid.HBgMNTczMTE3MzI3MzcyFQIAERgSNDkxRkMwOEJBNjJDNTM3NDMxAA==",
       "to": "573117327372"
     },
-    "actualizado": "2026-12-04T01:44:42.003Z"
+    "actualizado": "2026-12-07T23:13:09.950Z"
   },
   {
     "id": "SOL-1796592277276-h42zu",
