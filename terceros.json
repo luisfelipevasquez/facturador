@@ -3294,5 +3294,21 @@
     "Teléfono móvil de contacto": "3154560717",
     "Estado": "Activo",
     "siigoId": "ca5cee63-3e11-4dee-85c1-c3355e7f0184"
+  },
+  {
+    "Nombre tercero": "Laura Ninahualpa",
+    "Tipo de identificación": "13",
+    "Identificación": "1110498620",
+    "Dirección": "Calle 169#16c-70 ArcadiaII To19 Apto 301",
+    "Ciudad": "Bogotá D.C.",
+    "Código departamento": "11",
+    "Código ciudad": "11001",
+    "Teléfono.": "3178538182",
+    "Correo electrónico": "Laura.ninahualpa@gmail.com",
+    "Nombres contacto": "Laura",
+    "Teléfono de oficina contacto": null,
+    "Teléfono móvil de contacto": "3178538182",
+    "Estado": "Activo",
+    "siigoId": "2780e17a-e50d-43b4-ae82-de4436cdb72f"
   }
 ]
