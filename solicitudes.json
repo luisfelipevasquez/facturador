@@ -1652,7 +1652,7 @@
   },
   {
     "id": "SOL-1796592277276-h42zu",
-    "estado": "revisado",
+    "estado": "completado",
     "creado": "2026-12-06T21:24:37.276Z",
     "cliente": {
       "nombre": "Diana Rodríguez Olarte",
@@ -1721,6 +1721,6 @@
       "wamid": "wamid.HBgMNTczMDAyNDg2MzM3FQIAERgSRTBEODA0MzgwNDE5MTVEMzA0AA==",
       "to": "573002486337"
     },
-    "actualizado": "2026-12-07T13:03:00.740Z"
+    "actualizado": "2026-12-07T23:13:04.034Z"
   }
 ]
