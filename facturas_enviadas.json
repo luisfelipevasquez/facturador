@@ -1405,5 +1405,53 @@
     "siigo_id": "e33eda4b-a7d9-4dd3-bf2b-be3eb71ee529",
     "siigo_numero": "FV-2-3223",
     "cufe": ""
+  },
+  {
+    "plataforma": "shopify",
+    "clave": "shopify:7509082177782",
+    "consecutivo": 1130,
+    "pedido": "#1130",
+    "fecha_woo": "2026-12-05",
+    "nombre": "Bruno Ramirez",
+    "identificacion": "993014",
+    "total": 213000,
+    "estado": "enviando",
+    "reservado_at": "2026-12-07T03:29:28.553Z"
+  },
+  {
+    "plataforma": "shopify",
+    "clave": "shopify:7507299533046",
+    "consecutivo": 1128,
+    "pedido": "#1128",
+    "fecha_woo": "2026-12-05",
+    "nombre": "Juan David Sánchez Osorio",
+    "identificacion": "1017223245",
+    "total": 205000,
+    "estado": "enviando",
+    "reservado_at": "2026-12-07T03:29:28.554Z"
+  },
+  {
+    "plataforma": "shopify",
+    "clave": "shopify:7504990241014",
+    "consecutivo": 1126,
+    "pedido": "#1126",
+    "fecha_woo": "2026-12-04",
+    "nombre": "Natalia Prieto Prieto",
+    "identificacion": "1017202507",
+    "total": 82000,
+    "estado": "enviando",
+    "reservado_at": "2026-12-07T03:29:28.554Z"
+  },
+  {
+    "plataforma": "shopify",
+    "clave": "shopify:7501884588278",
+    "consecutivo": 1125,
+    "pedido": "#1125",
+    "fecha_woo": "2026-12-02",
+    "nombre": "Ivan David Anaaya",
+    "identificacion": "1032372650",
+    "total": 409500,
+    "estado": "enviando",
+    "reservado_at": "2026-12-07T03:29:28.554Z"
   }
 ]
