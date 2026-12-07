@@ -3278,5 +3278,21 @@
     "Teléfono móvil de contacto": "3007028266",
     "Estado": "Activo",
     "siigoId": "7dc2f842-4dc3-472f-988f-64b56813c5c8"
+  },
+  {
+    "Nombre tercero": "Vladimir Pinzon",
+    "Tipo de identificación": "13",
+    "Identificación": "98389929",
+    "Dirección": "Cra 26 #04sur-62 Av Mijitayo",
+    "Ciudad": "Pasto",
+    "Código departamento": "52",
+    "Código ciudad": "52001",
+    "Teléfono.": "3154560717",
+    "Correo electrónico": "interneteandoenvia@gmail.com",
+    "Nombres contacto": "Vladimir",
+    "Teléfono de oficina contacto": null,
+    "Teléfono móvil de contacto": "3154560717",
+    "Estado": "Activo",
+    "siigoId": "ca5cee63-3e11-4dee-85c1-c3355e7f0184"
   }
 ]
