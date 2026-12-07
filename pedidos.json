@@ -19527,5 +19527,65 @@
         "molienda": "molido medio"
       }
     ]
+  },
+  {
+    "consecutivo": 3278,
+    "fecha": "2026-12-06",
+    "tercero": "Juan Sebastián Vega Delgado",
+    "identificacion": "1098791866",
+    "productos": "RLAS 100g x200, BNA 100g x200, BHO72 100g x200, CHLA 100g x200, PANA 100g x200, GELA 100g x200, BRO 100g x200, CGA 100g x200, CMA 100g x200",
+    "domicilio": "Nacional Transportadora",
+    "total": 414023,
+    "forma_pago": "T. Débito",
+    "status": "En proceso",
+    "client_type": "Antiguo",
+    "recoge": "No",
+    "items_molienda": [
+      {
+        "sku": "RLAS",
+        "presentacion": "100g",
+        "molienda": "grano"
+      },
+      {
+        "sku": "BNA",
+        "presentacion": "100g",
+        "molienda": "grano"
+      },
+      {
+        "sku": "BHO72",
+        "presentacion": "100g",
+        "molienda": "grano"
+      },
+      {
+        "sku": "CHLA",
+        "presentacion": "100g",
+        "molienda": "grano"
+      },
+      {
+        "sku": "PANA",
+        "presentacion": "100g",
+        "molienda": "grano"
+      },
+      {
+        "sku": "GELA",
+        "presentacion": "100g",
+        "molienda": "grano"
+      },
+      {
+        "sku": "BRO",
+        "presentacion": "100g",
+        "molienda": "grano"
+      },
+      {
+        "sku": "CGA",
+        "presentacion": "100g",
+        "molienda": "grano"
+      },
+      {
+        "sku": "CMA",
+        "presentacion": "100g",
+        "molienda": "grano"
+      }
+    ]
   }
 ]
