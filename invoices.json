@@ -40706,7 +40706,8 @@
         "iva_pct": 5,
         "total": 14084.5,
         "descuento_pct": 17.15,
-        "descuento_valor": 2776.666666666666
+        "descuento_valor": 2776.666666666666,
+        "molienda": "molido medio"
       },
       {
         "sku": "BNA",
@@ -40718,7 +40719,8 @@
         "iva_pct": 5,
         "total": 16570.000000000004,
         "descuento_pct": 17.15,
-        "descuento_valor": 3266.6666666666665
+        "descuento_valor": 3266.6666666666665,
+        "molienda": "molido medio"
       },
       {
         "sku": "BHO72",
@@ -40730,7 +40732,8 @@
         "iva_pct": 5,
         "total": 16570.000000000004,
         "descuento_pct": 17.15,
-        "descuento_valor": 3266.6666666666665
+        "descuento_valor": 3266.6666666666665,
+        "molienda": "molido medio"
       },
       {
         "sku": "CHLA",
@@ -40742,7 +40745,8 @@
         "iva_pct": 5,
         "total": 18227,
         "descuento_pct": 17.15,
-        "descuento_valor": 3593.3333333333326
+        "descuento_valor": 3593.3333333333326,
+        "molienda": "molido medio"
       },
       {
         "sku": "PANA",
@@ -40754,7 +40758,8 @@
         "iva_pct": 5,
         "total": 31482.999999999996,
         "descuento_pct": 17.15,
-        "descuento_valor": 6206.666666666665
+        "descuento_valor": 6206.666666666665,
+        "molienda": "molido medio"
       },
       {
         "sku": "GELA",
@@ -40766,7 +40771,8 @@
         "iva_pct": 5,
         "total": 31482.999999999996,
         "descuento_pct": 17.15,
-        "descuento_valor": 6206.666666666665
+        "descuento_valor": 6206.666666666665,
+        "molienda": "molido medio"
       },
       {
         "sku": "BRO",
@@ -40778,7 +40784,8 @@
         "iva_pct": 5,
         "total": 31482.999999999996,
         "descuento_pct": 17.15,
-        "descuento_valor": 6206.666666666665
+        "descuento_valor": 6206.666666666665,
+        "molienda": "molido medio"
       },
       {
         "sku": "CGA",
@@ -40790,7 +40797,8 @@
         "iva_pct": 5,
         "total": 19055.5,
         "descuento_pct": 17.15,
-        "descuento_valor": 3756.6666666666665
+        "descuento_valor": 3756.6666666666665,
+        "molienda": "molido medio"
       },
       {
         "sku": "CMA",
@@ -40802,7 +40810,8 @@
         "iva_pct": 5,
         "total": 19055.5,
         "descuento_pct": 17.15,
-        "descuento_valor": 3756.6666666666665
+        "descuento_valor": 3756.6666666666665,
+        "molienda": "molido medio"
       },
       {
         "sku": "DOM",
@@ -40845,7 +40854,8 @@
         "iva_pct": 5,
         "total": 28169,
         "descuento_pct": 17.15,
-        "descuento_valor": 5553.333333333332
+        "descuento_valor": 5553.333333333332,
+        "molienda": "grano"
       },
       {
         "sku": "BNA",
@@ -40857,7 +40867,8 @@
         "iva_pct": 5,
         "total": 33140.00000000001,
         "descuento_pct": 17.15,
-        "descuento_valor": 6533.333333333333
+        "descuento_valor": 6533.333333333333,
+        "molienda": "grano"
       },
       {
         "sku": "BHO72",
@@ -40869,7 +40880,8 @@
         "iva_pct": 5,
         "total": 33140.00000000001,
         "descuento_pct": 17.15,
-        "descuento_valor": 6533.333333333333
+        "descuento_valor": 6533.333333333333,
+        "molienda": "grano"
       },
       {
         "sku": "CHLA",
@@ -40881,7 +40893,8 @@
         "iva_pct": 5,
         "total": 36454,
         "descuento_pct": 17.15,
-        "descuento_valor": 7186.666666666665
+        "descuento_valor": 7186.666666666665,
+        "molienda": "grano"
       },
       {
         "sku": "PANA",
@@ -40893,7 +40906,8 @@
         "iva_pct": 5,
         "total": 62965.99999999999,
         "descuento_pct": 17.15,
-        "descuento_valor": 12413.33333333333
+        "descuento_valor": 12413.33333333333,
+        "molienda": "grano"
       },
       {
         "sku": "GELA",
@@ -40905,7 +40919,8 @@
         "iva_pct": 5,
         "total": 62965.99999999999,
         "descuento_pct": 17.15,
-        "descuento_valor": 12413.33333333333
+        "descuento_valor": 12413.33333333333,
+        "molienda": "grano"
       },
       {
         "sku": "BRO",
@@ -40917,7 +40932,8 @@
         "iva_pct": 5,
         "total": 62965.99999999999,
         "descuento_pct": 17.15,
-        "descuento_valor": 12413.33333333333
+        "descuento_valor": 12413.33333333333,
+        "molienda": "grano"
       },
       {
         "sku": "CGA",
@@ -40929,7 +40945,8 @@
         "iva_pct": 5,
         "total": 38111,
         "descuento_pct": 17.15,
-        "descuento_valor": 7513.333333333333
+        "descuento_valor": 7513.333333333333,
+        "molienda": "grano"
       },
       {
         "sku": "CMA",
@@ -40941,7 +40958,8 @@
         "iva_pct": 5,
         "total": 38111,
         "descuento_pct": 17.15,
-        "descuento_valor": 7513.333333333333
+        "descuento_valor": 7513.333333333333,
+        "molienda": "grano"
       },
       {
         "sku": "DOM",
@@ -40984,7 +41002,8 @@
         "iva_pct": 5,
         "total": 14084.5,
         "descuento_pct": 17.15,
-        "descuento_valor": 2776.666666666666
+        "descuento_valor": 2776.666666666666,
+        "molienda": "grano"
       },
       {
         "sku": "BHO72",
@@ -40996,7 +41015,8 @@
         "iva_pct": 5,
         "total": 16570.000000000004,
         "descuento_pct": 17.15,
-        "descuento_valor": 3266.6666666666665
+        "descuento_valor": 3266.6666666666665,
+        "molienda": "grano"
       },
       {
         "sku": "BNA",
@@ -41008,7 +41028,8 @@
         "iva_pct": 5,
         "total": 16570.000000000004,
         "descuento_pct": 17.15,
-        "descuento_valor": 3266.6666666666665
+        "descuento_valor": 3266.6666666666665,
+        "molienda": "grano"
       },
       {
         "sku": "CHLA",
@@ -41020,7 +41041,8 @@
         "iva_pct": 5,
         "total": 18227,
         "descuento_pct": 17.15,
-        "descuento_valor": 3593.3333333333326
+        "descuento_valor": 3593.3333333333326,
+        "molienda": "grano"
       },
       {
         "sku": "PANA",
@@ -41032,7 +41054,8 @@
         "iva_pct": 5,
         "total": 31482.999999999996,
         "descuento_pct": 17.15,
-        "descuento_valor": 6206.666666666665
+        "descuento_valor": 6206.666666666665,
+        "molienda": "grano"
       },
       {
         "sku": "GELA",
@@ -41044,7 +41067,8 @@
         "iva_pct": 5,
         "total": 31482.999999999996,
         "descuento_pct": 17.15,
-        "descuento_valor": 6206.666666666665
+        "descuento_valor": 6206.666666666665,
+        "molienda": "grano"
       },
       {
         "sku": "BRO",
@@ -41056,7 +41080,8 @@
         "iva_pct": 5,
         "total": 31482.999999999996,
         "descuento_pct": 17.15,
-        "descuento_valor": 6206.666666666665
+        "descuento_valor": 6206.666666666665,
+        "molienda": "grano"
       },
       {
         "sku": "CGA",
@@ -41068,7 +41093,8 @@
         "iva_pct": 5,
         "total": 19055.5,
         "descuento_pct": 17.15,
-        "descuento_valor": 3756.6666666666665
+        "descuento_valor": 3756.6666666666665,
+        "molienda": "grano"
       },
       {
         "sku": "CMA",
@@ -41080,7 +41106,8 @@
         "iva_pct": 5,
         "total": 19055.5,
         "descuento_pct": 17.15,
-        "descuento_valor": 3756.6666666666665
+        "descuento_valor": 3756.6666666666665,
+        "molienda": "grano"
       },
       {
         "sku": "DOM",
@@ -41123,7 +41150,8 @@
         "iva_pct": 5,
         "total": 14084.5,
         "descuento_pct": 17.15,
-        "descuento_valor": 2776.666666666666
+        "descuento_valor": 2776.666666666666,
+        "molienda": "grano"
       },
       {
         "sku": "BNA",
@@ -41135,7 +41163,8 @@
         "iva_pct": 5,
         "total": 16570.000000000004,
         "descuento_pct": 17.15,
-        "descuento_valor": 3266.6666666666665
+        "descuento_valor": 3266.6666666666665,
+        "molienda": "grano"
       },
       {
         "sku": "BHO72",
@@ -41147,7 +41176,8 @@
         "iva_pct": 5,
         "total": 16570.000000000004,
         "descuento_pct": 17.15,
-        "descuento_valor": 3266.6666666666665
+        "descuento_valor": 3266.6666666666665,
+        "molienda": "grano"
       },
       {
         "sku": "PANA",
@@ -41159,7 +41189,8 @@
         "iva_pct": 5,
         "total": 31482.999999999996,
         "descuento_pct": 17.15,
-        "descuento_valor": 6206.666666666665
+        "descuento_valor": 6206.666666666665,
+        "molienda": "grano"
       },
       {
         "sku": "GELA",
@@ -41171,7 +41202,8 @@
         "iva_pct": 5,
         "total": 31482.999999999996,
         "descuento_pct": 17.15,
-        "descuento_valor": 6206.666666666665
+        "descuento_valor": 6206.666666666665,
+        "molienda": "grano"
       },
       {
         "sku": "BRO",
@@ -41183,7 +41215,8 @@
         "iva_pct": 5,
         "total": 31482.999999999996,
         "descuento_pct": 17.15,
-        "descuento_valor": 6206.666666666665
+        "descuento_valor": 6206.666666666665,
+        "molienda": "grano"
       },
       {
         "sku": "CGA",
@@ -41195,7 +41228,8 @@
         "iva_pct": 5,
         "total": 19055.5,
         "descuento_pct": 17.15,
-        "descuento_valor": 3756.6666666666665
+        "descuento_valor": 3756.6666666666665,
+        "molienda": "grano"
       },
       {
         "sku": "CMA",
@@ -41207,7 +41241,8 @@
         "iva_pct": 5,
         "total": 19055.5,
         "descuento_pct": 17.15,
-        "descuento_valor": 3756.6666666666665
+        "descuento_valor": 3756.6666666666665,
+        "molienda": "grano"
       },
       {
         "sku": "CHLA",
@@ -41219,7 +41254,8 @@
         "iva_pct": 5,
         "total": 18227,
         "descuento_pct": 17.15,
-        "descuento_valor": 3593.3333333333326
+        "descuento_valor": 3593.3333333333326,
+        "molienda": "grano"
       },
       {
         "sku": "DOM",
@@ -41262,7 +41298,8 @@
         "iva_pct": 5,
         "total": 14084.5,
         "descuento_pct": 17.15,
-        "descuento_valor": 2776.666666666666
+        "descuento_valor": 2776.666666666666,
+        "molienda": "molido medio"
       },
       {
         "sku": "BNA",
@@ -41274,7 +41311,8 @@
         "iva_pct": 5,
         "total": 16570.000000000004,
         "descuento_pct": 17.15,
-        "descuento_valor": 3266.6666666666665
+        "descuento_valor": 3266.6666666666665,
+        "molienda": "molido medio"
       },
       {
         "sku": "BHO72",
@@ -41286,7 +41324,8 @@
         "iva_pct": 5,
         "total": 16570.000000000004,
         "descuento_pct": 17.15,
-        "descuento_valor": 3266.6666666666665
+        "descuento_valor": 3266.6666666666665,
+        "molienda": "molido medio"
       },
       {
         "sku": "CHLA",
@@ -41298,7 +41337,8 @@
         "iva_pct": 5,
         "total": 18227,
         "descuento_pct": 17.15,
-        "descuento_valor": 3593.3333333333326
+        "descuento_valor": 3593.3333333333326,
+        "molienda": "molido medio"
       },
       {
         "sku": "PANA",
@@ -41310,7 +41350,8 @@
         "iva_pct": 5,
         "total": 31482.999999999996,
         "descuento_pct": 17.15,
-        "descuento_valor": 6206.666666666665
+        "descuento_valor": 6206.666666666665,
+        "molienda": "molido medio"
       },
       {
         "sku": "GELA",
@@ -41322,7 +41363,8 @@
         "iva_pct": 5,
         "total": 31482.999999999996,
         "descuento_pct": 17.15,
-        "descuento_valor": 6206.666666666665
+        "descuento_valor": 6206.666666666665,
+        "molienda": "molido medio"
       },
       {
         "sku": "BRO",
@@ -41334,7 +41376,8 @@
         "iva_pct": 5,
         "total": 31482.999999999996,
         "descuento_pct": 17.15,
-        "descuento_valor": 6206.666666666665
+        "descuento_valor": 6206.666666666665,
+        "molienda": "molido medio"
       },
       {
         "sku": "CGA",
@@ -41346,7 +41389,8 @@
         "iva_pct": 5,
         "total": 19055.5,
         "descuento_pct": 17.15,
-        "descuento_valor": 3756.6666666666665
+        "descuento_valor": 3756.6666666666665,
+        "molienda": "molido medio"
       },
       {
         "sku": "CMA",
@@ -41358,7 +41402,8 @@
         "iva_pct": 5,
         "total": 19055.5,
         "descuento_pct": 17.15,
-        "descuento_valor": 3756.6666666666665
+        "descuento_valor": 3756.6666666666665,
+        "molienda": "molido medio"
       },
       {
         "sku": "DOM",
@@ -41401,7 +41446,8 @@
         "iva_pct": 5,
         "total": 14084.5,
         "descuento_pct": 17.15,
-        "descuento_valor": 2776.666666666666
+        "descuento_valor": 2776.666666666666,
+        "molienda": "grano"
       },
       {
         "sku": "BNA",
@@ -41413,7 +41459,8 @@
         "iva_pct": 5,
         "total": 16570.000000000004,
         "descuento_pct": 17.15,
-        "descuento_valor": 3266.6666666666665
+        "descuento_valor": 3266.6666666666665,
+        "molienda": "grano"
       },
       {
         "sku": "BHO72",
@@ -41425,7 +41472,8 @@
         "iva_pct": 5,
         "total": 16570.000000000004,
         "descuento_pct": 17.15,
-        "descuento_valor": 3266.6666666666665
+        "descuento_valor": 3266.6666666666665,
+        "molienda": "grano"
       },
       {
         "sku": "CHLA",
@@ -41437,7 +41485,8 @@
         "iva_pct": 5,
         "total": 18227,
         "descuento_pct": 17.15,
-        "descuento_valor": 3593.3333333333326
+        "descuento_valor": 3593.3333333333326,
+        "molienda": "grano"
       },
       {
         "sku": "PANA",
@@ -41449,7 +41498,8 @@
         "iva_pct": 5,
         "total": 31482.999999999996,
         "descuento_pct": 17.15,
-        "descuento_valor": 6206.666666666665
+        "descuento_valor": 6206.666666666665,
+        "molienda": "grano"
       },
       {
         "sku": "GELA",
@@ -41461,7 +41511,8 @@
         "iva_pct": 5,
         "total": 31482.999999999996,
         "descuento_pct": 17.15,
-        "descuento_valor": 6206.666666666665
+        "descuento_valor": 6206.666666666665,
+        "molienda": "grano"
       },
       {
         "sku": "BRO",
@@ -41473,7 +41524,8 @@
         "iva_pct": 5,
         "total": 31482.999999999996,
         "descuento_pct": 17.15,
-        "descuento_valor": 6206.666666666665
+        "descuento_valor": 6206.666666666665,
+        "molienda": "grano"
       },
       {
         "sku": "CGA",
@@ -41485,7 +41537,8 @@
         "iva_pct": 5,
         "total": 19055.5,
         "descuento_pct": 17.15,
-        "descuento_valor": 3756.6666666666665
+        "descuento_valor": 3756.6666666666665,
+        "molienda": "grano"
       },
       {
         "sku": "CMA",
@@ -41497,7 +41550,8 @@
         "iva_pct": 5,
         "total": 19055.5,
         "descuento_pct": 17.15,
-        "descuento_valor": 3756.6666666666665
+        "descuento_valor": 3756.6666666666665,
+        "molienda": "grano"
       },
       {
         "sku": "DOM",
@@ -41540,7 +41594,8 @@
         "iva_pct": 5,
         "total": 14084.5,
         "descuento_pct": 17.15,
-        "descuento_valor": 2776.666666666666
+        "descuento_valor": 2776.666666666666,
+        "molienda": "grano"
       },
       {
         "sku": "BNA",
@@ -41552,7 +41607,8 @@
         "iva_pct": 5,
         "total": 16570.000000000004,
         "descuento_pct": 17.15,
-        "descuento_valor": 3266.6666666666665
+        "descuento_valor": 3266.6666666666665,
+        "molienda": "grano"
       },
       {
         "sku": "BHO72",
@@ -41564,7 +41620,8 @@
         "iva_pct": 5,
         "total": 16570.000000000004,
         "descuento_pct": 17.15,
-        "descuento_valor": 3266.6666666666665
+        "descuento_valor": 3266.6666666666665,
+        "molienda": "grano"
       },
       {
         "sku": "CHLA",
@@ -41576,7 +41633,8 @@
         "iva_pct": 5,
         "total": 18227,
         "descuento_pct": 17.15,
-        "descuento_valor": 3593.3333333333326
+        "descuento_valor": 3593.3333333333326,
+        "molienda": "grano"
       },
       {
         "sku": "PANA",
@@ -41588,7 +41646,8 @@
         "iva_pct": 5,
         "total": 31482.999999999996,
         "descuento_pct": 17.15,
-        "descuento_valor": 6206.666666666665
+        "descuento_valor": 6206.666666666665,
+        "molienda": "grano"
       },
       {
         "sku": "GELA",
@@ -41600,7 +41659,8 @@
         "iva_pct": 5,
         "total": 31482.999999999996,
         "descuento_pct": 17.15,
-        "descuento_valor": 6206.666666666665
+        "descuento_valor": 6206.666666666665,
+        "molienda": "grano"
       },
       {
         "sku": "BRO",
@@ -41612,7 +41672,8 @@
         "iva_pct": 5,
         "total": 31482.999999999996,
         "descuento_pct": 17.15,
-        "descuento_valor": 6206.666666666665
+        "descuento_valor": 6206.666666666665,
+        "molienda": "grano"
       },
       {
         "sku": "CMA",
@@ -41624,7 +41685,8 @@
         "iva_pct": 5,
         "total": 19055.5,
         "descuento_pct": 17.15,
-        "descuento_valor": 3756.6666666666665
+        "descuento_valor": 3756.6666666666665,
+        "molienda": "grano"
       },
       {
         "sku": "CGA",
@@ -41636,7 +41698,8 @@
         "iva_pct": 5,
         "total": 19055.5,
         "descuento_pct": 17.15,
-        "descuento_valor": 3756.6666666666665
+        "descuento_valor": 3756.6666666666665,
+        "molienda": "grano"
       },
       {
         "sku": "DOM",
@@ -41679,7 +41742,8 @@
         "iva_pct": 5,
         "total": 14084.5,
         "descuento_pct": 17.15,
-        "descuento_valor": 2776.666666666666
+        "descuento_valor": 2776.666666666666,
+        "molienda": "grano"
       },
       {
         "sku": "BNA",
@@ -41691,7 +41755,8 @@
         "iva_pct": 5,
         "total": 16570.000000000004,
         "descuento_pct": 17.15,
-        "descuento_valor": 3266.6666666666665
+        "descuento_valor": 3266.6666666666665,
+        "molienda": "grano"
       },
       {
         "sku": "BHO72",
@@ -41703,7 +41768,8 @@
         "iva_pct": 5,
         "total": 16570.000000000004,
         "descuento_pct": 17.15,
-        "descuento_valor": 3266.6666666666665
+        "descuento_valor": 3266.6666666666665,
+        "molienda": "grano"
       },
       {
         "sku": "CHLA",
@@ -41715,7 +41781,8 @@
         "iva_pct": 5,
         "total": 18227,
         "descuento_pct": 17.15,
-        "descuento_valor": 3593.3333333333326
+        "descuento_valor": 3593.3333333333326,
+        "molienda": "grano"
       },
       {
         "sku": "GELA",
@@ -41727,7 +41794,8 @@
         "iva_pct": 5,
         "total": 31482.999999999996,
         "descuento_pct": 17.15,
-        "descuento_valor": 6206.666666666665
+        "descuento_valor": 6206.666666666665,
+        "molienda": "grano"
       },
       {
         "sku": "PANA",
@@ -41739,7 +41807,8 @@
         "iva_pct": 5,
         "total": 31482.999999999996,
         "descuento_pct": 17.15,
-        "descuento_valor": 6206.666666666665
+        "descuento_valor": 6206.666666666665,
+        "molienda": "grano"
       },
       {
         "sku": "BRO",
@@ -41751,7 +41820,8 @@
         "iva_pct": 5,
         "total": 31482.999999999996,
         "descuento_pct": 17.15,
-        "descuento_valor": 6206.666666666665
+        "descuento_valor": 6206.666666666665,
+        "molienda": "grano"
       },
       {
         "sku": "CGA",
@@ -41763,7 +41833,8 @@
         "iva_pct": 5,
         "total": 19055.5,
         "descuento_pct": 17.15,
-        "descuento_valor": 3756.6666666666665
+        "descuento_valor": 3756.6666666666665,
+        "molienda": "grano"
       },
       {
         "sku": "CMA",
@@ -41775,7 +41846,8 @@
         "iva_pct": 5,
         "total": 19055.5,
         "descuento_pct": 17.15,
-        "descuento_valor": 3756.6666666666665
+        "descuento_valor": 3756.6666666666665,
+        "molienda": "grano"
       },
       {
         "sku": "DOM",
@@ -41818,7 +41890,8 @@
         "iva_pct": 5,
         "total": 14084.5,
         "descuento_pct": 17.15,
-        "descuento_valor": 2776.666666666666
+        "descuento_valor": 2776.666666666666,
+        "molienda": "grano"
       },
       {
         "sku": "BNA",
@@ -41830,7 +41903,8 @@
         "iva_pct": 5,
         "total": 16570.000000000004,
         "descuento_pct": 17.15,
-        "descuento_valor": 3266.6666666666665
+        "descuento_valor": 3266.6666666666665,
+        "molienda": "grano"
       },
       {
         "sku": "BHO72",
@@ -41842,7 +41916,8 @@
         "iva_pct": 5,
         "total": 16570.000000000004,
         "descuento_pct": 17.15,
-        "descuento_valor": 3266.6666666666665
+        "descuento_valor": 3266.6666666666665,
+        "molienda": "grano"
       },
       {
         "sku": "CHLA",
@@ -41854,7 +41929,8 @@
         "iva_pct": 5,
         "total": 18227,
         "descuento_pct": 17.15,
-        "descuento_valor": 3593.3333333333326
+        "descuento_valor": 3593.3333333333326,
+        "molienda": "grano"
       },
       {
         "sku": "PANA",
@@ -41866,7 +41942,8 @@
         "iva_pct": 5,
         "total": 31482.999999999996,
         "descuento_pct": 17.15,
-        "descuento_valor": 6206.666666666665
+        "descuento_valor": 6206.666666666665,
+        "molienda": "grano"
       },
       {
         "sku": "GELA",
@@ -41878,7 +41955,8 @@
         "iva_pct": 5,
         "total": 31482.999999999996,
         "descuento_pct": 17.15,
-        "descuento_valor": 6206.666666666665
+        "descuento_valor": 6206.666666666665,
+        "molienda": "grano"
       },
       {
         "sku": "BRO",
@@ -41890,7 +41968,8 @@
         "iva_pct": 5,
         "total": 31482.999999999996,
         "descuento_pct": 17.15,
-        "descuento_valor": 6206.666666666665
+        "descuento_valor": 6206.666666666665,
+        "molienda": "grano"
       },
       {
         "sku": "CGA",
@@ -41902,7 +41981,8 @@
         "iva_pct": 5,
         "total": 19055.5,
         "descuento_pct": 17.15,
-        "descuento_valor": 3756.6666666666665
+        "descuento_valor": 3756.6666666666665,
+        "molienda": "grano"
       },
       {
         "sku": "CMA",
@@ -41914,7 +41994,8 @@
         "iva_pct": 5,
         "total": 19055.5,
         "descuento_pct": 17.15,
-        "descuento_valor": 3756.6666666666665
+        "descuento_valor": 3756.6666666666665,
+        "molienda": "grano"
       },
       {
         "sku": "DOM",
@@ -41955,7 +42036,8 @@
         "valor_unitario": 161.9047619047619,
         "iva": 809.5238095238095,
         "iva_pct": 5,
-        "total": 17000
+        "total": 17000,
+        "molienda": "grano"
       },
       {
         "sku": "BNA",
@@ -41965,7 +42047,8 @@
         "valor_unitario": 190.47619047619048,
         "iva": 952.3809523809525,
         "iva_pct": 5,
-        "total": 20000.000000000004
+        "total": 20000.000000000004,
+        "molienda": "grano"
       },
       {
         "sku": "BHO72",
@@ -41975,7 +42058,8 @@
         "valor_unitario": 190.47619047619048,
         "iva": 952.3809523809525,
         "iva_pct": 5,
-        "total": 20000.000000000004
+        "total": 20000.000000000004,
+        "molienda": "grano"
       },
       {
         "sku": "CHLA",
@@ -41985,7 +42069,8 @@
         "valor_unitario": 209.52380952380952,
         "iva": 1047.6190476190475,
         "iva_pct": 5,
-        "total": 21999.999999999996
+        "total": 21999.999999999996,
+        "molienda": "grano"
       },
       {
         "sku": "PANA",
@@ -41995,7 +42080,8 @@
         "valor_unitario": 361.90476190476187,
         "iva": 1809.5238095238092,
         "iva_pct": 5,
-        "total": 37999.99999999999
+        "total": 37999.99999999999,
+        "molienda": "grano"
       },
       {
         "sku": "GELA",
@@ -42005,7 +42091,8 @@
         "valor_unitario": 361.90476190476187,
         "iva": 1809.5238095238092,
         "iva_pct": 5,
-        "total": 37999.99999999999
+        "total": 37999.99999999999,
+        "molienda": "grano"
       },
       {
         "sku": "BRO",
@@ -42015,7 +42102,8 @@
         "valor_unitario": 361.90476190476187,
         "iva": 1809.5238095238092,
         "iva_pct": 5,
-        "total": 37999.99999999999
+        "total": 37999.99999999999,
+        "molienda": "grano"
       },
       {
         "sku": "CGA",
@@ -42025,7 +42113,8 @@
         "valor_unitario": 219.04761904761904,
         "iva": 1095.2380952380952,
         "iva_pct": 5,
-        "total": 23000
+        "total": 23000,
+        "molienda": "grano"
       },
       {
         "sku": "CMA",
@@ -42035,7 +42124,8 @@
         "valor_unitario": 219.04761904761904,
         "iva": 1095.2380952380952,
         "iva_pct": 5,
-        "total": 23000
+        "total": 23000,
+        "molienda": "grano"
       },
       {
         "sku": "DOM",
@@ -42055,6 +42145,11 @@
       "codigo": 3,
       "valor": 239000
     },
-    "observaciones": ""
+    "observaciones": "",
+    "siigoId": "1d5b7b25-2843-4f03-bdbe-0590a525dfff",
+    "siigoNumber": "FV-2-3286",
+    "cufe": null,
+    "siigoStatus": "Sincronizado",
+    "siigoSyncedAt": "2026-12-07T03:03:32.967Z"
   }
 ]
