@@ -39496,7 +39496,12 @@
       "codigo": 3,
       "valor": 14000
     },
-    "observaciones": "Redime fidelización. Enviar tarjeta nueva con 1 sticker"
+    "observaciones": "Redime fidelización. Enviar tarjeta nueva con 1 sticker",
+    "siigoId": "a36e3f81-707f-45dc-87a9-48b327b410a7",
+    "siigoNumber": "FV-2-3264",
+    "cufe": null,
+    "siigoStatus": "Sincronizado",
+    "siigoSyncedAt": "2026-12-07T01:14:10.982Z"
   },
   {
     "consecutivo": 3265,
@@ -39554,7 +39559,12 @@
       "codigo": 3,
       "valor": 227000
     },
-    "observaciones": "Redime Blend Bourbon 250g grano"
+    "observaciones": "Redime Blend Bourbon 250g grano",
+    "siigoId": "30266e6c-703b-45c5-bee4-1ae5bb1447d5",
+    "siigoNumber": "FV-2-3265",
+    "cufe": null,
+    "siigoStatus": "Sincronizado",
+    "siigoSyncedAt": "2026-12-07T01:14:12.880Z"
   },
   {
     "consecutivo": 3266,
@@ -39688,7 +39698,12 @@
       "codigo": 3,
       "valor": 216011.5
     },
-    "observaciones": "Novenario"
+    "observaciones": "Novenario",
+    "siigoId": "649f320d-fadc-412a-9450-217e76321112",
+    "siigoNumber": "FV-2-3266",
+    "cufe": null,
+    "siigoStatus": "Sincronizado",
+    "siigoSyncedAt": "2026-12-07T01:14:14.223Z"
   },
   {
     "consecutivo": 3267,
@@ -39832,7 +39847,12 @@
       "codigo": 3,
       "valor": 452023
     },
-    "observaciones": ""
+    "observaciones": "",
+    "siigoId": "816a0044-d4ee-41b3-974e-710afd390211",
+    "siigoNumber": "FV-2-3267",
+    "cufe": null,
+    "siigoStatus": "Sincronizado",
+    "siigoSyncedAt": "2026-12-07T01:14:16.759Z"
   },
   {
     "consecutivo": 3268,
@@ -39966,7 +39986,12 @@
       "codigo": 3,
       "valor": 216011.5
     },
-    "observaciones": ""
+    "observaciones": "",
+    "siigoId": "0bb98329-a3d7-4afb-aa8c-b9c1529359e2",
+    "siigoNumber": "FV-2-3268",
+    "cufe": null,
+    "siigoStatus": "Sincronizado",
+    "siigoSyncedAt": "2026-12-07T01:14:18.590Z"
   },
   {
     "consecutivo": 3269,
@@ -40136,7 +40161,12 @@
       "codigo": 3,
       "valor": 558000
     },
-    "observaciones": "Son 6 bolsitas cada una con 1 regional y una caja de chocolates. Aparte un kit sugerido en cajita doblada y los demás de 500g en bolsa tela juntos. Redime 250g galleta y se le envía 1 sticker"
+    "observaciones": "Son 6 bolsitas cada una con 1 regional y una caja de chocolates. Aparte un kit sugerido en cajita doblada y los demás de 500g en bolsa tela juntos. Redime 250g galleta y se le envía 1 sticker",
+    "siigoId": "0545edd8-7c88-4a19-bca9-45aa55fa1d73",
+    "siigoNumber": "FV-2-3269",
+    "cufe": null,
+    "siigoStatus": "Sincronizado",
+    "siigoSyncedAt": "2026-12-07T01:14:20.362Z"
   },
   {
     "consecutivo": 3270,
@@ -40162,7 +40192,12 @@
       "codigo": 3,
       "valor": 289999.99999999994
     },
-    "observaciones": ""
+    "observaciones": "",
+    "siigoId": "5c435369-de91-4483-8edd-35815098bdac",
+    "siigoNumber": "FV-2-3270",
+    "cufe": null,
+    "siigoStatus": "Sincronizado",
+    "siigoSyncedAt": "2026-12-07T01:14:21.045Z"
   },
   {
     "consecutivo": 3271,
@@ -40296,7 +40331,12 @@
       "codigo": 3,
       "valor": 212011.5
     },
-    "observaciones": ""
+    "observaciones": "",
+    "siigoId": "afb54b1c-ec8e-4a1b-9dba-160403ebb7f3",
+    "siigoNumber": "FV-2-3271",
+    "cufe": null,
+    "siigoStatus": "Sincronizado",
+    "siigoSyncedAt": "2026-12-07T01:14:22.735Z"
   },
   {
     "consecutivo": 3272,
@@ -40430,7 +40470,12 @@
       "codigo": 3,
       "valor": 216011.5
     },
-    "observaciones": ""
+    "observaciones": "",
+    "siigoId": "351053a8-2328-4384-9d20-422b9d5c8bd0",
+    "siigoNumber": "FV-2-3272",
+    "cufe": null,
+    "siigoStatus": "Sincronizado",
+    "siigoSyncedAt": "2026-12-07T01:14:24.090Z"
   },
   {
     "consecutivo": 3273,
@@ -40564,7 +40609,12 @@
       "codigo": 3,
       "valor": 216011.5
     },
-    "observaciones": "Novenario"
+    "observaciones": "Novenario",
+    "siigoId": "776c7bad-4ca5-4fa9-9ba5-f5444c69a83f",
+    "siigoNumber": "FV-2-3273",
+    "cufe": null,
+    "siigoStatus": "Sincronizado",
+    "siigoSyncedAt": "2026-12-07T01:14:25.732Z"
   },
   {
     "consecutivo": 3274,
@@ -40600,7 +40650,12 @@
       "codigo": 3,
       "valor": 111000.00000000001
     },
-    "observaciones": ""
+    "observaciones": "",
+    "siigoId": "deb2077e-7bbf-4e2e-bca1-d877a028a02b",
+    "siigoNumber": "FV-2-3274",
+    "cufe": null,
+    "siigoStatus": "Sincronizado",
+    "siigoSyncedAt": "2026-12-07T01:14:26.466Z"
   },
   {
     "consecutivo": 3275,
@@ -40626,6 +40681,11 @@
       "codigo": 3,
       "valor": 72000
     },
-    "observaciones": ""
+    "observaciones": "",
+    "siigoId": "7b35f866-3a45-491a-8f34-c05568eabc00",
+    "siigoNumber": "FV-2-3275",
+    "cufe": null,
+    "siigoStatus": "Sincronizado",
+    "siigoSyncedAt": "2026-12-07T01:14:27.418Z"
   }
 ]
