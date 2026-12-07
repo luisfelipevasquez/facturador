@@ -3310,5 +3310,21 @@
     "Teléfono móvil de contacto": "3178538182",
     "Estado": "Activo",
     "siigoId": "2780e17a-e50d-43b4-ae82-de4436cdb72f"
+  },
+  {
+    "Nombre tercero": "Alexander Jerez",
+    "Tipo de identificación": "13",
+    "Identificación": "91489053",
+    "Dirección": "Cra 22 #57-145 Villas de mediterráneo Etapa2 casa 17 Paseo compostela. ElBosque cañaveral",
+    "Ciudad": "Floridablanca",
+    "Código departamento": "68",
+    "Código ciudad": "68296",
+    "Teléfono.": "300 7090455",
+    "Correo electrónico": "Aljerez14@hotmail.com",
+    "Nombres contacto": "Alexander",
+    "Teléfono de oficina contacto": null,
+    "Teléfono móvil de contacto": "300 7090455",
+    "Estado": "Activo",
+    "siigoId": "97ae524b-a69b-4508-bf41-578f1e404685"
   }
 ]
