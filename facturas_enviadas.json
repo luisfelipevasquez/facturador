@@ -1415,8 +1415,11 @@
     "nombre": "Bruno Ramirez",
     "identificacion": "993014",
     "total": 213000,
-    "estado": "enviando",
-    "reservado_at": "2026-12-07T03:29:28.553Z"
+    "estado": "enviada",
+    "enviado_at": "2026-12-07T03:29:34.692Z",
+    "siigo_id": "221d3a77-f6c0-4954-8a24-b6ed2e2ecac9",
+    "siigo_numero": "FV-2-3288",
+    "cufe": ""
   },
   {
     "plataforma": "shopify",
@@ -1427,8 +1430,11 @@
     "nombre": "Juan David Sánchez Osorio",
     "identificacion": "1017223245",
     "total": 205000,
-    "estado": "enviando",
-    "reservado_at": "2026-12-07T03:29:28.554Z"
+    "estado": "enviada",
+    "enviado_at": "2026-12-07T03:29:34.692Z",
+    "siigo_id": "d47f33bb-2ca4-4bbf-9174-43e703c05a66",
+    "siigo_numero": "FV-2-3289",
+    "cufe": ""
   },
   {
     "plataforma": "shopify",
@@ -1439,8 +1445,11 @@
     "nombre": "Natalia Prieto Prieto",
     "identificacion": "1017202507",
     "total": 82000,
-    "estado": "enviando",
-    "reservado_at": "2026-12-07T03:29:28.554Z"
+    "estado": "enviada",
+    "enviado_at": "2026-12-07T03:29:34.692Z",
+    "siigo_id": "c8742b4a-b54d-450e-9f14-83bd9afbc505",
+    "siigo_numero": "FV-2-3290",
+    "cufe": ""
   },
   {
     "plataforma": "shopify",
@@ -1451,7 +1460,10 @@
     "nombre": "Ivan David Anaaya",
     "identificacion": "1032372650",
     "total": 409500,
-    "estado": "enviando",
-    "reservado_at": "2026-12-07T03:29:28.554Z"
+    "estado": "enviada",
+    "enviado_at": "2026-12-07T03:29:34.692Z",
+    "siigo_id": "d3f392d8-8cda-4e47-9b77-8cfa88a21284",
+    "siigo_numero": "FV-2-3291",
+    "cufe": ""
   }
 ]
