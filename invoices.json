@@ -40706,7 +40706,8 @@
         "iva_pct": 5,
         "total": 14084.5,
         "descuento_pct": 17.15,
-        "descuento_valor": 2776.666666666666
+        "descuento_valor": 2776.666666666666,
+        "molienda": "molido medio"
       },
       {
         "sku": "BNA",
@@ -40718,7 +40719,8 @@
         "iva_pct": 5,
         "total": 16570.000000000004,
         "descuento_pct": 17.15,
-        "descuento_valor": 3266.6666666666665
+        "descuento_valor": 3266.6666666666665,
+        "molienda": "molido medio"
       },
       {
         "sku": "BHO72",
@@ -40730,7 +40732,8 @@
         "iva_pct": 5,
         "total": 16570.000000000004,
         "descuento_pct": 17.15,
-        "descuento_valor": 3266.6666666666665
+        "descuento_valor": 3266.6666666666665,
+        "molienda": "molido medio"
       },
       {
         "sku": "CHLA",
@@ -40742,7 +40745,8 @@
         "iva_pct": 5,
         "total": 18227,
         "descuento_pct": 17.15,
-        "descuento_valor": 3593.3333333333326
+        "descuento_valor": 3593.3333333333326,
+        "molienda": "molido medio"
       },
       {
         "sku": "PANA",
@@ -40754,7 +40758,8 @@
         "iva_pct": 5,
         "total": 31482.999999999996,
         "descuento_pct": 17.15,
-        "descuento_valor": 6206.666666666665
+        "descuento_valor": 6206.666666666665,
+        "molienda": "molido medio"
       },
       {
         "sku": "GELA",
@@ -40766,7 +40771,8 @@
         "iva_pct": 5,
         "total": 31482.999999999996,
         "descuento_pct": 17.15,
-        "descuento_valor": 6206.666666666665
+        "descuento_valor": 6206.666666666665,
+        "molienda": "molido medio"
       },
       {
         "sku": "BRO",
@@ -40778,7 +40784,8 @@
         "iva_pct": 5,
         "total": 31482.999999999996,
         "descuento_pct": 17.15,
-        "descuento_valor": 6206.666666666665
+        "descuento_valor": 6206.666666666665,
+        "molienda": "molido medio"
       },
       {
         "sku": "CGA",
@@ -40790,7 +40797,8 @@
         "iva_pct": 5,
         "total": 19055.5,
         "descuento_pct": 17.15,
-        "descuento_valor": 3756.6666666666665
+        "descuento_valor": 3756.6666666666665,
+        "molienda": "molido medio"
       },
       {
         "sku": "CMA",
@@ -40802,7 +40810,8 @@
         "iva_pct": 5,
         "total": 19055.5,
         "descuento_pct": 17.15,
-        "descuento_valor": 3756.6666666666665
+        "descuento_valor": 3756.6666666666665,
+        "molienda": "molido medio"
       },
       {
         "sku": "DOM",
@@ -40820,6 +40829,11 @@
       "codigo": 3,
       "valor": 212011.5
     },
-    "observaciones": ""
+    "observaciones": "",
+    "siigoId": "7bb38b85-a500-445a-b0fb-57943da53ba1",
+    "siigoNumber": "FV-2-3276",
+    "cufe": null,
+    "siigoStatus": "Sincronizado",
+    "siigoSyncedAt": "2026-12-07T01:29:19.649Z"
   }
 ]
