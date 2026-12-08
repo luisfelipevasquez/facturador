@@ -42251,7 +42251,12 @@
       "codigo": 3,
       "valor": 250000
     },
-    "observaciones": ""
+    "observaciones": "",
+    "siigoId": "ba89e57b-0423-4848-8352-fc34e19244cf",
+    "siigoNumber": "FV-2-3307",
+    "cufe": null,
+    "siigoStatus": "Sincronizado",
+    "siigoSyncedAt": "2026-12-08T21:42:31.529Z"
   },
   {
     "consecutivo": 3297,
@@ -42317,7 +42322,12 @@
       "codigo": 3,
       "valor": 100000
     },
-    "observaciones": ""
+    "observaciones": "",
+    "siigoId": "89012b05-2a5f-4f07-9b86-4bfb810fece2",
+    "siigoNumber": "FV-2-3308",
+    "cufe": null,
+    "siigoStatus": "Sincronizado",
+    "siigoSyncedAt": "2026-12-08T21:42:33.788Z"
   },
   {
     "consecutivo": 3298,
@@ -42373,7 +42383,12 @@
       "codigo": 3,
       "valor": 180000
     },
-    "observaciones": ""
+    "observaciones": "",
+    "siigoId": "507eec9e-2753-475a-bc34-ddc15de8b034",
+    "siigoNumber": "FV-2-3309",
+    "cufe": null,
+    "siigoStatus": "Sincronizado",
+    "siigoSyncedAt": "2026-12-08T21:42:35.880Z"
   },
   {
     "consecutivo": 3299,
@@ -42411,7 +42426,12 @@
       "codigo": 3,
       "valor": 51999.99999999999
     },
-    "observaciones": ""
+    "observaciones": "",
+    "siigoId": "57a20835-a585-4160-a4d3-e57dab861e75",
+    "siigoNumber": "FV-2-3310",
+    "cufe": null,
+    "siigoStatus": "Sincronizado",
+    "siigoSyncedAt": "2026-12-08T21:42:36.897Z"
   },
   {
     "consecutivo": 3300,
@@ -42457,7 +42477,12 @@
       "codigo": 3,
       "valor": 154000
     },
-    "observaciones": ""
+    "observaciones": "",
+    "siigoId": "61295374-5f9e-4a68-a439-a86bdfde7014",
+    "siigoNumber": "FV-2-3311",
+    "cufe": null,
+    "siigoStatus": "Sincronizado",
+    "siigoSyncedAt": "2026-12-08T21:42:37.858Z"
   },
   {
     "consecutivo": 3301,
@@ -42515,7 +42540,12 @@
       "codigo": 3,
       "valor": 270000
     },
-    "observaciones": ""
+    "observaciones": "",
+    "siigoId": "6a858930-5603-45cd-894d-ff401cbd9574",
+    "siigoNumber": "FV-2-3312",
+    "cufe": null,
+    "siigoStatus": "Sincronizado",
+    "siigoSyncedAt": "2026-12-08T21:42:39.101Z"
   },
   {
     "consecutivo": 3302,
@@ -42587,7 +42617,12 @@
       "codigo": 3,
       "valor": 152000
     },
-    "observaciones": "Cada kit en su bolsita y los stickers pegados del natural en otra bolsita aparte"
+    "observaciones": "Cada kit en su bolsita y los stickers pegados del natural en otra bolsita aparte",
+    "siigoId": "6e2f6fce-d644-458d-863b-879610961ddd",
+    "siigoNumber": "FV-2-3313",
+    "cufe": null,
+    "siigoStatus": "Sincronizado",
+    "siigoSyncedAt": "2026-12-08T21:42:40.228Z"
   },
   {
     "consecutivo": 3303,
@@ -42625,6 +42660,11 @@
       "codigo": 3,
       "valor": 210000
     },
-    "observaciones": ""
+    "observaciones": "",
+    "siigoId": "cb5a0637-8c75-46e2-9181-31c3a1f30966",
+    "siigoNumber": "FV-2-3314",
+    "cufe": null,
+    "siigoStatus": "Sincronizado",
+    "siigoSyncedAt": "2026-12-08T21:42:41.254Z"
   }
 ]
