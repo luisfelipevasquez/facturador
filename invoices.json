@@ -42335,8 +42335,7 @@
         "valor_unitario": 361.90476190476187,
         "iva": 1809.5238095238092,
         "iva_pct": 5,
-        "total": 37999.99999999999,
-        "molienda": "molido fino"
+        "total": 37999.99999999999
       },
       {
         "sku": "CGA",
@@ -42346,8 +42345,7 @@
         "valor_unitario": 198.09523809523807,
         "iva": 2476.190476190476,
         "iva_pct": 5,
-        "total": 51999.99999999999,
-        "molienda": "molido fino"
+        "total": 51999.99999999999
       },
       {
         "sku": "PANA",
@@ -42357,8 +42355,7 @@
         "valor_unitario": 289.5238095238095,
         "iva": 3619.0476190476193,
         "iva_pct": 5,
-        "total": 76000,
-        "molienda": "molido fino"
+        "total": 76000
       },
       {
         "sku": "DOM",
@@ -42394,8 +42391,7 @@
         "valor_unitario": 198.09523809523807,
         "iva": 2476.190476190476,
         "iva_pct": 5,
-        "total": 51999.99999999999,
-        "molienda": "grano"
+        "total": 51999.99999999999
       },
       {
         "sku": "DOM",
@@ -42433,8 +42429,7 @@
         "valor_unitario": 190.47619047619048,
         "iva": 3238.0952380952385,
         "iva_pct": 5,
-        "total": 68000,
-        "molienda": "grano"
+        "total": 68000
       },
       {
         "sku": "CMA",
@@ -42444,8 +42439,7 @@
         "valor_unitario": 190.47619047619048,
         "iva": 3238.0952380952385,
         "iva_pct": 5,
-        "total": 68000,
-        "molienda": "grano"
+        "total": 68000
       },
       {
         "sku": "DOM",
@@ -42481,8 +42475,7 @@
         "valor_unitario": 271.7086834733894,
         "iva": 4619.04761904762,
         "iva_pct": 5,
-        "total": 97000.00000000001,
-        "molienda": "grano"
+        "total": 97000.00000000001
       },
       {
         "sku": "JNA",
@@ -42492,8 +42485,7 @@
         "valor_unitario": 271.7086834733894,
         "iva": 4619.04761904762,
         "iva_pct": 5,
-        "total": 97000.00000000001,
-        "molienda": "grano"
+        "total": 97000.00000000001
       },
       {
         "sku": "MNA",
@@ -42503,8 +42495,7 @@
         "valor_unitario": 289.5238095238095,
         "iva": 3619.0476190476193,
         "iva_pct": 5,
-        "total": 76000,
-        "molienda": "grano"
+        "total": 76000
       },
       {
         "sku": "DOM",
@@ -42544,8 +42535,7 @@
         "iva_pct": 5,
         "total": 38000,
         "descuento_pct": 5,
-        "descuento_valor": 1904.761904761905,
-        "molienda": "molido medio"
+        "descuento_valor": 1904.761904761905
       },
       {
         "sku": "BHO72",
@@ -42557,8 +42547,7 @@
         "iva_pct": 5,
         "total": 38000,
         "descuento_pct": 5,
-        "descuento_valor": 1904.761904761905,
-        "molienda": "molido medio"
+        "descuento_valor": 1904.761904761905
       },
       {
         "sku": "BHO120",
@@ -42570,8 +42559,7 @@
         "iva_pct": 5,
         "total": 38000,
         "descuento_pct": 5,
-        "descuento_valor": 1904.761904761905,
-        "molienda": "molido medio"
+        "descuento_valor": 1904.761904761905
       },
       {
         "sku": "BNA",
@@ -42581,8 +42569,7 @@
         "valor_unitario": 190.47619047619048,
         "iva": 952.3809523809525,
         "iva_pct": 5,
-        "total": 20000.000000000004,
-        "molienda": "molido medio"
+        "total": 20000.000000000004
       },
       {
         "sku": "DOM",
@@ -42601,5 +42588,43 @@
       "valor": 152000
     },
     "observaciones": "Cada kit en su bolsita y los stickers pegados del natural en otra bolsita aparte"
+  },
+  {
+    "consecutivo": 3303,
+    "tipo_comprobante": 2,
+    "identificacion_tercero": "1037588594",
+    "nombre_tercero": "Alejandra Gómez",
+    "fecha_elaboracion": "2026-12-08",
+    "identificacion_vendedor": "901906362",
+    "items": [
+      {
+        "sku": "RLAC",
+        "producto": "Regional Lavado Caicedo",
+        "presentacion": "2500g",
+        "cantidad": 2500,
+        "valor_unitario": 80,
+        "iva": 10000,
+        "iva_pct": 5,
+        "total": 210000
+      },
+      {
+        "sku": "DOM",
+        "producto": "Domicilio",
+        "presentacion": "Local Mensajero",
+        "cantidad": 1,
+        "valor_unitario": 14000,
+        "iva": 0,
+        "iva_pct": 0,
+        "total": 0,
+        "descuento_pct": 100,
+        "descuento_valor": 14000
+      }
+    ],
+    "iva_total": 10000,
+    "forma_pago": {
+      "codigo": 3,
+      "valor": 210000
+    },
+    "observaciones": ""
   }
 ]
