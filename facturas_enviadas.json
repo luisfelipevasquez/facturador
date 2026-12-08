@@ -1475,8 +1475,11 @@
     "nombre": "Jose Jaramillo",
     "identificacion": "1114814912",
     "total": 104000,
-    "estado": "enviando",
-    "reservado_at": "2026-12-08T20:28:08.075Z"
+    "estado": "enviada",
+    "enviado_at": "2026-12-08T20:28:16.179Z",
+    "siigo_id": "c8f51343-f1b6-4258-8f57-651ab6badc99",
+    "siigo_numero": "FV-2-3296",
+    "cufe": ""
   },
   {
     "plataforma": "shopify",
@@ -1487,8 +1490,11 @@
     "nombre": "Daysi Barros",
     "identificacion": "0106752231",
     "total": 223000,
-    "estado": "enviando",
-    "reservado_at": "2026-12-08T20:28:08.075Z"
+    "estado": "enviada",
+    "enviado_at": "2026-12-08T20:28:16.179Z",
+    "siigo_id": "9ec584c9-c113-4f26-b5b5-016ad5850190",
+    "siigo_numero": "FV-2-3297",
+    "cufe": ""
   },
   {
     "plataforma": "shopify",
@@ -1499,8 +1505,11 @@
     "nombre": "Daniel Gil",
     "identificacion": "1098801636",
     "total": 267000,
-    "estado": "enviando",
-    "reservado_at": "2026-12-08T20:28:08.075Z"
+    "estado": "enviada",
+    "enviado_at": "2026-12-08T20:28:16.179Z",
+    "siigo_id": "5c9a1132-af41-4b59-b40d-df7ebe246126",
+    "siigo_numero": "FV-2-3298",
+    "cufe": ""
   },
   {
     "plataforma": "shopify",
@@ -1511,8 +1520,11 @@
     "nombre": "Anderson Bernal",
     "identificacion": "1037652940",
     "total": 102000,
-    "estado": "enviando",
-    "reservado_at": "2026-12-08T20:28:08.075Z"
+    "estado": "enviada",
+    "enviado_at": "2026-12-08T20:28:16.179Z",
+    "siigo_id": "12797dc0-c876-4471-a997-e9950df7e704",
+    "siigo_numero": "FV-2-3299",
+    "cufe": ""
   },
   {
     "plataforma": "shopify",
@@ -1523,7 +1535,10 @@
     "nombre": "Daniel Muñoz",
     "identificacion": "1128420145",
     "total": 204000,
-    "estado": "enviando",
-    "reservado_at": "2026-12-08T20:28:08.075Z"
+    "estado": "enviada",
+    "enviado_at": "2026-12-08T20:28:16.179Z",
+    "siigo_id": "a0c3aa54-3bb9-44db-b7bb-65ac3f75fb23",
+    "siigo_numero": "FV-2-3300",
+    "cufe": ""
   }
 ]
