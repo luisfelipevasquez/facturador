@@ -20227,5 +20227,25 @@
         "molienda": "molido fino"
       }
     ]
+  },
+  {
+    "consecutivo": 3299,
+    "fecha": "2026-12-08",
+    "tercero": "Javier Alexis Giron Perez",
+    "identificacion": "98658895",
+    "productos": "CMA 250g x250",
+    "domicilio": "Local Mensajero",
+    "total": 51999.99999999999,
+    "forma_pago": "T. Débito",
+    "status": "En proceso",
+    "client_type": "Antiguo",
+    "recoge": "No",
+    "items_molienda": [
+      {
+        "sku": "CMA",
+        "presentacion": "250g",
+        "molienda": "grano"
+      }
+    ]
   }
 ]
