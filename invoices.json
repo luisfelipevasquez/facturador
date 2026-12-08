@@ -42412,5 +42412,51 @@
       "valor": 51999.99999999999
     },
     "observaciones": ""
+  },
+  {
+    "consecutivo": 3300,
+    "tipo_comprobante": 2,
+    "identificacion_tercero": "1073525066",
+    "nombre_tercero": "Anggy Jirley Arguello Patarroyo",
+    "fecha_elaboracion": "2026-12-08",
+    "identificacion_vendedor": "901906362",
+    "items": [
+      {
+        "sku": "CGA",
+        "producto": "Cofermentado Galleta",
+        "presentacion": "340g",
+        "cantidad": 340,
+        "valor_unitario": 190.47619047619048,
+        "iva": 3238.0952380952385,
+        "iva_pct": 5,
+        "total": 68000
+      },
+      {
+        "sku": "CMA",
+        "producto": "Cofermentado Maracuyá",
+        "presentacion": "340g",
+        "cantidad": 340,
+        "valor_unitario": 190.47619047619048,
+        "iva": 3238.0952380952385,
+        "iva_pct": 5,
+        "total": 68000
+      },
+      {
+        "sku": "DOM",
+        "producto": "Domicilio",
+        "presentacion": "Nacional Transportadora",
+        "cantidad": 1,
+        "valor_unitario": 18000,
+        "iva": 0,
+        "iva_pct": 0,
+        "total": 18000
+      }
+    ],
+    "iva_total": 6476.190476190477,
+    "forma_pago": {
+      "codigo": 3,
+      "valor": 154000
+    },
+    "observaciones": ""
   }
 ]
