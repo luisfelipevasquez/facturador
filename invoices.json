@@ -42666,5 +42666,31 @@
     "cufe": null,
     "siigoStatus": "Sincronizado",
     "siigoSyncedAt": "2026-12-08T21:42:41.254Z"
+  },
+  {
+    "consecutivo": 3315,
+    "tipo_comprobante": 2,
+    "identificacion_tercero": "1107519222",
+    "nombre_tercero": "Marcela Rebellón Vélez",
+    "fecha_elaboracion": "2026-12-08",
+    "identificacion_vendedor": "901906362",
+    "items": [
+      {
+        "sku": "BNA",
+        "producto": "Blend Natural 56h",
+        "presentacion": "340g",
+        "cantidad": 340,
+        "valor_unitario": 148.45938375350138,
+        "iva": 2523.809523809524,
+        "iva_pct": 5,
+        "total": 53000
+      }
+    ],
+    "iva_total": 2523.809523809524,
+    "forma_pago": {
+      "codigo": 3,
+      "valor": 53000
+    },
+    "observaciones": ""
   }
 ]
