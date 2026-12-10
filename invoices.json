@@ -42974,5 +42974,53 @@
       "valor": 51000
     },
     "observaciones": "Molidos Moka\nLleva chocolates"
+  },
+  {
+    "consecutivo": 3322,
+    "tipo_comprobante": 2,
+    "identificacion_tercero": "66836925",
+    "nombre_tercero": "María Claudia Maldonado",
+    "fecha_elaboracion": "2026-12-10",
+    "identificacion_vendedor": "901906362",
+    "items": [
+      {
+        "sku": "CMA",
+        "producto": "Cofermentado Maracuyá",
+        "presentacion": "500g",
+        "cantidad": 1000,
+        "valor_unitario": 169.52380952380952,
+        "iva": 8476.190476190477,
+        "iva_pct": 5,
+        "total": 178000
+      },
+      {
+        "sku": "BRO",
+        "producto": "Bourbon Rosado",
+        "presentacion": "250g",
+        "cantidad": 500,
+        "valor_unitario": 289.5238095238095,
+        "iva": 7238.0952380952385,
+        "iva_pct": 5,
+        "total": 152000
+      },
+      {
+        "sku": "DOM",
+        "producto": "Domicilio",
+        "presentacion": "Nacional Transportadora",
+        "cantidad": 1,
+        "valor_unitario": 18000,
+        "iva": 0,
+        "iva_pct": 0,
+        "total": 0,
+        "descuento_pct": 100,
+        "descuento_valor": 18000
+      }
+    ],
+    "iva_total": 15714.285714285716,
+    "forma_pago": {
+      "codigo": 3,
+      "valor": 330000
+    },
+    "observaciones": ""
   }
 ]
