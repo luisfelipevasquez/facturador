@@ -1828,6 +1828,12 @@
       "shipping_ciudad": "Cota",
       "cod_dpto_envio": "25",
       "cod_ciudad_envio": "25307"
+    },
+    "wa": {
+      "at": "2026-12-10T22:26:10.052Z",
+      "status": "sent",
+      "wamid": "wamid.HBgMNTczMTc2MzUxNzgyFQIAERgSM0U0MEIyNDQ4NzlBQ0Q3REY1AA==",
+      "to": "573176351782"
     }
   }
 ]
