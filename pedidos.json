@@ -20502,5 +20502,30 @@
         "molienda": "molido medio"
       }
     ]
+  },
+  {
+    "consecutivo": 3321,
+    "fecha": "2026-12-10",
+    "tercero": "Luz Myriam Polania",
+    "identificacion": "23497107",
+    "productos": "RLAC 100g x100, BHO 100g x100",
+    "domicilio": "Local Mensajero",
+    "total": 51000,
+    "forma_pago": "T. Débito",
+    "status": "En proceso",
+    "client_type": "Antiguo",
+    "recoge": "No",
+    "items_molienda": [
+      {
+        "sku": "RLAC",
+        "presentacion": "100g",
+        "molienda": "molido fino"
+      },
+      {
+        "sku": "BHO",
+        "presentacion": "100g",
+        "molienda": "molido fino"
+      }
+    ]
   }
 ]
