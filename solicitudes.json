@@ -1908,6 +1908,12 @@
       "shipping_ciudad": "Dosquebradas",
       "cod_dpto_envio": "66",
       "cod_ciudad_envio": "66170"
+    },
+    "wa": {
+      "at": "2026-12-10T22:45:02.881Z",
+      "status": "sent",
+      "wamid": "wamid.HBgMNTczMjE3NzM0MzI5FQIAERgSQTI2MEIwQTMyNTc3NTc5NzdEAA==",
+      "to": "573217734329"
     }
   }
 ]
