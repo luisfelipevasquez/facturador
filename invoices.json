@@ -42732,5 +42732,41 @@
       "valor": 0
     },
     "observaciones": "Llegó abierto y se regó. Se repone"
+  },
+  {
+    "consecutivo": 3317,
+    "tipo_comprobante": 2,
+    "identificacion_tercero": "1026160991",
+    "nombre_tercero": "Juan Pablo Granados Tobón",
+    "fecha_elaboracion": "2026-12-09",
+    "identificacion_vendedor": "901906362",
+    "items": [
+      {
+        "sku": "BNA",
+        "producto": "Blend Natural 56h",
+        "presentacion": "500g",
+        "cantidad": 500,
+        "valor_unitario": 137.14285714285714,
+        "iva": 3428.5714285714284,
+        "iva_pct": 5,
+        "total": 72000
+      },
+      {
+        "sku": "DOM",
+        "producto": "Domicilio",
+        "presentacion": "Local Mensajero",
+        "cantidad": 1,
+        "valor_unitario": 14000,
+        "iva": 0,
+        "iva_pct": 0,
+        "total": 14000
+      }
+    ],
+    "iva_total": 3428.5714285714284,
+    "forma_pago": {
+      "codigo": 3,
+      "valor": 86000
+    },
+    "observaciones": ""
   }
 ]
