@@ -3342,5 +3342,21 @@
     "Teléfono móvil de contacto": "3218346098",
     "Estado": "Activo",
     "siigoId": "55c43d2e-9699-4a2c-b6fc-05287c39472e"
+  },
+  {
+    "Nombre tercero": "Dina Cabulo",
+    "Tipo de identificación": "22",
+    "Identificación": "1006405332",
+    "Dirección": "Carrera 29#12-16",
+    "Ciudad": "Yopal",
+    "Código departamento": "85",
+    "Código ciudad": "85001",
+    "Teléfono.": "3028200406",
+    "Correo electrónico": "dinacabulo1999@gmail.com",
+    "Nombres contacto": "Dina",
+    "Teléfono de oficina contacto": null,
+    "Teléfono móvil de contacto": "3028200406",
+    "Estado": "Activo",
+    "siigoId": "2ee4097c-37a1-43a4-a427-1ba224a4df53"
   }
 ]
