@@ -1722,5 +1722,55 @@
       "to": "573002486337"
     },
     "actualizado": "2026-12-07T23:13:04.034Z"
+  },
+  {
+    "id": "SOL-1796923884020-4exo9",
+    "estado": "pendiente",
+    "creado": "2026-12-10T17:31:24.020Z",
+    "cliente": {
+      "nombre": "Dina Cabulo",
+      "tipo_documento": "22",
+      "documento": "1006405332",
+      "email": "dinacabulo1999@gmail.com",
+      "celular": "3028200406",
+      "ciudad": "Yopal",
+      "direccion": "Carrera 29#12-16",
+      "observaciones": ""
+    },
+    "productos": [
+      {
+        "sku": "RLAA",
+        "nombre": "Regional Lavado Frutos Verdes",
+        "presentacion": "100g",
+        "molienda": "grano",
+        "cantidad": 1,
+        "precio": 17000
+      },
+      {
+        "sku": "DOM",
+        "nombre": "Domicilio",
+        "presentacion": "Envío Nacional",
+        "molienda": "",
+        "cantidad": 1,
+        "precio": 18000
+      }
+    ],
+    "total_estimado": 35000,
+    "siigo_customer_found": false,
+    "siigo_customer_id": "",
+    "envio": {
+      "registered_address": "Carrera 29#12-16",
+      "shipping_address_same_as_registered": true,
+      "shipping_address": "Carrera 29#12-16",
+      "customer_overrode_address": false,
+      "shipping_method": "Envío nacional por transportadora",
+      "shipping_base_cost": 18000,
+      "shipping_cost": 18000,
+      "free_shipping": false,
+      "shipping_departamento": "Casanare",
+      "shipping_ciudad": "Yopal",
+      "cod_dpto_envio": "85",
+      "cod_ciudad_envio": "85001"
+    }
   }
 ]
