@@ -3358,5 +3358,21 @@
     "Teléfono móvil de contacto": "3028200406",
     "Estado": "Activo",
     "siigoId": "2ee4097c-37a1-43a4-a427-1ba224a4df53"
+  },
+  {
+    "Nombre tercero": "María Claudia Maldonado",
+    "Tipo de identificación": "13",
+    "Identificación": "66836925",
+    "Dirección": "Calle 11# 6B03 casa 55 conjunto camino de Majuy",
+    "Ciudad": "Cota",
+    "Código departamento": "25",
+    "Código ciudad": "25307",
+    "Teléfono.": "3176351782",
+    "Correo electrónico": "Mariaclaudias17@gmail.com",
+    "Nombres contacto": "María",
+    "Teléfono de oficina contacto": null,
+    "Teléfono móvil de contacto": "3176351782",
+    "Estado": "Activo",
+    "siigoId": "8ce35b58-b670-4826-942f-a656294a9dfd"
   }
 ]
