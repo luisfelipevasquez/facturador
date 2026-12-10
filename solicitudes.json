@@ -1771,6 +1771,12 @@
       "shipping_ciudad": "Yopal",
       "cod_dpto_envio": "85",
       "cod_ciudad_envio": "85001"
+    },
+    "wa": {
+      "at": "2026-12-10T17:31:27.605Z",
+      "status": "sent",
+      "wamid": "wamid.HBgMNTczMDI4MjAwNDA2FQIAERgSOUVEMDg5MDc4QTVDRDBCRjg5AA==",
+      "to": "573028200406"
     }
   }
 ]
