@@ -1839,7 +1839,7 @@
   },
   {
     "id": "SOL-1796942699792-4hx99",
-    "estado": "pendiente",
+    "estado": "revisado",
     "creado": "2026-12-10T22:44:59.792Z",
     "cliente": {
       "nombre": "Maria Camila Cuervo",
@@ -1915,6 +1915,7 @@
       "status": "sent",
       "wamid": "wamid.HBgMNTczMjE3NzM0MzI5FQIAERgSQTI2MEIwQTMyNTc3NTc5NzdEAA==",
       "to": "573217734329"
-    }
+    },
+    "actualizado": "2026-12-10T23:25:23.889Z"
   }
 ]
