@@ -20387,7 +20387,7 @@
     "domicilio": "Nacional Transportadora",
     "total": 0,
     "forma_pago": "T. Débito",
-    "status": "Completado",
+    "status": "En proceso",
     "client_type": "Antiguo",
     "recoge": "No",
     "items_molienda": [
@@ -20407,7 +20407,7 @@
     "domicilio": "Local Mensajero",
     "total": 86000,
     "forma_pago": "T. Débito",
-    "status": "Completado",
+    "status": "En proceso",
     "client_type": "Antiguo",
     "recoge": "No",
     "items_molienda": [
@@ -20427,7 +20427,7 @@
     "domicilio": "Local Mensajero",
     "total": 72000,
     "forma_pago": "T. Débito",
-    "status": "Completado",
+    "status": "En proceso",
     "client_type": "Antiguo",
     "recoge": "No",
     "items_molienda": [
@@ -20435,6 +20435,31 @@
         "sku": "RLAC",
         "presentacion": "500g",
         "molienda": "molido medio"
+      }
+    ]
+  },
+  {
+    "consecutivo": 3319,
+    "fecha": "2026-12-10",
+    "tercero": "Dina Cabulo",
+    "identificacion": "1006405332",
+    "productos": "RLAA 100g x100, CMA 100g x100",
+    "domicilio": "Envío Nacional",
+    "total": 58000,
+    "forma_pago": "T. Débito",
+    "status": "En proceso",
+    "client_type": "Nuevo",
+    "recoge": "No",
+    "items_molienda": [
+      {
+        "sku": "RLAA",
+        "presentacion": "100g",
+        "molienda": "grano"
+      },
+      {
+        "sku": "CMA",
+        "presentacion": "100g",
+        "molienda": "grano"
       }
     ]
   }
