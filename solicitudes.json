@@ -1835,5 +1835,79 @@
       "wamid": "wamid.HBgMNTczMTc2MzUxNzgyFQIAERgSM0U0MEIyNDQ4NzlBQ0Q3REY1AA==",
       "to": "573176351782"
     }
+  },
+  {
+    "id": "SOL-1796942699792-4hx99",
+    "estado": "pendiente",
+    "creado": "2026-12-10T22:44:59.792Z",
+    "cliente": {
+      "nombre": "Maria Camila Cuervo",
+      "tipo_documento": "13",
+      "documento": "1030548602",
+      "email": "milacgraven@gmail.com",
+      "celular": "57 3217734329",
+      "ciudad": "Dosquebradas",
+      "direccion": "Carrera 2 No 18-02 Parque Residencial Mirador del Colibrí Manzana 4-Casa 9",
+      "observaciones": "Por favor entregar an Olga Nancy Gómez."
+    },
+    "productos": [
+      {
+        "sku": "RLAS",
+        "nombre": "Regional Lavado Frutos Amarillos",
+        "presentacion": "250g",
+        "molienda": "grano",
+        "cantidad": 1,
+        "precio": 38000
+      },
+      {
+        "sku": "RLAS",
+        "nombre": "Regional Lavado Frutos Amarillos",
+        "presentacion": "250g",
+        "molienda": "molido medio",
+        "cantidad": 1,
+        "precio": 38000
+      },
+      {
+        "sku": "CMA",
+        "nombre": "Maracuyá",
+        "presentacion": "250g",
+        "molienda": "grano",
+        "cantidad": 1,
+        "precio": 52000
+      },
+      {
+        "sku": "CMA",
+        "nombre": "Maracuyá",
+        "presentacion": "250g",
+        "molienda": "molido medio",
+        "cantidad": 1,
+        "precio": 52000
+      },
+      {
+        "sku": "BHO",
+        "nombre": "Honey 56 Horas",
+        "presentacion": "100g",
+        "molienda": "molido medio",
+        "cantidad": 1,
+        "precio": 20000
+      }
+    ],
+    "total_estimado": 200000,
+    "siigo_customer_found": true,
+    "siigo_customer_id": "0bfc7d71-3696-496c-87b7-2b8534e45fa6",
+    "envio": {
+      "registered_address": "Carrera 2 No 18-02 Parque Residencial Mirador del Colibrí Manzana 4-Casa 9",
+      "shipping_address_same_as_registered": true,
+      "shipping_address": "Carrera 2 No 18-02 Parque Residencial Mirador del Colibrí Manzana 4-Casa 9",
+      "customer_overrode_address": false,
+      "shipping_method": "Envío nacional por transportadora",
+      "shipping_base_cost": 18000,
+      "shipping_cost": 0,
+      "free_shipping": true,
+      "shipping_departamento": "Risaralda",
+      "shipping_ciudad": "Dosquebradas",
+      "cod_dpto_envio": "66",
+      "cod_ciudad_envio": "66170"
+    }
   }
 ]
