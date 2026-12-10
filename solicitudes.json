@@ -1779,5 +1779,55 @@
       "to": "573028200406"
     },
     "actualizado": "2026-12-10T22:01:57.396Z"
+  },
+  {
+    "id": "SOL-1796941565866-xykrk",
+    "estado": "pendiente",
+    "creado": "2026-12-10T22:26:05.866Z",
+    "cliente": {
+      "nombre": "María Claudia Maldonado",
+      "tipo_documento": "13",
+      "documento": "66836925",
+      "email": "Mariaclaudias17@gmail.com",
+      "celular": "3176351782",
+      "ciudad": "Cota",
+      "direccion": "Calle 11# 6B03 casa 55 conjunto camino de Majuy",
+      "observaciones": ""
+    },
+    "productos": [
+      {
+        "sku": "CMA",
+        "nombre": "Maracuyá",
+        "presentacion": "500g",
+        "molienda": "grano",
+        "cantidad": 2,
+        "precio": 89000
+      },
+      {
+        "sku": "BRO",
+        "nombre": "Bourbon Rosado",
+        "presentacion": "250g",
+        "molienda": "grano",
+        "cantidad": 2,
+        "precio": 76000
+      }
+    ],
+    "total_estimado": 330000,
+    "siigo_customer_found": false,
+    "siigo_customer_id": "",
+    "envio": {
+      "registered_address": "Calle 11# 6B03 casa 55 conjunto camino de Majuy",
+      "shipping_address_same_as_registered": true,
+      "shipping_address": "Calle 11# 6B03 casa 55 conjunto camino de Majuy",
+      "customer_overrode_address": false,
+      "shipping_method": "Envío nacional por transportadora",
+      "shipping_base_cost": 18000,
+      "shipping_cost": 0,
+      "free_shipping": true,
+      "shipping_departamento": "Cundinamarca",
+      "shipping_ciudad": "Cota",
+      "cod_dpto_envio": "25",
+      "cod_ciudad_envio": "25307"
+    }
   }
 ]
