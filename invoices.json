@@ -42692,5 +42692,45 @@
       "valor": 53000
     },
     "observaciones": ""
+  },
+  {
+    "consecutivo": 3316,
+    "tipo_comprobante": 2,
+    "identificacion_tercero": "1104937239",
+    "nombre_tercero": "Juan Pablo Torres Arias",
+    "fecha_elaboracion": "2026-12-09",
+    "identificacion_vendedor": "901906362",
+    "items": [
+      {
+        "sku": "CMA",
+        "producto": "Cofermentado Maracuyá",
+        "presentacion": "100g",
+        "cantidad": 100,
+        "valor_unitario": 219.04761904761904,
+        "iva": 0,
+        "iva_pct": 5,
+        "total": 0,
+        "descuento_pct": 100,
+        "descuento_valor": 21904.761904761905
+      },
+      {
+        "sku": "DOM",
+        "producto": "Domicilio",
+        "presentacion": "Nacional Transportadora",
+        "cantidad": 1,
+        "valor_unitario": 18000,
+        "iva": 0,
+        "iva_pct": 0,
+        "total": 0,
+        "descuento_pct": 100,
+        "descuento_valor": 18000
+      }
+    ],
+    "iva_total": 0,
+    "forma_pago": {
+      "codigo": 3,
+      "valor": 0
+    },
+    "observaciones": "Llegó abierto y se regó. Se repone"
   }
 ]
