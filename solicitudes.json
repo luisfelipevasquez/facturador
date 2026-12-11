@@ -1920,7 +1920,7 @@
   },
   {
     "id": "SOL-1797004563181-nzsla",
-    "estado": "pendiente",
+    "estado": "revisado",
     "creado": "2026-12-11T15:56:03.181Z",
     "cliente": {
       "nombre": "sergio Alejandro burbano mena",
@@ -1996,6 +1996,7 @@
       "status": "sent",
       "wamid": "wamid.HBgMNTczMTI1NjY4ODMxFQIAERgSQjUxQjUyQUM5MjZBMjQzM0Q5AA==",
       "to": "573125668831"
-    }
+    },
+    "actualizado": "2026-12-11T16:51:43.848Z"
   }
 ]
