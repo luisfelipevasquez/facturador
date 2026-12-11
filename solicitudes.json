@@ -1917,5 +1917,79 @@
       "to": "573217734329"
     },
     "actualizado": "2026-12-10T23:25:23.889Z"
+  },
+  {
+    "id": "SOL-1797004563181-nzsla",
+    "estado": "pendiente",
+    "creado": "2026-12-11T15:56:03.181Z",
+    "cliente": {
+      "nombre": "sergio Alejandro burbano mena",
+      "tipo_documento": "13",
+      "documento": "1004133342",
+      "email": "sergioburbano05@gmail.com",
+      "celular": "3125668831",
+      "ciudad": "Bogotá D.C.",
+      "direccion": "Calle 153-#73-31 Torre 2 Apto 2514",
+      "observaciones": "Buenavista living Calle 153-#73-31Torre 2 Apto 2514"
+    },
+    "productos": [
+      {
+        "sku": "BHO120",
+        "nombre": "Honey 120 Horas",
+        "presentacion": "100g",
+        "molienda": "grano",
+        "cantidad": 1,
+        "precio": 20000
+      },
+      {
+        "sku": "BRO",
+        "nombre": "Bourbon Rosado",
+        "presentacion": "100g",
+        "molienda": "grano",
+        "cantidad": 1,
+        "precio": 38000
+      },
+      {
+        "sku": "RLAS",
+        "nombre": "Regional Lavado Frutos Amarillos",
+        "presentacion": "100g",
+        "molienda": "grano",
+        "cantidad": 1,
+        "precio": 17000
+      },
+      {
+        "sku": "CMA",
+        "nombre": "Maracuyá",
+        "presentacion": "100g",
+        "molienda": "grano",
+        "cantidad": 1,
+        "precio": 23000
+      },
+      {
+        "sku": "DOM",
+        "nombre": "Domicilio",
+        "presentacion": "Envío Nacional",
+        "molienda": "",
+        "cantidad": 1,
+        "precio": 18000
+      }
+    ],
+    "total_estimado": 116000,
+    "siigo_customer_found": false,
+    "siigo_customer_id": "",
+    "envio": {
+      "registered_address": "Calle 153-#73-31 Torre 2 Apto 2514",
+      "shipping_address_same_as_registered": true,
+      "shipping_address": "Calle 153-#73-31 Torre 2 Apto 2514",
+      "customer_overrode_address": false,
+      "shipping_method": "Envío nacional por transportadora",
+      "shipping_base_cost": 18000,
+      "shipping_cost": 18000,
+      "free_shipping": false,
+      "shipping_departamento": "Bogotá D.C.",
+      "shipping_ciudad": "Bogotá D.C.",
+      "cod_dpto_envio": "11",
+      "cod_ciudad_envio": "11001"
+    }
   }
 ]
