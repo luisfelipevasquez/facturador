@@ -3374,5 +3374,21 @@
     "Teléfono móvil de contacto": "3176351782",
     "Estado": "Activo",
     "siigoId": "8ce35b58-b670-4826-942f-a656294a9dfd"
+  },
+  {
+    "Nombre tercero": "sergio Alejandro burbano mena",
+    "Tipo de identificación": "13",
+    "Identificación": "1004133342",
+    "Dirección": "Calle 153-#73-31 Torre 2 Apto 2514",
+    "Ciudad": "Bogotá D.C.",
+    "Código departamento": "11",
+    "Código ciudad": "11001",
+    "Teléfono.": "3125668831",
+    "Correo electrónico": "sergioburbano05@gmail.com",
+    "Nombres contacto": "sergio Alejandro",
+    "Teléfono de oficina contacto": null,
+    "Teléfono móvil de contacto": "3125668831",
+    "Estado": "Activo",
+    "siigoId": "1e7e5b4d-2b39-4b57-aba2-d5e3138bb399"
   }
 ]
