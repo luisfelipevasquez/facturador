@@ -20512,7 +20512,7 @@
     "domicilio": "Local Mensajero",
     "total": 51000,
     "forma_pago": "T. Débito",
-    "status": "Completado",
+    "status": "En proceso",
     "client_type": "Antiguo",
     "recoge": "No",
     "items_molienda": [
@@ -20706,7 +20706,7 @@
   {
     "consecutivo": 3327,
     "fecha": "2026-12-11",
-    "tercero": "1004133342",
+    "tercero": "sergio Alejandro burbano mena",
     "identificacion": "1004133342",
     "productos": "BHO120 100g x100, BRO 100g x100, RLAS 100g x100, CMA 100g x100",
     "domicilio": "Envío Nacional",
@@ -20747,7 +20747,7 @@
     "domicilio": "Nacional Transportadora",
     "total": 239000,
     "forma_pago": "T. Débito",
-    "status": "En proceso",
+    "status": "Completado",
     "client_type": "Antiguo",
     "recoge": "No",
     "items_molienda": [
