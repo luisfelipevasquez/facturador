@@ -2001,7 +2001,7 @@
   },
   {
     "id": "SOL-1797016908089-hbvmy",
-    "estado": "pendiente",
+    "estado": "completado",
     "creado": "2026-12-11T19:21:48.089Z",
     "cliente": {
       "nombre": "Silvana Jaramillo",
@@ -2061,7 +2061,8 @@
       "status": "sent",
       "wamid": "wamid.HBgMNTczMTY4MzQ4NTU3FQIAERgSNDQxRDNCRjg2MjAyNzU1MTdBAA==",
       "to": "573168348557"
-    }
+    },
+    "actualizado": "2026-12-12T19:30:58.802Z"
   },
   {
     "id": "SOL-1797103290300-84lq6",
