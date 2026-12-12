@@ -2131,6 +2131,12 @@
       "shipping_ciudad": "Anorí",
       "cod_dpto_envio": "05",
       "cod_ciudad_envio": "05040"
+    },
+    "wa": {
+      "at": "2026-12-12T19:21:32.752Z",
+      "status": "sent",
+      "wamid": "wamid.HBgMNTczMTI4NzU2MzgzFQIAERgSMDQ3NkUzNjA3RTgwNkNFMDdBAA==",
+      "to": "573128756383"
     }
   }
 ]
