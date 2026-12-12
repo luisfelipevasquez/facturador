@@ -43505,8 +43505,7 @@
         "valor_unitario": 198.09523809523807,
         "iva": 2476.190476190476,
         "iva_pct": 5,
-        "total": 51999.99999999999,
-        "molienda": "molido medio"
+        "total": 51999.99999999999
       },
       {
         "sku": "CHLA",
@@ -43516,8 +43515,7 @@
         "valor_unitario": 190.47619047619048,
         "iva": 2380.952380952381,
         "iva_pct": 5,
-        "total": 50000,
-        "molienda": "molido medio"
+        "total": 50000
       },
       {
         "sku": "CAMA",
@@ -43563,8 +43561,7 @@
         "valor_unitario": 361.90476190476187,
         "iva": 1809.5238095238092,
         "iva_pct": 5,
-        "total": 37999.99999999999,
-        "molienda": "grano"
+        "total": 37999.99999999999
       },
       {
         "sku": "CGA",
@@ -43574,8 +43571,7 @@
         "valor_unitario": 169.52380952380952,
         "iva": 4238.0952380952385,
         "iva_pct": 5,
-        "total": 89000,
-        "molienda": "grano"
+        "total": 89000
       },
       {
         "sku": "DOM",
@@ -43611,8 +43607,7 @@
         "valor_unitario": 220.95238095238093,
         "iva": 2761.904761904762,
         "iva_pct": 5,
-        "total": 58000,
-        "molienda": "grano"
+        "total": 58000
       },
       {
         "sku": "RLAC",
@@ -43622,8 +43617,7 @@
         "valor_unitario": 144.76190476190476,
         "iva": 1809.5238095238096,
         "iva_pct": 5,
-        "total": 38000,
-        "molienda": "grano"
+        "total": 38000
       },
       {
         "sku": "CMA",
@@ -43633,8 +43627,7 @@
         "valor_unitario": 169.52380952380952,
         "iva": 4238.0952380952385,
         "iva_pct": 5,
-        "total": 89000,
-        "molienda": "grano"
+        "total": 89000
       },
       {
         "sku": "BNA120",
@@ -43644,8 +43637,7 @@
         "valor_unitario": 160,
         "iva": 2000,
         "iva_pct": 5,
-        "total": 42000,
-        "molienda": "grano"
+        "total": 42000
       },
       {
         "sku": "DOM",
@@ -43666,5 +43658,51 @@
       "valor": 227000
     },
     "observaciones": "Enviar el 24 o después"
+  },
+  {
+    "consecutivo": 3332,
+    "tipo_comprobante": 2,
+    "identificacion_tercero": "1152207799",
+    "nombre_tercero": "Edwar Camilo Castrillón Rivera",
+    "fecha_elaboracion": "2026-12-12",
+    "identificacion_vendedor": "901906362",
+    "items": [
+      {
+        "sku": "RLAA",
+        "producto": "Regional Lavado Andes",
+        "presentacion": "500g",
+        "cantidad": 500,
+        "valor_unitario": 110.47619047619047,
+        "iva": 2761.904761904762,
+        "iva_pct": 5,
+        "total": 58000
+      },
+      {
+        "sku": "JNA",
+        "producto": "Java Natural",
+        "presentacion": "100g",
+        "cantidad": 100,
+        "valor_unitario": 361.90476190476187,
+        "iva": 1809.5238095238092,
+        "iva_pct": 5,
+        "total": 37999.99999999999
+      },
+      {
+        "sku": "DOM",
+        "producto": "Domicilio",
+        "presentacion": "Local Mensajero",
+        "cantidad": 1,
+        "valor_unitario": 14000,
+        "iva": 0,
+        "iva_pct": 0,
+        "total": 14000
+      }
+    ],
+    "iva_total": 4571.428571428571,
+    "forma_pago": {
+      "codigo": 3,
+      "valor": 110000
+    },
+    "observaciones": ""
   }
 ]
