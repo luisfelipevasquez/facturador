@@ -43505,7 +43505,8 @@
         "valor_unitario": 198.09523809523807,
         "iva": 2476.190476190476,
         "iva_pct": 5,
-        "total": 51999.99999999999
+        "total": 51999.99999999999,
+        "molienda": "molido medio"
       },
       {
         "sku": "CHLA",
@@ -43515,7 +43516,8 @@
         "valor_unitario": 190.47619047619048,
         "iva": 2380.952380952381,
         "iva_pct": 5,
-        "total": 50000
+        "total": 50000,
+        "molienda": "molido medio"
       },
       {
         "sku": "CAMA",
@@ -43543,6 +43545,6 @@
       "codigo": 3,
       "valor": 146000
     },
-    "observaciones": "El kit 3 jarra infusora y cáscara va en caja armada para otra dirección, los otros dos van en caja desarmada. Todas blancas. Pocillo tipo prensa blanco con maracuyá y el negro con chiroso"
+    "observaciones": "El kit 3 jarra infusora y cáscara va en caja armada, los otros dos van en caja desarmada. Todas blancas. Pocillo tipo prensa blanco con maracuyá y el negro con chiroso para otra dirección"
   }
 ]
