@@ -2066,7 +2066,7 @@
   },
   {
     "id": "SOL-1797103290300-84lq6",
-    "estado": "pendiente",
+    "estado": "revisado",
     "creado": "2026-12-12T19:21:30.300Z",
     "cliente": {
       "nombre": "Henry Palacio",
@@ -2138,6 +2138,7 @@
       "status": "sent",
       "wamid": "wamid.HBgMNTczMTI4NzU2MzgzFQIAERgSMDQ3NkUzNjA3RTgwNkNFMDdBAA==",
       "to": "573128756383"
-    }
+    },
+    "actualizado": "2026-12-12T19:31:01.176Z"
   }
 ]
