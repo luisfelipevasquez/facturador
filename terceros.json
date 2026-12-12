@@ -3406,5 +3406,21 @@
     "Teléfono móvil de contacto": "3168348557",
     "Estado": "Activo",
     "siigoId": "e85a3101-6c08-4091-881d-21fde528f37a"
+  },
+  {
+    "Nombre tercero": "Henry Palacio",
+    "Tipo de identificación": "13",
+    "Identificación": "1018346622",
+    "Dirección": "Carrera 35 # 28 40 plaza de feria (droguería universal)",
+    "Ciudad": "Anorí",
+    "Código departamento": "05",
+    "Código ciudad": "05040",
+    "Teléfono.": "3128756383",
+    "Correo electrónico": "henrypalacio2@gmail.com",
+    "Nombres contacto": "Henry",
+    "Teléfono de oficina contacto": null,
+    "Teléfono móvil de contacto": "3128756383",
+    "Estado": "Activo",
+    "siigoId": "509b178b-85e7-4812-a809-3f434a337740"
   }
 ]
