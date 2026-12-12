@@ -43505,8 +43505,7 @@
         "valor_unitario": 198.09523809523807,
         "iva": 2476.190476190476,
         "iva_pct": 5,
-        "total": 51999.99999999999,
-        "molienda": "molido medio"
+        "total": 51999.99999999999
       },
       {
         "sku": "CHLA",
@@ -43516,8 +43515,7 @@
         "valor_unitario": 190.47619047619048,
         "iva": 2380.952380952381,
         "iva_pct": 5,
-        "total": 50000,
-        "molienda": "molido medio"
+        "total": 50000
       },
       {
         "sku": "CAMA",
@@ -43546,5 +43544,51 @@
       "valor": 146000
     },
     "observaciones": "El kit 3 jarra infusora y cáscara va a la dirección de ella, los otros dos van a nombre de Nancy Carmona a otra dirección y todos en caja desarmada. Todas blancas. Pocillo tipo prensa blanco con maracuyá y el negro con chiroso"
+  },
+  {
+    "consecutivo": 3330,
+    "tipo_comprobante": 2,
+    "identificacion_tercero": "1039624122",
+    "nombre_tercero": "Silvana Jaramillo",
+    "fecha_elaboracion": "2026-12-12",
+    "identificacion_vendedor": "901906362",
+    "items": [
+      {
+        "sku": "BRO",
+        "producto": "Bourbon Rosado",
+        "presentacion": "100g",
+        "cantidad": 100,
+        "valor_unitario": 361.90476190476187,
+        "iva": 1809.5238095238092,
+        "iva_pct": 5,
+        "total": 37999.99999999999
+      },
+      {
+        "sku": "CGA",
+        "producto": "Cofermentado Galleta",
+        "presentacion": "500g",
+        "cantidad": 500,
+        "valor_unitario": 169.52380952380952,
+        "iva": 4238.0952380952385,
+        "iva_pct": 5,
+        "total": 89000
+      },
+      {
+        "sku": "DOM",
+        "producto": "Domicilio",
+        "presentacion": "Local Mensajero",
+        "cantidad": 1,
+        "valor_unitario": 14000,
+        "iva": 0,
+        "iva_pct": 0,
+        "total": 14000
+      }
+    ],
+    "iva_total": 6047.619047619048,
+    "forma_pago": {
+      "codigo": 3,
+      "valor": 141000
+    },
+    "observaciones": ""
   }
 ]
