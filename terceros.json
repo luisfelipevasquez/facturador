@@ -3390,5 +3390,21 @@
     "Teléfono móvil de contacto": "3125668831",
     "Estado": "Activo",
     "siigoId": "1e7e5b4d-2b39-4b57-aba2-d5e3138bb399"
+  },
+  {
+    "Nombre tercero": "Silvana Jaramillo",
+    "Tipo de identificación": "13",
+    "Identificación": "1039624122",
+    "Dirección": "Carrera 88 #92f-03. Bloque 1 Apartanento 501. Manzana E Brisas de Robledo",
+    "Ciudad": "Medellín",
+    "Código departamento": "05",
+    "Código ciudad": "05001",
+    "Teléfono.": "3168348557",
+    "Correo electrónico": "xilenajm@hotmail.com",
+    "Nombres contacto": "Silvana",
+    "Teléfono de oficina contacto": null,
+    "Teléfono móvil de contacto": "3168348557",
+    "Estado": "Activo",
+    "siigoId": "e85a3101-6c08-4091-881d-21fde528f37a"
   }
 ]
