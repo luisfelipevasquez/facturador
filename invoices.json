@@ -43488,5 +43488,61 @@
       "valor": 239000
     },
     "observaciones": "Novenario Caja blanca"
+  },
+  {
+    "consecutivo": 3329,
+    "tipo_comprobante": 2,
+    "identificacion_tercero": "42690616",
+    "nombre_tercero": "Angélica María López Velásquez",
+    "fecha_elaboracion": "2026-12-12",
+    "identificacion_vendedor": "901906362",
+    "items": [
+      {
+        "sku": "CMA",
+        "producto": "Cofermentado Maracuyá",
+        "presentacion": "250g",
+        "cantidad": 250,
+        "valor_unitario": 198.09523809523807,
+        "iva": 2476.190476190476,
+        "iva_pct": 5,
+        "total": 51999.99999999999
+      },
+      {
+        "sku": "CHLA",
+        "producto": "Chiroso Lavado",
+        "presentacion": "250g",
+        "cantidad": 250,
+        "valor_unitario": 190.47619047619048,
+        "iva": 2380.952380952381,
+        "iva_pct": 5,
+        "total": 50000
+      },
+      {
+        "sku": "CAMA",
+        "producto": "Cáscara de Maragogype",
+        "presentacion": "Bolsa",
+        "cantidad": 1,
+        "valor_unitario": 30000,
+        "iva": 0,
+        "iva_pct": 0,
+        "total": 30000
+      },
+      {
+        "sku": "DOM",
+        "producto": "Domicilio",
+        "presentacion": "Local Mensajero",
+        "cantidad": 1,
+        "valor_unitario": 14000,
+        "iva": 0,
+        "iva_pct": 0,
+        "total": 14000
+      }
+    ],
+    "iva_total": 4857.142857142857,
+    "forma_pago": {
+      "codigo": 3,
+      "valor": 146000
+    },
+    "observaciones": "El kit 3 jarra infusora y cáscara va en caja armada para otra dirección, los otros dos van en caja desarmada. Todas blancas. Pocillo tipo prensa blanco con maracuyá y el negro con chiroso"
   }
 ]
