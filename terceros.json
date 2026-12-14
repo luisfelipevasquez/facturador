@@ -3422,5 +3422,21 @@
     "Teléfono móvil de contacto": "3128756383",
     "Estado": "Activo",
     "siigoId": "509b178b-85e7-4812-a809-3f434a337740"
+  },
+  {
+    "Nombre tercero": "Andres Montoya",
+    "Tipo de identificación": "13",
+    "Identificación": "15518939",
+    "Dirección": "Cra 46 # 74sur-40 Torre Cipriano Apto 603",
+    "Ciudad": "Sabaneta",
+    "Código departamento": "05",
+    "Código ciudad": "05631",
+    "Teléfono.": "3113194061",
+    "Correo electrónico": "andresm-0110@hotmail.com",
+    "Nombres contacto": "Andres",
+    "Teléfono de oficina contacto": null,
+    "Teléfono móvil de contacto": "3113194061",
+    "Estado": "Activo",
+    "siigoId": "5e55e78f-8f94-4535-9af9-9898fdd2433d"
   }
 ]
