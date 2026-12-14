@@ -43760,5 +43760,53 @@
       "valor": 131999.99999999997
     },
     "observaciones": ""
+  },
+  {
+    "consecutivo": 3334,
+    "tipo_comprobante": 2,
+    "identificacion_tercero": "1020407113",
+    "nombre_tercero": "Luz Adriana Ortiz",
+    "fecha_elaboracion": "2026-12-13",
+    "identificacion_vendedor": "901906362",
+    "items": [
+      {
+        "sku": "PANA",
+        "producto": "Papayo Natural",
+        "presentacion": "340g",
+        "cantidad": 340,
+        "valor_unitario": 271.7086834733894,
+        "iva": 4619.04761904762,
+        "iva_pct": 5,
+        "total": 97000.00000000001
+      },
+      {
+        "sku": "RLAC",
+        "producto": "Regional Lavado Caicedo",
+        "presentacion": "2500g",
+        "cantidad": 2500,
+        "valor_unitario": 80,
+        "iva": 10000,
+        "iva_pct": 5,
+        "total": 210000
+      },
+      {
+        "sku": "DOM",
+        "producto": "Domicilio",
+        "presentacion": "Nacional Transportadora",
+        "cantidad": 1,
+        "valor_unitario": 18000,
+        "iva": 0,
+        "iva_pct": 0,
+        "total": 0,
+        "descuento_pct": 100,
+        "descuento_valor": 18000
+      }
+    ],
+    "iva_total": 14619.04761904762,
+    "forma_pago": {
+      "codigo": 3,
+      "valor": 307000
+    },
+    "observaciones": ""
   }
 ]
