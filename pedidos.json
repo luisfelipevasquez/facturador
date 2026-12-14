@@ -20997,5 +20997,35 @@
         "molienda": "molido grueso"
       }
     ]
+  },
+  {
+    "consecutivo": 3336,
+    "fecha": "2026-12-14",
+    "tercero": "Andres Montoya",
+    "identificacion": "15518939",
+    "productos": "BRO 100g x100, BHO120 100g x100, BBO 100g x100",
+    "domicilio": "Local Mensajero",
+    "total": 98000,
+    "forma_pago": "T. Débito",
+    "status": "En proceso",
+    "client_type": "Nuevo",
+    "recoge": "No",
+    "items_molienda": [
+      {
+        "sku": "BRO",
+        "presentacion": "100g",
+        "molienda": "molido medio"
+      },
+      {
+        "sku": "BHO120",
+        "presentacion": "100g",
+        "molienda": "molido medio"
+      },
+      {
+        "sku": "BBO",
+        "presentacion": "100g",
+        "molienda": "molido medio"
+      }
+    ]
   }
 ]
