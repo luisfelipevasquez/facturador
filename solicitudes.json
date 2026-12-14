@@ -2143,7 +2143,7 @@
   },
   {
     "id": "SOL-1797197204043-4blgy",
-    "estado": "pendiente",
+    "estado": "revisado",
     "creado": "2026-12-13T21:26:44.043Z",
     "cliente": {
       "nombre": "Luz Adriana Ortiz",
@@ -2199,6 +2199,7 @@
       "status": "sent",
       "wamid": "wamid.HBgMNTczMDAyMzcwNTgwFQIAERgSODk4NDZFNkNEMkE1Mjc3MTZFAA==",
       "to": "573002370580"
-    }
+    },
+    "actualizado": "2026-12-14T05:01:23.987Z"
   }
 ]
