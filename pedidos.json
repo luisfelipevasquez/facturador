@@ -21003,9 +21003,9 @@
     "fecha": "2026-12-14",
     "tercero": "Andres Montoya",
     "identificacion": "15518939",
-    "productos": "BRO 100g x100, BHO120 100g x100, BBO 100g x100",
+    "productos": "BRO 100g x100, BHO120 250g x250, BBO 250g x250",
     "domicilio": "Local Mensajero",
-    "total": 98000,
+    "total": 152000,
     "forma_pago": "T. Débito",
     "status": "Completado",
     "client_type": "Nuevo",
@@ -21018,12 +21018,12 @@
       },
       {
         "sku": "BHO120",
-        "presentacion": "100g",
+        "presentacion": "250g",
         "molienda": "molido medio"
       },
       {
         "sku": "BBO",
-        "presentacion": "100g",
+        "presentacion": "250g",
         "molienda": "molido medio"
       }
     ]
@@ -21184,6 +21184,31 @@
       {
         "sku": "CGA",
         "presentacion": "100g",
+        "molienda": "grano"
+      }
+    ]
+  },
+  {
+    "consecutivo": 3341,
+    "fecha": "2026-12-15",
+    "tercero": "José Alfredo Pájaro Orozco",
+    "identificacion": "1028038048",
+    "productos": "RLAA 250g x250, BNA 250g x250",
+    "domicilio": "Nacional Transportadora",
+    "total": 98000,
+    "forma_pago": "T. Débito",
+    "status": "En proceso",
+    "client_type": "Antiguo",
+    "recoge": "No",
+    "items_molienda": [
+      {
+        "sku": "RLAA",
+        "presentacion": "250g",
+        "molienda": "grano"
+      },
+      {
+        "sku": "BNA",
+        "presentacion": "250g",
         "molienda": "grano"
       }
     ]
