@@ -43920,5 +43920,43 @@
       "valor": 98000
     },
     "observaciones": "Pago contraentrega 98.000"
+  },
+  {
+    "consecutivo": 3337,
+    "tipo_comprobante": 2,
+    "identificacion_tercero": "1022376180",
+    "nombre_tercero": "Alejandra Flechas",
+    "fecha_elaboracion": "2026-12-14",
+    "identificacion_vendedor": "901906362",
+    "items": [
+      {
+        "sku": "BNA120",
+        "producto": "Blend Natural 120h",
+        "presentacion": "2500g",
+        "cantidad": 2500,
+        "valor_unitario": 110.47619047619047,
+        "iva": 13809.52380952381,
+        "iva_pct": 5,
+        "total": 289999.99999999994
+      },
+      {
+        "sku": "DOM",
+        "producto": "Domicilio",
+        "presentacion": "Nacional Transportadora",
+        "cantidad": 1,
+        "valor_unitario": 18000,
+        "iva": 0,
+        "iva_pct": 0,
+        "total": 0,
+        "descuento_pct": 100,
+        "descuento_valor": 18000
+      }
+    ],
+    "iva_total": 13809.52380952381,
+    "forma_pago": {
+      "codigo": 3,
+      "valor": 289999.99999999994
+    },
+    "observaciones": ""
   }
 ]
