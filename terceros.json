@@ -3454,5 +3454,21 @@
     "Teléfono móvil de contacto": "3188003367",
     "Estado": "Activo",
     "siigoId": "a301d3ce-ce5e-4689-8574-5eb06b123a1e"
+  },
+  {
+    "Nombre tercero": "Carolina Ospina",
+    "Tipo de identificación": "13",
+    "Identificación": "43974625",
+    "Dirección": "Cra 38 # 26-343 Castellón de Sandiego Apto1901",
+    "Ciudad": "Medellín",
+    "Código departamento": "05",
+    "Código ciudad": "05001",
+    "Teléfono.": "313 6186735",
+    "Correo electrónico": "fecarolina2024@gmail.com",
+    "Nombres contacto": "Carolina",
+    "Teléfono de oficina contacto": null,
+    "Teléfono móvil de contacto": "313 6186735",
+    "Estado": "Activo",
+    "siigoId": "c75d11f6-4cea-472f-b4fa-caefed39d4df"
   }
 ]
