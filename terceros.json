@@ -3438,5 +3438,21 @@
     "Teléfono móvil de contacto": "3113194061",
     "Estado": "Activo",
     "siigoId": "5e55e78f-8f94-4535-9af9-9898fdd2433d"
+  },
+  {
+    "Nombre tercero": "Gymel Baquero",
+    "Tipo de identificación": "13",
+    "Identificación": "1021806878",
+    "Dirección": "Cra 48A No65F-27 Ed. Prado de San Angel",
+    "Ciudad": "Medellín",
+    "Código departamento": "05",
+    "Código ciudad": "05001",
+    "Teléfono.": "3188003367",
+    "Correo electrónico": "baquerogymel@gmail.com",
+    "Nombres contacto": "Gymel",
+    "Teléfono de oficina contacto": null,
+    "Teléfono móvil de contacto": "3188003367",
+    "Estado": "Activo",
+    "siigoId": "a301d3ce-ce5e-4689-8574-5eb06b123a1e"
   }
 ]
