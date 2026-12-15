@@ -3470,5 +3470,21 @@
     "Teléfono móvil de contacto": "313 6186735",
     "Estado": "Activo",
     "siigoId": "c75d11f6-4cea-472f-b4fa-caefed39d4df"
+  },
+  {
+    "Nombre tercero": "María Helena Parra",
+    "Tipo de identificación": "13",
+    "Identificación": "53050235",
+    "Dirección": "Cra 39e #48f sur-150 Mississippi de la Cuenca TO4 Apto9815",
+    "Ciudad": "Envigado",
+    "Código departamento": "05",
+    "Código ciudad": "05266",
+    "Teléfono.": "3154991662",
+    "Correo electrónico": "mahelenaparra@gmail.com",
+    "Nombres contacto": "María",
+    "Teléfono de oficina contacto": null,
+    "Teléfono móvil de contacto": "3154991662",
+    "Estado": "Activo",
+    "siigoId": "21bdc2d8-994e-4bb0-afb1-fcbb984fbcc4"
   }
 ]
