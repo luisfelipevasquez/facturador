@@ -43881,27 +43881,30 @@
         "valor_unitario": 361.90476190476187,
         "iva": 1809.5238095238092,
         "iva_pct": 5,
-        "total": 37999.99999999999
+        "total": 37999.99999999999,
+        "molienda": "molido medio"
       },
       {
         "sku": "BHO120",
         "producto": "Blend Honey 120h",
-        "presentacion": "100g",
-        "cantidad": 100,
-        "valor_unitario": 190.47619047619048,
-        "iva": 952.3809523809525,
+        "presentacion": "250g",
+        "cantidad": 250,
+        "valor_unitario": 160,
+        "iva": 2000,
         "iva_pct": 5,
-        "total": 20000.000000000004
+        "total": 42000,
+        "molienda": "molido medio"
       },
       {
         "sku": "BBO",
         "producto": "Blend Bourbon",
-        "presentacion": "100g",
-        "cantidad": 100,
-        "valor_unitario": 247.61904761904762,
-        "iva": 1238.0952380952383,
+        "presentacion": "250g",
+        "cantidad": 250,
+        "valor_unitario": 220.95238095238093,
+        "iva": 2761.904761904762,
         "iva_pct": 5,
-        "total": 26000
+        "total": 58000,
+        "molienda": "molido medio"
       },
       {
         "sku": "DOM",
@@ -43914,12 +43917,12 @@
         "total": 14000
       }
     ],
-    "iva_total": 4000,
+    "iva_total": 6571.428571428571,
     "forma_pago": {
       "codigo": 3,
-      "valor": 98000
+      "valor": 152000
     },
-    "observaciones": "Pago contraentrega 98.000"
+    "observaciones": "Pago contraentrega 98.000+40.000"
   },
   {
     "consecutivo": 3337,
