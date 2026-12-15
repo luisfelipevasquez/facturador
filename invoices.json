@@ -43881,8 +43881,7 @@
         "valor_unitario": 361.90476190476187,
         "iva": 1809.5238095238092,
         "iva_pct": 5,
-        "total": 37999.99999999999,
-        "molienda": "molido medio"
+        "total": 37999.99999999999
       },
       {
         "sku": "BHO120",
@@ -43892,8 +43891,7 @@
         "valor_unitario": 160,
         "iva": 2000,
         "iva_pct": 5,
-        "total": 42000,
-        "molienda": "molido medio"
+        "total": 42000
       },
       {
         "sku": "BBO",
@@ -43903,8 +43901,7 @@
         "valor_unitario": 220.95238095238093,
         "iva": 2761.904761904762,
         "iva_pct": 5,
-        "total": 58000,
-        "molienda": "molido medio"
+        "total": 58000
       },
       {
         "sku": "DOM",
@@ -44122,8 +44119,7 @@
         "valor_unitario": 161.9047619047619,
         "iva": 809.5238095238095,
         "iva_pct": 5,
-        "total": 17000,
-        "molienda": "grano"
+        "total": 17000
       },
       {
         "sku": "BNA",
@@ -44133,8 +44129,7 @@
         "valor_unitario": 190.47619047619048,
         "iva": 952.3809523809525,
         "iva_pct": 5,
-        "total": 20000.000000000004,
-        "molienda": "grano"
+        "total": 20000.000000000004
       },
       {
         "sku": "BHO72",
@@ -44144,8 +44139,7 @@
         "valor_unitario": 190.47619047619048,
         "iva": 952.3809523809525,
         "iva_pct": 5,
-        "total": 20000.000000000004,
-        "molienda": "grano"
+        "total": 20000.000000000004
       },
       {
         "sku": "CHLA",
@@ -44155,8 +44149,7 @@
         "valor_unitario": 209.52380952380952,
         "iva": 1047.6190476190475,
         "iva_pct": 5,
-        "total": 21999.999999999996,
-        "molienda": "grano"
+        "total": 21999.999999999996
       },
       {
         "sku": "PANA",
@@ -44166,8 +44159,7 @@
         "valor_unitario": 361.90476190476187,
         "iva": 1809.5238095238092,
         "iva_pct": 5,
-        "total": 37999.99999999999,
-        "molienda": "grano"
+        "total": 37999.99999999999
       },
       {
         "sku": "GELA",
@@ -44177,8 +44169,7 @@
         "valor_unitario": 361.90476190476187,
         "iva": 1809.5238095238092,
         "iva_pct": 5,
-        "total": 37999.99999999999,
-        "molienda": "grano"
+        "total": 37999.99999999999
       },
       {
         "sku": "BRO",
@@ -44188,8 +44179,7 @@
         "valor_unitario": 361.90476190476187,
         "iva": 1809.5238095238092,
         "iva_pct": 5,
-        "total": 37999.99999999999,
-        "molienda": "grano"
+        "total": 37999.99999999999
       },
       {
         "sku": "CMA",
@@ -44199,8 +44189,7 @@
         "valor_unitario": 219.04761904761904,
         "iva": 1095.2380952380952,
         "iva_pct": 5,
-        "total": 23000,
-        "molienda": "grano"
+        "total": 23000
       },
       {
         "sku": "CGA",
@@ -44210,8 +44199,7 @@
         "valor_unitario": 219.04761904761904,
         "iva": 1095.2380952380952,
         "iva_pct": 5,
-        "total": 23000,
-        "molienda": "grano"
+        "total": 23000
       },
       {
         "sku": "DOM",
@@ -44232,5 +44220,51 @@
       "valor": 239000
     },
     "observaciones": "Novenario. Enviar con tarjeta (te la dejé encima) a Alejandra BetancourtCalle 147 # 13-67 Torre 5 Apto 218 Conjunto Residencial Portal de CaobosCiudad: Bogotá+573016358527"
+  },
+  {
+    "consecutivo": 3341,
+    "tipo_comprobante": 2,
+    "identificacion_tercero": "1028038048",
+    "nombre_tercero": "José Alfredo Pájaro Orozco",
+    "fecha_elaboracion": "2026-12-15",
+    "identificacion_vendedor": "901906362",
+    "items": [
+      {
+        "sku": "RLAA",
+        "producto": "Regional Lavado Andes",
+        "presentacion": "250g",
+        "cantidad": 250,
+        "valor_unitario": 144.76190476190476,
+        "iva": 1809.5238095238096,
+        "iva_pct": 5,
+        "total": 38000
+      },
+      {
+        "sku": "BNA",
+        "producto": "Blend Natural 56h",
+        "presentacion": "250g",
+        "cantidad": 250,
+        "valor_unitario": 160,
+        "iva": 2000,
+        "iva_pct": 5,
+        "total": 42000
+      },
+      {
+        "sku": "DOM",
+        "producto": "Domicilio",
+        "presentacion": "Nacional Transportadora",
+        "cantidad": 1,
+        "valor_unitario": 18000,
+        "iva": 0,
+        "iva_pct": 0,
+        "total": 18000
+      }
+    ],
+    "iva_total": 3809.5238095238096,
+    "forma_pago": {
+      "codigo": 3,
+      "valor": 98000
+    },
+    "observaciones": ""
   }
 ]
