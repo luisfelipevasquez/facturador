@@ -2246,6 +2246,12 @@
       "shipping_ciudad": "Barrancabermeja",
       "cod_dpto_envio": "68",
       "cod_ciudad_envio": "68081"
+    },
+    "wa": {
+      "at": "2026-12-16T02:45:47.408Z",
+      "status": "sent",
+      "wamid": "wamid.HBgMNTczMDI4NTgzNDY4FQIAERgSMDc5QjFEMjVDQjJBQkZGRjgzAA==",
+      "to": "573028583468"
     }
   }
 ]
