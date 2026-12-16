@@ -44648,5 +44648,51 @@
       "valor": 52000
     },
     "observaciones": "Pocillo tipo prensa blanco y tarjeta navidad sin marcar"
+  },
+  {
+    "consecutivo": 3347,
+    "tipo_comprobante": 2,
+    "identificacion_tercero": "1073822387",
+    "nombre_tercero": "Stefanny Palacios",
+    "fecha_elaboracion": "2026-12-16",
+    "identificacion_vendedor": "901906362",
+    "items": [
+      {
+        "sku": "CMA",
+        "producto": "Cofermentado Maracuyá",
+        "presentacion": "100g",
+        "cantidad": 100,
+        "valor_unitario": 219.04761904761904,
+        "iva": 1095.2380952380952,
+        "iva_pct": 5,
+        "total": 23000
+      },
+      {
+        "sku": "CMA",
+        "producto": "Cofermentado Maracuyá",
+        "presentacion": "100g",
+        "cantidad": 100,
+        "valor_unitario": 219.04761904761904,
+        "iva": 1095.2380952380952,
+        "iva_pct": 5,
+        "total": 23000
+      },
+      {
+        "sku": "DOM",
+        "producto": "Domicilio",
+        "presentacion": "Local Mensajero",
+        "cantidad": 1,
+        "valor_unitario": 14000,
+        "iva": 0,
+        "iva_pct": 0,
+        "total": 14000
+      }
+    ],
+    "iva_total": 2190.4761904761904,
+    "forma_pago": {
+      "codigo": 3,
+      "valor": 60000
+    },
+    "observaciones": ""
   }
 ]
