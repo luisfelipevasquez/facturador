@@ -2201,5 +2201,51 @@
       "to": "573002370580"
     },
     "actualizado": "2026-12-14T18:11:33.125Z"
+  },
+  {
+    "id": "SOL-1797389143638-n0lje",
+    "estado": "pendiente",
+    "creado": "2026-12-16T02:45:43.638Z",
+    "cliente": {
+      "nombre": "Luis Felipe Enriquez Mora",
+      "tipo_documento": "13",
+      "documento": "13571125",
+      "email": "lispater833@gmail.com",
+      "celular": "302 8583468",
+      "ciudad": "Barrancabermeja",
+      "direccion": "Defensoria del Magdalena medio, Cra. 17 #57-119, Barrancabermeja, Santander",
+      "observaciones": "Quiero dejar una nota",
+      "pais": "COL",
+      "departamento": "Santander",
+      "cod_dpto": "68",
+      "cod_ciudad": "68081"
+    },
+    "productos": [
+      {
+        "sku": "KIT-NOVENARIO-2026",
+        "nombre": "Novenario 2026",
+        "presentacion": "Kit",
+        "molienda": "molido medio",
+        "cantidad": 1,
+        "precio": 239000
+      }
+    ],
+    "total_estimado": 239000,
+    "siigo_customer_found": false,
+    "siigo_customer_id": "",
+    "envio": {
+      "registered_address": "Defensoria del Magdalena medio, Cra. 17 #57-119, Barrancabermeja, Santander",
+      "shipping_address_same_as_registered": true,
+      "shipping_address": "Defensoria del Magdalena medio, Cra. 17 #57-119, Barrancabermeja, Santander",
+      "customer_overrode_address": false,
+      "shipping_method": "Envío nacional por transportadora",
+      "shipping_base_cost": 18000,
+      "shipping_cost": 0,
+      "free_shipping": true,
+      "shipping_departamento": "Santander",
+      "shipping_ciudad": "Barrancabermeja",
+      "cod_dpto_envio": "68",
+      "cod_ciudad_envio": "68081"
+    }
   }
 ]
