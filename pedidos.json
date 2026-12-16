@@ -21264,7 +21264,7 @@
     "tercero": "Lucia Roa Peña",
     "identificacion": "51794159",
     "productos": "CGA 100g x200, CMA 100g x200, BHO 100g x100, BHO72 100g x100, BHO120 100g x100, CGA 100g x100, CMA 100g x100, RLAA 250g x250, RLAA 500g x500, RLAS 250g x250, RLAS 500g x500, RLAC 250g x250, RLAC 500g x500, RLAS 250g x250, BBO 250g x250, BBO 250g x250",
-    "domicilio": "",
+    "domicilio": "Nacional Transportadora",
     "total": 521000,
     "forma_pago": "T. Débito",
     "status": "En proceso",
@@ -21349,6 +21349,26 @@
       {
         "sku": "BBO",
         "presentacion": "250g",
+        "molienda": "molido medio"
+      }
+    ]
+  },
+  {
+    "consecutivo": 3344,
+    "fecha": "2026-12-16",
+    "tercero": "Maria Camila Jaramillo Monsalve",
+    "identificacion": "1039460663",
+    "productos": "RLAS 2500g x2500",
+    "domicilio": "",
+    "total": 210000,
+    "forma_pago": "T. Débito",
+    "status": "En proceso",
+    "client_type": "Antiguo",
+    "recoge": "No",
+    "items_molienda": [
+      {
+        "sku": "RLAS",
+        "presentacion": "2500g",
         "molienda": "molido medio"
       }
     ]
