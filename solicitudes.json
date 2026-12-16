@@ -2325,7 +2325,7 @@
   },
   {
     "id": "SOL-1797445634731-yay1p",
-    "estado": "pendiente",
+    "estado": "revisado",
     "creado": "2026-12-16T18:27:14.731Z",
     "cliente": {
       "nombre": "Stefanny Palacios",
@@ -2389,6 +2389,7 @@
       "status": "sent",
       "wamid": "wamid.HBgMNTczMTUzMDc0NjE2FQIAERgSM0Q4ODVBQ0JCQTBGQjcyMTU1AA==",
       "to": "573153074616"
-    }
+    },
+    "actualizado": "2026-12-16T18:44:28.744Z"
   }
 ]
