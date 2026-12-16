@@ -2322,5 +2322,67 @@
       "to": "573006132333"
     },
     "actualizado": "2026-12-16T16:17:12.287Z"
+  },
+  {
+    "id": "SOL-1797445634731-yay1p",
+    "estado": "pendiente",
+    "creado": "2026-12-16T18:27:14.731Z",
+    "cliente": {
+      "nombre": "Stefanny Palacios",
+      "tipo_documento": "13",
+      "documento": "1073822387",
+      "email": "stefannypalaciosramos@gmail.com",
+      "celular": "57 3153074616",
+      "ciudad": "Envigado",
+      "direccion": "Calle 39B sur # 37-34 Barrio mesa",
+      "observaciones": "Son dos regalos, como ya hemos probado su calidad, queremos que dos amigos empiecen este viaje Critical Coffee",
+      "pais": "COL",
+      "departamento": "Antioquia",
+      "cod_dpto": "05",
+      "cod_ciudad": "05266"
+    },
+    "productos": [
+      {
+        "sku": "CMA",
+        "nombre": "Maracuyá",
+        "presentacion": "100g",
+        "molienda": "grano",
+        "cantidad": 1,
+        "precio": 23000
+      },
+      {
+        "sku": "CMA",
+        "nombre": "Maracuyá",
+        "presentacion": "100g",
+        "molienda": "molido medio",
+        "cantidad": 1,
+        "precio": 23000
+      },
+      {
+        "sku": "DOM",
+        "nombre": "Domicilio",
+        "presentacion": "Envío Área Metropolitana",
+        "molienda": "",
+        "cantidad": 1,
+        "precio": 14000
+      }
+    ],
+    "total_estimado": 60000,
+    "siigo_customer_found": true,
+    "siigo_customer_id": "78442dca-05fa-49bf-b339-d4c6f725efa3",
+    "envio": {
+      "registered_address": "Calle 39B sur # 37-34 Barrio mesa",
+      "shipping_address_same_as_registered": true,
+      "shipping_address": "Calle 39B sur # 37-34 Barrio mesa",
+      "customer_overrode_address": false,
+      "shipping_method": "Medellín y Área Metropolitana (de Bello a La Estrella)",
+      "shipping_base_cost": 14000,
+      "shipping_cost": 14000,
+      "free_shipping": false,
+      "shipping_departamento": "Antioquia",
+      "shipping_ciudad": "Envigado",
+      "cod_dpto_envio": "05",
+      "cod_ciudad_envio": "05266"
+    }
   }
 ]
