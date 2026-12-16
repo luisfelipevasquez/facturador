@@ -3486,5 +3486,21 @@
     "Teléfono móvil de contacto": "3154991662",
     "Estado": "Activo",
     "siigoId": "21bdc2d8-994e-4bb0-afb1-fcbb984fbcc4"
+  },
+  {
+    "Nombre tercero": "Cristian David Cera Torné",
+    "Tipo de identificación": "13",
+    "Identificación": "1006957731",
+    "Dirección": "Diagonal 75a #33b-54, Ed. Cassany, Apto. 102",
+    "Ciudad": "Medellín",
+    "Código departamento": "05",
+    "Código ciudad": "05001",
+    "Teléfono.": "3006132333",
+    "Correo electrónico": "ccerat77@gmail.com",
+    "Nombres contacto": "Cristian David",
+    "Teléfono de oficina contacto": null,
+    "Teléfono móvil de contacto": "3006132333",
+    "Estado": "Activo",
+    "siigoId": "252c81af-136b-4c0e-8687-7d2c3c1537ac"
   }
 ]
