@@ -2383,6 +2383,12 @@
       "shipping_ciudad": "Envigado",
       "cod_dpto_envio": "05",
       "cod_ciudad_envio": "05266"
+    },
+    "wa": {
+      "at": "2026-12-16T18:27:17.478Z",
+      "status": "sent",
+      "wamid": "wamid.HBgMNTczMTUzMDc0NjE2FQIAERgSM0Q4ODVBQ0JCQTBGQjcyMTU1AA==",
+      "to": "573153074616"
     }
   }
 ]
