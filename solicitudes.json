@@ -2253,5 +2253,67 @@
       "wamid": "wamid.HBgMNTczMDI4NTgzNDY4FQIAERgSMDc5QjFEMjVDQjJBQkZGRjgzAA==",
       "to": "573028583468"
     }
+  },
+  {
+    "id": "SOL-1797432236862-e45hw",
+    "estado": "pendiente",
+    "creado": "2026-12-16T14:43:56.862Z",
+    "cliente": {
+      "nombre": "Cristian David Cera Torné",
+      "tipo_documento": "13",
+      "documento": "1006957731",
+      "email": "ccerat77@gmail.com",
+      "celular": "3006132333",
+      "ciudad": "Medellín",
+      "direccion": "Diagonal 75a #33b-54, Ed. Cassany, Apto. 102",
+      "observaciones": "Ed  Cassany Apto 102",
+      "pais": "COL",
+      "departamento": "Antioquia",
+      "cod_dpto": "05",
+      "cod_ciudad": "05001"
+    },
+    "productos": [
+      {
+        "sku": "JNA",
+        "nombre": "Java Natural",
+        "presentacion": "100g",
+        "molienda": "grano",
+        "cantidad": 1,
+        "precio": 38000
+      },
+      {
+        "sku": "PPB",
+        "nombre": "Pocillo Tipo Prensa",
+        "presentacion": "200ml · Blanco",
+        "molienda": "",
+        "cantidad": 1,
+        "precio": 45000
+      },
+      {
+        "sku": "DOM",
+        "nombre": "Domicilio",
+        "presentacion": "Envío Área Metropolitana",
+        "molienda": "",
+        "cantidad": 1,
+        "precio": 14000
+      }
+    ],
+    "total_estimado": 97000,
+    "siigo_customer_found": false,
+    "siigo_customer_id": "",
+    "envio": {
+      "registered_address": "Diagonal 75a #33b-54, Ed. Cassany, Apto. 102",
+      "shipping_address_same_as_registered": true,
+      "shipping_address": "Diagonal 75a #33b-54, Ed. Cassany, Apto. 102",
+      "customer_overrode_address": false,
+      "shipping_method": "Medellín y Área Metropolitana (de Bello a La Estrella)",
+      "shipping_base_cost": 14000,
+      "shipping_cost": 14000,
+      "free_shipping": false,
+      "shipping_departamento": "Antioquia",
+      "shipping_ciudad": "Medellín",
+      "cod_dpto_envio": "05",
+      "cod_ciudad_envio": "05001"
+    }
   }
 ]
