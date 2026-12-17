@@ -21535,58 +21535,13 @@
     "domicilio": "Local Mensajero",
     "total": 82000,
     "forma_pago": "T. Débito",
-    "status": "En proceso",
+    "status": "Completado",
     "client_type": "Nuevo",
     "recoge": "No",
     "items_molienda": [
       {
         "sku": "CGA",
         "presentacion": "340g",
-        "molienda": "grano"
-      }
-    ]
-  },
-  {
-    "consecutivo": 3352,
-    "fecha": "2026-12-17",
-    "tercero": "Consumidor Final",
-    "identificacion": "222222222222",
-    "productos": "BNA 250g x250, BNA 250g x250, RLAS 250g x250, RLAS 250g x250, BNA 250g x250, RLAS 250g x250",
-    "domicilio": "",
-    "total": 240000,
-    "forma_pago": "T. Débito",
-    "status": "En proceso",
-    "client_type": "Antiguo",
-    "recoge": "No",
-    "items_molienda": [
-      {
-        "sku": "BNA",
-        "presentacion": "250g",
-        "molienda": "grano"
-      },
-      {
-        "sku": "BNA",
-        "presentacion": "250g",
-        "molienda": "grano"
-      },
-      {
-        "sku": "RLAS",
-        "presentacion": "250g",
-        "molienda": "grano"
-      },
-      {
-        "sku": "RLAS",
-        "presentacion": "250g",
-        "molienda": "grano"
-      },
-      {
-        "sku": "BNA",
-        "presentacion": "250g",
-        "molienda": "grano"
-      },
-      {
-        "sku": "RLAS",
-        "presentacion": "250g",
         "molienda": "grano"
       }
     ]
