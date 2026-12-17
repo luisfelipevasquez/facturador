@@ -21525,5 +21525,25 @@
         "molienda": "molido grueso"
       }
     ]
+  },
+  {
+    "consecutivo": 3351,
+    "fecha": "2026-12-17",
+    "tercero": "John Ibarguen",
+    "identificacion": "1077443785",
+    "productos": "CGA 340g x340",
+    "domicilio": "Local Mensajero",
+    "total": 82000,
+    "forma_pago": "T. Débito",
+    "status": "En proceso",
+    "client_type": "Nuevo",
+    "recoge": "No",
+    "items_molienda": [
+      {
+        "sku": "CGA",
+        "presentacion": "340g",
+        "molienda": "grano"
+      }
+    ]
   }
 ]
