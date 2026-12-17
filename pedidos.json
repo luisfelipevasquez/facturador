@@ -21425,5 +21425,65 @@
     "status": "En proceso",
     "client_type": "Nuevo",
     "recoge": "No"
+  },
+  {
+    "consecutivo": 3348,
+    "fecha": "2026-12-16",
+    "tercero": "Paola Alexandra Montañez",
+    "identificacion": "1090176087",
+    "productos": "RLAS 100g x100, BNA 100g x100, BHO72 100g x100, CHLA 100g x100, PANA 100g x100, GELA 100g x100, BRO 100g x100, CMA 100g x100, CGA 100g x100",
+    "domicilio": "Local Mensajero",
+    "total": 239000,
+    "forma_pago": "T. Débito",
+    "status": "En proceso",
+    "client_type": "Nuevo",
+    "recoge": "No",
+    "items_molienda": [
+      {
+        "sku": "RLAS",
+        "presentacion": "100g",
+        "molienda": "molido grueso"
+      },
+      {
+        "sku": "BNA",
+        "presentacion": "100g",
+        "molienda": "molido grueso"
+      },
+      {
+        "sku": "BHO72",
+        "presentacion": "100g",
+        "molienda": "molido grueso"
+      },
+      {
+        "sku": "CHLA",
+        "presentacion": "100g",
+        "molienda": "molido grueso"
+      },
+      {
+        "sku": "PANA",
+        "presentacion": "100g",
+        "molienda": "molido grueso"
+      },
+      {
+        "sku": "GELA",
+        "presentacion": "100g",
+        "molienda": "molido grueso"
+      },
+      {
+        "sku": "BRO",
+        "presentacion": "100g",
+        "molienda": "molido grueso"
+      },
+      {
+        "sku": "CMA",
+        "presentacion": "100g",
+        "molienda": "molido grueso"
+      },
+      {
+        "sku": "CGA",
+        "presentacion": "100g",
+        "molienda": "molido grueso"
+      }
+    ]
   }
 ]
