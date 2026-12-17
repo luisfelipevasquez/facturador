@@ -2544,6 +2544,12 @@
       "shipping_ciudad": "Marinilla",
       "cod_dpto_envio": "05",
       "cod_ciudad_envio": "05440"
+    },
+    "wa": {
+      "at": "2026-12-17T20:28:22.905Z",
+      "status": "sent",
+      "wamid": "wamid.HBgMNTczMDQ2MDQ5NDc5FQIAERgSN0E2RTE2MDdDMTU3QzdEMDdGAA==",
+      "to": "573046049479"
     }
   }
 ]
