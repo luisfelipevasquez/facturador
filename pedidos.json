@@ -21505,5 +21505,25 @@
         "molienda": "molido grueso"
       }
     ]
+  },
+  {
+    "consecutivo": 3350,
+    "fecha": "2026-12-17",
+    "tercero": "Rafael Cuéllar",
+    "identificacion": "94323165",
+    "productos": "BNA120 250g x250",
+    "domicilio": "Nacional Transportadora",
+    "total": 60000,
+    "forma_pago": "T. Débito",
+    "status": "En proceso",
+    "client_type": "Antiguo",
+    "recoge": "No",
+    "items_molienda": [
+      {
+        "sku": "BNA120",
+        "presentacion": "250g",
+        "molienda": "molido grueso"
+      }
+    ]
   }
 ]
