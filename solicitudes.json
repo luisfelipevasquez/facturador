@@ -2467,5 +2467,83 @@
       "wamid": "wamid.HBgMNTczMDAyNDg5ODgxFQIAERgSREVCQTY2MTQ1RTVBQTU2RTAzAA==",
       "to": "573002489881"
     }
+  },
+  {
+    "id": "SOL-1797539300394-hbahn",
+    "estado": "pendiente",
+    "creado": "2026-12-17T20:28:20.394Z",
+    "cliente": {
+      "nombre": "Omar Dario Cardona Jaramillo",
+      "tipo_documento": "13",
+      "documento": "1041324575",
+      "email": "omarc0487@gmail.com",
+      "celular": "57 3046049479",
+      "ciudad": "Marinilla",
+      "direccion": "Calle 19a # 36b-44 Apto 101 Urb Alameda Barrio Bellavista",
+      "observaciones": "",
+      "pais": "COL",
+      "departamento": "Antioquia",
+      "cod_dpto": "05",
+      "cod_ciudad": "05440"
+    },
+    "productos": [
+      {
+        "sku": "SURU",
+        "nombre": "Sudán Rumé",
+        "presentacion": "100g",
+        "molienda": "grano",
+        "cantidad": 1,
+        "precio": 38000
+      },
+      {
+        "sku": "MNA",
+        "nombre": "Maragogype Natural",
+        "presentacion": "100g",
+        "molienda": "grano",
+        "cantidad": 1,
+        "precio": 38000
+      },
+      {
+        "sku": "RLAC",
+        "nombre": "Regional Lavado Nueces",
+        "presentacion": "250g",
+        "molienda": "grano",
+        "cantidad": 1,
+        "precio": 38000
+      },
+      {
+        "sku": "BHO72",
+        "nombre": "Honey 72 Horas",
+        "presentacion": "250g",
+        "molienda": "grano",
+        "cantidad": 1,
+        "precio": 42000
+      },
+      {
+        "sku": "DOM",
+        "nombre": "Domicilio",
+        "presentacion": "Envío Nacional",
+        "molienda": "",
+        "cantidad": 1,
+        "precio": 18000
+      }
+    ],
+    "total_estimado": 174000,
+    "siigo_customer_found": true,
+    "siigo_customer_id": "df675850-6dd0-487b-b777-d5f86a32ba9d",
+    "envio": {
+      "registered_address": "Calle 19a # 36b-44 Apto 101 Urb Alameda Barrio Bellavista",
+      "shipping_address_same_as_registered": true,
+      "shipping_address": "Calle 19a # 36b-44 Apto 101 Urb Alameda Barrio Bellavista",
+      "customer_overrode_address": false,
+      "shipping_method": "Envío nacional por transportadora",
+      "shipping_base_cost": 18000,
+      "shipping_cost": 18000,
+      "free_shipping": false,
+      "shipping_departamento": "Antioquia",
+      "shipping_ciudad": "Marinilla",
+      "cod_dpto_envio": "05",
+      "cod_ciudad_envio": "05440"
+    }
   }
 ]
