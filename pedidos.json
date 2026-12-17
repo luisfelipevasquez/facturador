@@ -21057,7 +21057,7 @@
     "domicilio": "",
     "total": 23000,
     "forma_pago": "T. Débito",
-    "status": "En proceso",
+    "status": "Completado",
     "client_type": "Nuevo",
     "recoge": "No",
     "items_molienda": [
@@ -21412,5 +21412,18 @@
         "molienda": "grano"
       }
     ]
+  },
+  {
+    "consecutivo": 3347,
+    "fecha": "2026-12-16",
+    "tercero": "Stefanny Palacios",
+    "identificacion": "1073822387",
+    "productos": "CMA 100g x100, CMA 100g x100",
+    "domicilio": "Local Mensajero",
+    "total": 60000,
+    "forma_pago": "T. Débito",
+    "status": "En proceso",
+    "client_type": "Nuevo",
+    "recoge": "No"
   }
 ]
