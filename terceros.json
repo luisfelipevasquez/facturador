@@ -3550,5 +3550,21 @@
     "Teléfono móvil de contacto": "3007325593",
     "Estado": "Activo",
     "siigoId": "3732bbcb-d896-4d16-9a11-d74fa6d074e8"
+  },
+  {
+    "Nombre tercero": "Vanessa Duque",
+    "Tipo de identificación": "13",
+    "Identificación": "1035226915",
+    "Dirección": "Cra 52 # 67a-66 Químicos LM",
+    "Ciudad": "Medellín",
+    "Código departamento": "05",
+    "Código ciudad": "05001",
+    "Teléfono.": "3058797157",
+    "Correo electrónico": "fmontesduque@gmail.com",
+    "Nombres contacto": "Vanessa",
+    "Teléfono de oficina contacto": null,
+    "Teléfono móvil de contacto": "3058797157",
+    "Estado": "Activo",
+    "siigoId": "c9280b59-29bc-42a1-88c0-74698c232ad9"
   }
 ]
