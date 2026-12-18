@@ -21583,5 +21583,35 @@
         "molienda": "grano"
       }
     ]
+  },
+  {
+    "consecutivo": 3354,
+    "fecha": "2026-12-17",
+    "tercero": "Carlos Fernando Ruiz Arrieta",
+    "identificacion": "1102879983",
+    "productos": "MNA 100g x100, BSIN 100g x100, CGA 100g x100",
+    "domicilio": "Nacional Transportadora",
+    "total": 116999.99999999999,
+    "forma_pago": "T. Débito",
+    "status": "En proceso",
+    "client_type": "Nuevo",
+    "recoge": "No",
+    "items_molienda": [
+      {
+        "sku": "MNA",
+        "presentacion": "100g",
+        "molienda": "grano"
+      },
+      {
+        "sku": "BSIN",
+        "presentacion": "100g",
+        "molienda": "grano"
+      },
+      {
+        "sku": "CGA",
+        "presentacion": "100g",
+        "molienda": "grano"
+      }
+    ]
   }
 ]
