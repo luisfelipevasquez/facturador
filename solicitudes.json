@@ -2204,7 +2204,7 @@
   },
   {
     "id": "SOL-1797389143638-n0lje",
-    "estado": "pendiente",
+    "estado": "revisado",
     "creado": "2026-12-16T02:45:43.638Z",
     "cliente": {
       "nombre": "Luis Felipe Enriquez Mora",
@@ -2252,7 +2252,8 @@
       "status": "sent",
       "wamid": "wamid.HBgMNTczMDI4NTgzNDY4FQIAERgSMDc5QjFEMjVDQjJBQkZGRjgzAA==",
       "to": "573028583468"
-    }
+    },
+    "actualizado": "2026-12-18T01:14:02.790Z"
   },
   {
     "id": "SOL-1797432236862-e45hw",
