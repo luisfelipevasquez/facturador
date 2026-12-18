@@ -2607,6 +2607,12 @@
       "shipping_ciudad": "Sabaneta",
       "cod_dpto_envio": "05",
       "cod_ciudad_envio": "05631"
+    },
+    "wa": {
+      "at": "2026-12-18T22:30:29.896Z",
+      "status": "sent",
+      "wamid": "wamid.HBgMNTczMTE2ODQxODQzFQIAERgSODMwRDM5MTgwNkMxNzNGNUQ4AA==",
+      "to": "573116841843"
     }
   }
 ]
