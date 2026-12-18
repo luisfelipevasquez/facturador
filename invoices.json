@@ -45088,5 +45088,71 @@
       "valor": 116999.99999999999
     },
     "observaciones": ""
+  },
+  {
+    "consecutivo": 3355,
+    "tipo_comprobante": 2,
+    "identificacion_tercero": "1041324575",
+    "nombre_tercero": "Omar Dario Cardona Jaramillo",
+    "fecha_elaboracion": "2026-12-17",
+    "identificacion_vendedor": "901906362",
+    "items": [
+      {
+        "sku": "SURU",
+        "producto": "Sudan Rumé Natural",
+        "presentacion": "100g",
+        "cantidad": 100,
+        "valor_unitario": 361.90476190476187,
+        "iva": 1809.5238095238092,
+        "iva_pct": 5,
+        "total": 37999.99999999999
+      },
+      {
+        "sku": "MNA",
+        "producto": "Maragogype Natural",
+        "presentacion": "100g",
+        "cantidad": 100,
+        "valor_unitario": 361.90476190476187,
+        "iva": 1809.5238095238092,
+        "iva_pct": 5,
+        "total": 37999.99999999999
+      },
+      {
+        "sku": "RLAC",
+        "producto": "Regional Lavado Caicedo",
+        "presentacion": "250g",
+        "cantidad": 250,
+        "valor_unitario": 144.76190476190476,
+        "iva": 1809.5238095238096,
+        "iva_pct": 5,
+        "total": 38000
+      },
+      {
+        "sku": "BHO72",
+        "producto": "Blend Honey72h",
+        "presentacion": "250g",
+        "cantidad": 250,
+        "valor_unitario": 160,
+        "iva": 2000,
+        "iva_pct": 5,
+        "total": 42000
+      },
+      {
+        "sku": "DOM",
+        "producto": "Domicilio",
+        "presentacion": "Nacional Transportadora",
+        "cantidad": 1,
+        "valor_unitario": 18000,
+        "iva": 0,
+        "iva_pct": 0,
+        "total": 18000
+      }
+    ],
+    "iva_total": 7428.5714285714275,
+    "forma_pago": {
+      "codigo": 3,
+      "valor": 174000
+    },
+    "observaciones": ""
   }
 ]
