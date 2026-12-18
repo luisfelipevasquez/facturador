@@ -45298,5 +45298,63 @@
       "valor": 67000
     },
     "observaciones": ""
+  },
+  {
+    "consecutivo": 3359,
+    "tipo_comprobante": 2,
+    "identificacion_tercero": "1140869461",
+    "nombre_tercero": "Gabriel Salamanca",
+    "fecha_elaboracion": "2026-12-18",
+    "identificacion_vendedor": "901906362",
+    "items": [
+      {
+        "sku": "JNA",
+        "producto": "Java Natural",
+        "presentacion": "250g",
+        "cantidad": 250,
+        "valor_unitario": 289.5238095238095,
+        "iva": 3619.0476190476193,
+        "iva_pct": 5,
+        "total": 76000
+      },
+      {
+        "sku": "BHO120",
+        "producto": "Blend Honey 120h",
+        "presentacion": "250g",
+        "cantidad": 250,
+        "valor_unitario": 160,
+        "iva": 2000,
+        "iva_pct": 5,
+        "total": 42000
+      },
+      {
+        "sku": "CMA",
+        "producto": "Cofermentado Maracuyá",
+        "presentacion": "250g",
+        "cantidad": 250,
+        "valor_unitario": 198.09523809523807,
+        "iva": 0,
+        "iva_pct": 5,
+        "total": 0,
+        "descuento_pct": 100,
+        "descuento_valor": 49523.80952380952
+      },
+      {
+        "sku": "DOM",
+        "producto": "Domicilio",
+        "presentacion": "Nacional Transportadora",
+        "cantidad": 1,
+        "valor_unitario": 18000,
+        "iva": 0,
+        "iva_pct": 0,
+        "total": 18000
+      }
+    ],
+    "iva_total": 5619.047619047619,
+    "forma_pago": {
+      "codigo": 3,
+      "valor": 136000
+    },
+    "observaciones": "Redime el maracuyá y lleva nueva tarjeta con 2 stickers"
   }
 ]
