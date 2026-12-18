@@ -3534,5 +3534,21 @@
     "Teléfono móvil de contacto": "3043908210",
     "Estado": "Activo",
     "siigoId": "63d1e775-8ff6-4e06-a033-fdfb709e64b5"
+  },
+  {
+    "Nombre tercero": "Daniela Gutiérrez",
+    "Tipo de identificación": "13",
+    "Identificación": "1039453676",
+    "Dirección": "Calle 37sur #27-90 Biocity Grand Apto 715",
+    "Ciudad": "Envigado",
+    "Código departamento": "05",
+    "Código ciudad": "05266",
+    "Teléfono.": "3007325593",
+    "Correo electrónico": "daniguti.90@hotmail.com",
+    "Nombres contacto": "Daniela",
+    "Teléfono de oficina contacto": null,
+    "Teléfono móvil de contacto": "3007325593",
+    "Estado": "Activo",
+    "siigoId": "3732bbcb-d896-4d16-9a11-d74fa6d074e8"
   }
 ]
