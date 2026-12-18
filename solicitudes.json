@@ -2472,7 +2472,7 @@
   },
   {
     "id": "SOL-1797539300394-hbahn",
-    "estado": "pendiente",
+    "estado": "revisado",
     "creado": "2026-12-17T20:28:20.394Z",
     "cliente": {
       "nombre": "Omar Dario Cardona Jaramillo",
@@ -2552,6 +2552,7 @@
       "status": "sent",
       "wamid": "wamid.HBgMNTczMDQ2MDQ5NDc5FQIAERgSN0E2RTE2MDdDMTU3QzdEMDdGAA==",
       "to": "573046049479"
-    }
+    },
+    "actualizado": "2026-12-18T01:18:35.566Z"
   }
 ]
