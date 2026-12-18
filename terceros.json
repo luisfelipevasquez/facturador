@@ -3518,5 +3518,21 @@
     "Teléfono móvil de contacto": "3202878881",
     "Estado": "Activo",
     "siigoId": "3647e464-ae72-4dae-95ca-e75cddcbc6b7"
+  },
+  {
+    "Nombre tercero": "Juan Fernando Giraldo",
+    "Tipo de identificación": "13",
+    "Identificación": "1038359437",
+    "Dirección": "Recoge",
+    "Ciudad": "Medellín",
+    "Código departamento": "05",
+    "Código ciudad": "05001",
+    "Teléfono.": "3043908210",
+    "Correo electrónico": "giraldo061@gmail.com",
+    "Nombres contacto": "Juan",
+    "Teléfono de oficina contacto": null,
+    "Teléfono móvil de contacto": "3043908210",
+    "Estado": "Activo",
+    "siigoId": "63d1e775-8ff6-4e06-a033-fdfb709e64b5"
   }
 ]
