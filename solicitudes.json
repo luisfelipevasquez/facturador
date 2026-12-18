@@ -2614,5 +2614,59 @@
       "wamid": "wamid.HBgMNTczMTE2ODQxODQzFQIAERgSODMwRDM5MTgwNkMxNzNGNUQ4AA==",
       "to": "573116841843"
     }
+  },
+  {
+    "id": "SOL-1797634335118-s8bex",
+    "estado": "pendiente",
+    "creado": "2026-12-18T22:52:15.118Z",
+    "cliente": {
+      "nombre": "Edwar Alejandro Zapata mazo",
+      "tipo_documento": "13",
+      "documento": "1036647791",
+      "email": "edwar_coro@hotmail.com",
+      "celular": "3014298688",
+      "ciudad": "Medellín",
+      "direccion": "Cl 57d 85d 60 colinas de Calasanz",
+      "observaciones": "",
+      "pais": "COL",
+      "departamento": "Antioquia",
+      "cod_dpto": "05",
+      "cod_ciudad": "05001"
+    },
+    "productos": [
+      {
+        "sku": "CMA",
+        "nombre": "Maracuyá",
+        "presentacion": "500g",
+        "molienda": "grano",
+        "cantidad": 1,
+        "precio": 89000
+      },
+      {
+        "sku": "DOM",
+        "nombre": "Domicilio",
+        "presentacion": "Envío Área Metropolitana",
+        "molienda": "",
+        "cantidad": 1,
+        "precio": 14000
+      }
+    ],
+    "total_estimado": 103000,
+    "siigo_customer_found": false,
+    "siigo_customer_id": "",
+    "envio": {
+      "registered_address": "Cl 57d 85d 60 colinas de Calasanz",
+      "shipping_address_same_as_registered": true,
+      "shipping_address": "Cl 57d 85d 60 colinas de Calasanz",
+      "customer_overrode_address": false,
+      "shipping_method": "Medellín y Área Metropolitana (de Bello a La Estrella)",
+      "shipping_base_cost": 14000,
+      "shipping_cost": 14000,
+      "free_shipping": false,
+      "shipping_departamento": "Antioquia",
+      "shipping_ciudad": "Medellín",
+      "cod_dpto_envio": "05",
+      "cod_ciudad_envio": "05001"
+    }
   }
 ]
