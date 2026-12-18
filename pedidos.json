@@ -21648,5 +21648,40 @@
         "molienda": "grano"
       }
     ]
+  },
+  {
+    "consecutivo": 3356,
+    "fecha": "2026-12-17",
+    "tercero": "Daniela Gutiérrez",
+    "identificacion": "1039453676",
+    "productos": "PNA 340g x340, JNA 340g x340, GELA 340g x340, SURU 340g x340",
+    "domicilio": "Local Mensajero",
+    "total": 388000.00000000006,
+    "forma_pago": "T. Débito",
+    "status": "En proceso",
+    "client_type": "Nuevo",
+    "recoge": "No",
+    "items_molienda": [
+      {
+        "sku": "PNA",
+        "presentacion": "340g",
+        "molienda": "grano"
+      },
+      {
+        "sku": "JNA",
+        "presentacion": "340g",
+        "molienda": "grano"
+      },
+      {
+        "sku": "GELA",
+        "presentacion": "340g",
+        "molienda": "grano"
+      },
+      {
+        "sku": "SURU",
+        "presentacion": "340g",
+        "molienda": "grano"
+      }
+    ]
   }
 ]
