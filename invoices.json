@@ -44996,5 +44996,41 @@
       "valor": 240000
     },
     "observaciones": ""
+  },
+  {
+    "consecutivo": 3353,
+    "tipo_comprobante": 2,
+    "identificacion_tercero": "1038359437",
+    "nombre_tercero": "Juan Fernando Giraldo",
+    "fecha_elaboracion": "2026-12-17",
+    "identificacion_vendedor": "901906362",
+    "items": [
+      {
+        "sku": "BRO",
+        "producto": "Bourbon Rosado",
+        "presentacion": "100g",
+        "cantidad": 100,
+        "valor_unitario": 361.90476190476187,
+        "iva": 1809.5238095238092,
+        "iva_pct": 5,
+        "total": 37999.99999999999
+      },
+      {
+        "sku": "BRO",
+        "producto": "Bourbon Rosado",
+        "presentacion": "250g",
+        "cantidad": 250,
+        "valor_unitario": 289.5238095238095,
+        "iva": 3619.0476190476193,
+        "iva_pct": 5,
+        "total": 76000
+      }
+    ],
+    "iva_total": 5428.571428571428,
+    "forma_pago": {
+      "codigo": 3,
+      "valor": 114000
+    },
+    "observaciones": ""
   }
 ]
