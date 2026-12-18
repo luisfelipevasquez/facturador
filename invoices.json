@@ -45032,5 +45032,61 @@
       "valor": 114000
     },
     "observaciones": ""
+  },
+  {
+    "consecutivo": 3354,
+    "tipo_comprobante": 2,
+    "identificacion_tercero": "1102879983",
+    "nombre_tercero": "Carlos Fernando Ruiz Arrieta",
+    "fecha_elaboracion": "2026-12-17",
+    "identificacion_vendedor": "901906362",
+    "items": [
+      {
+        "sku": "MNA",
+        "producto": "Maragogype Natural",
+        "presentacion": "100g",
+        "cantidad": 100,
+        "valor_unitario": 361.90476190476187,
+        "iva": 1809.5238095238092,
+        "iva_pct": 5,
+        "total": 37999.99999999999
+      },
+      {
+        "sku": "BSIN",
+        "producto": "Bourbon Sidra",
+        "presentacion": "100g",
+        "cantidad": 100,
+        "valor_unitario": 361.90476190476187,
+        "iva": 1809.5238095238092,
+        "iva_pct": 5,
+        "total": 37999.99999999999
+      },
+      {
+        "sku": "CGA",
+        "producto": "Cofermentado Galleta",
+        "presentacion": "100g",
+        "cantidad": 100,
+        "valor_unitario": 219.04761904761904,
+        "iva": 1095.2380952380952,
+        "iva_pct": 5,
+        "total": 23000
+      },
+      {
+        "sku": "DOM",
+        "producto": "Domicilio",
+        "presentacion": "Nacional Transportadora",
+        "cantidad": 1,
+        "valor_unitario": 18000,
+        "iva": 0,
+        "iva_pct": 0,
+        "total": 18000
+      }
+    ],
+    "iva_total": 4714.285714285714,
+    "forma_pago": {
+      "codigo": 3,
+      "valor": 116999.99999999999
+    },
+    "observaciones": ""
   }
 ]
