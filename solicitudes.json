@@ -2554,5 +2554,59 @@
       "to": "573046049479"
     },
     "actualizado": "2026-12-18T01:18:35.566Z"
+  },
+  {
+    "id": "SOL-1797633027483-nr3vx",
+    "estado": "pendiente",
+    "creado": "2026-12-18T22:30:27.483Z",
+    "cliente": {
+      "nombre": "Daniela Escobar",
+      "tipo_documento": "13",
+      "documento": "1022144378",
+      "email": "danyescobarmunera@gmail.com",
+      "celular": "+573116841843",
+      "ciudad": "Sabaneta",
+      "direccion": "Calle 77 d sur # 40 - 220 casa 117 (quintas de guadarrama)",
+      "observaciones": "",
+      "pais": "COL",
+      "departamento": "Antioquia",
+      "cod_dpto": "05",
+      "cod_ciudad": "05631"
+    },
+    "productos": [
+      {
+        "sku": "RLAC",
+        "nombre": "Regional Lavado Nueces",
+        "presentacion": "340g",
+        "molienda": "grano",
+        "cantidad": 1,
+        "precio": 47000
+      },
+      {
+        "sku": "DOM",
+        "nombre": "Domicilio",
+        "presentacion": "Envío Área Metropolitana",
+        "molienda": "",
+        "cantidad": 1,
+        "precio": 14000
+      }
+    ],
+    "total_estimado": 61000,
+    "siigo_customer_found": false,
+    "siigo_customer_id": "",
+    "envio": {
+      "registered_address": "Calle 77 d sur # 40 - 220 casa 117 (quintas de guadarrama)",
+      "shipping_address_same_as_registered": true,
+      "shipping_address": "Calle 77 d sur # 40 - 220 casa 117 (quintas de guadarrama)",
+      "customer_overrode_address": false,
+      "shipping_method": "Medellín y Área Metropolitana (de Bello a La Estrella)",
+      "shipping_base_cost": 14000,
+      "shipping_cost": 14000,
+      "free_shipping": false,
+      "shipping_departamento": "Antioquia",
+      "shipping_ciudad": "Sabaneta",
+      "cod_dpto_envio": "05",
+      "cod_ciudad_envio": "05631"
+    }
   }
 ]
