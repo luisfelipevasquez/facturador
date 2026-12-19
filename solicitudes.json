@@ -2395,7 +2395,7 @@
   },
   {
     "id": "SOL-1797539082233-go512",
-    "estado": "revisado",
+    "estado": "completado",
     "creado": "2026-12-17T20:24:42.233Z",
     "cliente": {
       "nombre": "Carlos Fernando Ruiz Arrieta",
@@ -2468,7 +2468,7 @@
       "wamid": "wamid.HBgMNTczMDAyNDg5ODgxFQIAERgSREVCQTY2MTQ1RTVBQTU2RTAzAA==",
       "to": "573002489881"
     },
-    "actualizado": "2026-12-18T01:16:57.009Z"
+    "actualizado": "2026-12-19T01:49:13.602Z"
   },
   {
     "id": "SOL-1797539300394-hbahn",
