@@ -2617,7 +2617,7 @@
   },
   {
     "id": "SOL-1797634335118-s8bex",
-    "estado": "pendiente",
+    "estado": "revisado",
     "creado": "2026-12-18T22:52:15.118Z",
     "cliente": {
       "nombre": "Edwar Alejandro Zapata mazo",
@@ -2673,6 +2673,7 @@
       "status": "sent",
       "wamid": "wamid.HBgMNTczMDE0Mjk4Njg4FQIAERgSNTI4Njk1N0M2Q0VEN0FBQTlGAA==",
       "to": "573014298688"
-    }
+    },
+    "actualizado": "2026-12-19T01:47:27.288Z"
   }
 ]
