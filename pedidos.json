@@ -21793,5 +21793,25 @@
         "molienda": "grano"
       }
     ]
+  },
+  {
+    "consecutivo": 3362,
+    "fecha": "2026-12-18",
+    "tercero": "Yenny Alexandra Forero",
+    "identificacion": "1016040544",
+    "productos": "RLAC 2500g x2500",
+    "domicilio": "Nacional Transportadora",
+    "total": 210000,
+    "forma_pago": "T. Débito",
+    "status": "En proceso",
+    "client_type": "Antiguo",
+    "recoge": "No",
+    "items_molienda": [
+      {
+        "sku": "RLAC",
+        "presentacion": "2500g",
+        "molienda": "grano"
+      }
+    ]
   }
 ]
