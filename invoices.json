@@ -45466,5 +45466,41 @@
       "valor": 210000
     },
     "observaciones": ""
+  },
+  {
+    "consecutivo": 3363,
+    "tipo_comprobante": 2,
+    "identificacion_tercero": "1128402330",
+    "nombre_tercero": "Leidy Gaviria Morales",
+    "fecha_elaboracion": "2026-12-19",
+    "identificacion_vendedor": "901906362",
+    "items": [
+      {
+        "sku": "CMA",
+        "producto": "Cofermentado Maracuyá",
+        "presentacion": "340g",
+        "cantidad": 340,
+        "valor_unitario": 190.47619047619048,
+        "iva": 3238.0952380952385,
+        "iva_pct": 5,
+        "total": 68000
+      },
+      {
+        "sku": "DOM",
+        "producto": "Domicilio",
+        "presentacion": "Local Mensajero",
+        "cantidad": 1,
+        "valor_unitario": 14000,
+        "iva": 0,
+        "iva_pct": 0,
+        "total": 14000
+      }
+    ],
+    "iva_total": 3238.0952380952385,
+    "forma_pago": {
+      "codigo": 3,
+      "valor": 82000
+    },
+    "observaciones": ""
   }
 ]
