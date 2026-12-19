@@ -2557,7 +2557,7 @@
   },
   {
     "id": "SOL-1797633027483-nr3vx",
-    "estado": "pendiente",
+    "estado": "revisado",
     "creado": "2026-12-18T22:30:27.483Z",
     "cliente": {
       "nombre": "Daniela Escobar",
@@ -2613,7 +2613,8 @@
       "status": "sent",
       "wamid": "wamid.HBgMNTczMTE2ODQxODQzFQIAERgSODMwRDM5MTgwNkMxNzNGNUQ4AA==",
       "to": "573116841843"
-    }
+    },
+    "actualizado": "2026-12-19T01:48:51.157Z"
   },
   {
     "id": "SOL-1797634335118-s8bex",
