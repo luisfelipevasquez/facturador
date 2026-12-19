@@ -245,5 +245,110 @@
       "Bolsa 5 sachets": 100,
       "Bolsa": 120
     }
+  },
+  {
+    "SKU": "TBP",
+    "PRODUCTO": "Termo prensa blanco",
+    "Unidad": 90000,
+    "iva": 19,
+    "molienda": false
+  },
+  {
+    "SKU": "TCA",
+    "PRODUCTO": "Termo color azul",
+    "Unidad": 80000,
+    "iva": 19,
+    "molienda": false
+  },
+  {
+    "SKU": "TCV",
+    "PRODUCTO": "Termo color verde",
+    "Unidad": 80000,
+    "iva": 19,
+    "molienda": false
+  },
+  {
+    "SKU": "TCR",
+    "PRODUCTO": "Termo color rosa",
+    "Unidad": 80000,
+    "iva": 19,
+    "molienda": false
+  },
+  {
+    "SKU": "TCB",
+    "PRODUCTO": "Termo color blanco",
+    "Unidad": 80000,
+    "iva": 19,
+    "molienda": false
+  },
+  {
+    "SKU": "PFP",
+    "PRODUCTO": "Prensa francesa pequeña",
+    "Unidad": 50000,
+    "iva": 19,
+    "molienda": false
+  },
+  {
+    "SKU": "PFG",
+    "PRODUCTO": "Prensa francesa grande",
+    "Unidad": 70000,
+    "iva": 19,
+    "molienda": false
+  },
+  {
+    "SKU": "VANE",
+    "PRODUCTO": "Vaso tapa negro",
+    "Unidad": 35000,
+    "iva": 19,
+    "molienda": false
+  },
+  {
+    "SKU": "TGB",
+    "PRODUCTO": "Termo to go beige",
+    "Unidad": 60000,
+    "iva": 19,
+    "molienda": false
+  },
+  {
+    "SKU": "PPN",
+    "PRODUCTO": "Pocillo tipo prensa negro",
+    "Unidad": 45000,
+    "iva": 19,
+    "molienda": false
+  },
+  {
+    "SKU": "PPOR",
+    "PRODUCTO": "Pocillo tipo prensa oro rosa",
+    "Unidad": 45000,
+    "iva": 19,
+    "molienda": false
+  },
+  {
+    "SKU": "PPB",
+    "PRODUCTO": "Pocillo tipo prensa blanco",
+    "Unidad": 45000,
+    "iva": 19,
+    "molienda": false
+  },
+  {
+    "SKU": "PDF",
+    "PRODUCTO": "Pocillo doble fondo",
+    "Unidad": 35000,
+    "iva": 19,
+    "molienda": false
+  },
+  {
+    "SKU": "JI",
+    "PRODUCTO": "Jarra Infusora",
+    "Unidad": 90000,
+    "iva": 19,
+    "molienda": false
+  },
+  {
+    "SKU": "CHHOJO",
+    "PRODUCTO": "Caja chocolates x 10 unidades",
+    "Unidad": 26000,
+    "iva": 19,
+    "molienda": false
   }
 ]
