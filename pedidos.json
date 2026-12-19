@@ -21840,7 +21840,7 @@
     "tercero": "Gustavo Adolfo Ramírez Sánchez",
     "identificacion": "1037368897",
     "productos": "RLAA 2500g x2500, BHO 100g x100, BHO72 100g x100, BHO120 100g x100",
-    "domicilio": "",
+    "domicilio": "Local Mensajero",
     "total": 267000,
     "forma_pago": "T. Débito",
     "status": "En proceso",
@@ -21865,6 +21865,26 @@
       {
         "sku": "BHO120",
         "presentacion": "100g",
+        "molienda": "grano"
+      }
+    ]
+  },
+  {
+    "consecutivo": 3365,
+    "fecha": "2026-12-19",
+    "tercero": "Juan Esteban Vergara",
+    "identificacion": "1007799620",
+    "productos": "MNA 340g x340",
+    "domicilio": "Nacional Transportadora",
+    "total": 115000.00000000001,
+    "forma_pago": "T. Débito",
+    "status": "En proceso",
+    "client_type": "Nuevo",
+    "recoge": "No",
+    "items_molienda": [
+      {
+        "sku": "MNA",
+        "presentacion": "340g",
         "molienda": "grano"
       }
     ]
