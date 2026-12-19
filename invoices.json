@@ -45631,7 +45631,8 @@
         "iva_pct": 5,
         "total": 199500,
         "descuento_pct": 5,
-        "descuento_valor": 10000
+        "descuento_valor": 10000,
+        "molienda": "molido medio"
       },
       {
         "sku": "DOM",
@@ -45651,6 +45652,6 @@
       "codigo": 3,
       "valor": 199500
     },
-    "observaciones": "1.000g molido prensa y 1.500 g molido fino"
+    "observaciones": "1.000g molido prensa y 1.500 g grano"
   }
 ]
