@@ -3582,5 +3582,21 @@
     "Teléfono móvil de contacto": "3014298688",
     "Estado": "Activo",
     "siigoId": "1c380dee-db17-4fe1-96fb-3562db41bd08"
+  },
+  {
+    "Nombre tercero": "Daniela Escobar",
+    "Tipo de identificación": "13",
+    "Identificación": "1022144378",
+    "Dirección": "Calle 77 d sur # 40 - 220 casa 117 (quintas de guadarrama)",
+    "Ciudad": "Sabaneta",
+    "Código departamento": "05",
+    "Código ciudad": "05631",
+    "Teléfono.": "+573116841843",
+    "Correo electrónico": "danyescobarmunera@gmail.com",
+    "Nombres contacto": "Daniela",
+    "Teléfono de oficina contacto": null,
+    "Teléfono móvil de contacto": "+573116841843",
+    "Estado": "Activo",
+    "siigoId": "dcc53e50-66e9-447e-9023-3ceec053a171"
   }
 ]
