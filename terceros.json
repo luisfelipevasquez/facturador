@@ -3598,5 +3598,21 @@
     "Teléfono móvil de contacto": "+573116841843",
     "Estado": "Activo",
     "siigoId": "dcc53e50-66e9-447e-9023-3ceec053a171"
+  },
+  {
+    "Nombre tercero": "Raul Avellaneda",
+    "Tipo de identificación": "13",
+    "Identificación": "7165517",
+    "Dirección": "Calle 169A #62-87 Ed. Tribeca 169 TO1 Apto 1202. Barrio portales del norte",
+    "Ciudad": "Bogotá D.C.",
+    "Código departamento": "11",
+    "Código ciudad": "11001",
+    "Teléfono.": "3112562013",
+    "Correo electrónico": "raul_avellaneda@yahoo.es",
+    "Nombres contacto": "Raul",
+    "Teléfono de oficina contacto": null,
+    "Teléfono móvil de contacto": "3112562013",
+    "Estado": "Activo",
+    "siigoId": "04da1ca6-4557-4577-9369-3c8f901de522"
   }
 ]
