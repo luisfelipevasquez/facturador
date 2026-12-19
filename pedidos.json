@@ -21833,5 +21833,40 @@
         "molienda": "molido medio"
       }
     ]
+  },
+  {
+    "consecutivo": 3364,
+    "fecha": "2026-12-19",
+    "tercero": "Gustavo Adolfo Ramírez Sánchez",
+    "identificacion": "1037368897",
+    "productos": "RLAA 2500g x2500, BHO 100g x100, BHO72 100g x100, BHO120 100g x100",
+    "domicilio": "",
+    "total": 267000,
+    "forma_pago": "T. Débito",
+    "status": "En proceso",
+    "client_type": "Antiguo",
+    "recoge": "No",
+    "items_molienda": [
+      {
+        "sku": "RLAA",
+        "presentacion": "2500g",
+        "molienda": "grano"
+      },
+      {
+        "sku": "BHO",
+        "presentacion": "100g",
+        "molienda": "grano"
+      },
+      {
+        "sku": "BHO72",
+        "presentacion": "100g",
+        "molienda": "grano"
+      },
+      {
+        "sku": "BHO120",
+        "presentacion": "100g",
+        "molienda": "grano"
+      }
+    ]
   }
 ]
