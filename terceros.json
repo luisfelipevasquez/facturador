@@ -3614,5 +3614,21 @@
     "Teléfono móvil de contacto": "3112562013",
     "Estado": "Activo",
     "siigoId": "04da1ca6-4557-4577-9369-3c8f901de522"
+  },
+  {
+    "Nombre tercero": "Yohanny Torres Calderon",
+    "Tipo de identificación": "13",
+    "Identificación": "98657990",
+    "Dirección": "Calle 17f #129-63 TO1 Apto 902 Altos de Fontibon",
+    "Ciudad": "Bogotá D.C.",
+    "Código departamento": "11",
+    "Código ciudad": "11001",
+    "Teléfono.": "3134018644",
+    "Correo electrónico": "yohannytorres@hotmail.com",
+    "Nombres contacto": "Yohanny",
+    "Teléfono de oficina contacto": null,
+    "Teléfono móvil de contacto": "3134018644",
+    "Estado": "Activo",
+    "siigoId": "a2ba2fc0-d2c5-44e4-93bf-52dde146a6f8"
   }
 ]
