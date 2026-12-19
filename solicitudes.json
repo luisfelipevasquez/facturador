@@ -2679,7 +2679,7 @@
   },
   {
     "id": "SOL-1797683328586-fx5tu",
-    "estado": "pendiente",
+    "estado": "completado",
     "creado": "2026-12-19T12:28:48.586Z",
     "cliente": {
       "nombre": "Leidy Gaviria Morales",
@@ -2735,6 +2735,7 @@
       "status": "sent",
       "wamid": "wamid.HBgMNTczMTUyMjgxNzE4FQIAERgSREQxRDU5NEMyRTNBQTc5QzQ1AA==",
       "to": "573152281718"
-    }
+    },
+    "actualizado": "2026-12-19T18:42:37.101Z"
   }
 ]
