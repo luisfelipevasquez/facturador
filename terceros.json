@@ -3566,5 +3566,21 @@
     "Teléfono móvil de contacto": "3058797157",
     "Estado": "Activo",
     "siigoId": "c9280b59-29bc-42a1-88c0-74698c232ad9"
+  },
+  {
+    "Nombre tercero": "Edwar Alejandro Zapata mazo",
+    "Tipo de identificación": "13",
+    "Identificación": "1036647791",
+    "Dirección": "Cl 57d 85d 60 colinas de Calasanz",
+    "Ciudad": "Medellín",
+    "Código departamento": "05",
+    "Código ciudad": "05001",
+    "Teléfono.": "3014298688",
+    "Correo electrónico": "edwar_coro@hotmail.com",
+    "Nombres contacto": "Edwar Alejandro",
+    "Teléfono de oficina contacto": null,
+    "Teléfono móvil de contacto": "3014298688",
+    "Estado": "Activo",
+    "siigoId": "1c380dee-db17-4fe1-96fb-3562db41bd08"
   }
 ]
