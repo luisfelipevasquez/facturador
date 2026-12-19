@@ -45631,8 +45631,7 @@
         "iva_pct": 5,
         "total": 199500,
         "descuento_pct": 5,
-        "descuento_valor": 10000,
-        "molienda": "molido medio"
+        "descuento_valor": 10000
       },
       {
         "sku": "DOM",
@@ -45653,5 +45652,61 @@
       "valor": 199500
     },
     "observaciones": "1.000g molido prensa y 1.500 g grano"
+  },
+  {
+    "consecutivo": 3367,
+    "tipo_comprobante": 2,
+    "identificacion_tercero": "7165517",
+    "nombre_tercero": "Raul Avellaneda",
+    "fecha_elaboracion": "2026-12-19",
+    "identificacion_vendedor": "901906362",
+    "items": [
+      {
+        "sku": "RLAS",
+        "producto": "Regional Lavado SurOeste",
+        "presentacion": "250g",
+        "cantidad": 250,
+        "valor_unitario": 144.76190476190476,
+        "iva": 1809.5238095238096,
+        "iva_pct": 5,
+        "total": 38000
+      },
+      {
+        "sku": "CMA",
+        "producto": "Cofermentado Maracuyá",
+        "presentacion": "250g",
+        "cantidad": 250,
+        "valor_unitario": 198.09523809523807,
+        "iva": 2476.190476190476,
+        "iva_pct": 5,
+        "total": 51999.99999999999
+      },
+      {
+        "sku": "GELA",
+        "producto": "Gesha Lavado",
+        "presentacion": "250g",
+        "cantidad": 250,
+        "valor_unitario": 289.5238095238095,
+        "iva": 3619.0476190476193,
+        "iva_pct": 5,
+        "total": 76000
+      },
+      {
+        "sku": "DOM",
+        "producto": "Domicilio",
+        "presentacion": "Nacional Transportadora",
+        "cantidad": 1,
+        "valor_unitario": 18000,
+        "iva": 0,
+        "iva_pct": 0,
+        "total": 18000
+      }
+    ],
+    "iva_total": 7904.7619047619055,
+    "forma_pago": {
+      "codigo": 3,
+      "valor": 184000
+    },
+    "observaciones": ""
   }
 ]
