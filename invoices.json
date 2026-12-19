@@ -45483,8 +45483,7 @@
         "valor_unitario": 190.47619047619048,
         "iva": 3238.0952380952385,
         "iva_pct": 5,
-        "total": 68000,
-        "molienda": "molido medio"
+        "total": 68000
       },
       {
         "sku": "DOM",
@@ -45520,8 +45519,7 @@
         "valor_unitario": 80,
         "iva": 10000,
         "iva_pct": 5,
-        "total": 210000,
-        "molienda": "grano"
+        "total": 210000
       },
       {
         "sku": "BHO",
@@ -45533,8 +45531,7 @@
         "iva_pct": 5,
         "total": 19000,
         "descuento_pct": 5,
-        "descuento_valor": 952.3809523809525,
-        "molienda": "grano"
+        "descuento_valor": 952.3809523809525
       },
       {
         "sku": "BHO72",
@@ -45546,8 +45543,7 @@
         "iva_pct": 5,
         "total": 19000,
         "descuento_pct": 5,
-        "descuento_valor": 952.3809523809525,
-        "molienda": "grano"
+        "descuento_valor": 952.3809523809525
       },
       {
         "sku": "BHO120",
@@ -45559,8 +45555,7 @@
         "iva_pct": 5,
         "total": 19000,
         "descuento_pct": 5,
-        "descuento_valor": 952.3809523809525,
-        "molienda": "grano"
+        "descuento_valor": 952.3809523809525
       },
       {
         "sku": "DOM",
@@ -45579,6 +45574,42 @@
     "forma_pago": {
       "codigo": 3,
       "valor": 267000
+    },
+    "observaciones": ""
+  },
+  {
+    "consecutivo": 3365,
+    "tipo_comprobante": 2,
+    "identificacion_tercero": "1007799620",
+    "nombre_tercero": "Juan Esteban Vergara",
+    "fecha_elaboracion": "2026-12-19",
+    "identificacion_vendedor": "901906362",
+    "items": [
+      {
+        "sku": "MNA",
+        "producto": "Maragogype Natural",
+        "presentacion": "340g",
+        "cantidad": 340,
+        "valor_unitario": 271.7086834733894,
+        "iva": 4619.04761904762,
+        "iva_pct": 5,
+        "total": 97000.00000000001
+      },
+      {
+        "sku": "DOM",
+        "producto": "Domicilio",
+        "presentacion": "Nacional Transportadora",
+        "cantidad": 1,
+        "valor_unitario": 18000,
+        "iva": 0,
+        "iva_pct": 0,
+        "total": 18000
+      }
+    ],
+    "iva_total": 4619.04761904762,
+    "forma_pago": {
+      "codigo": 3,
+      "valor": 115000.00000000001
     },
     "observaciones": ""
   }
