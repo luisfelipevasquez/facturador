@@ -3646,5 +3646,21 @@
     "Teléfono móvil de contacto": "3012609589",
     "Estado": "Activo",
     "siigoId": "c917f7a7-97a8-46f4-ae21-a6a8d8748ac0"
+  },
+  {
+    "Nombre tercero": "Ameth Assia",
+    "Tipo de identificación": "13",
+    "Identificación": "1103099743",
+    "Dirección": "Cra 75 # 77AC-75,  condominio 1 La pilarica, casa 136",
+    "Ciudad": "Medellín",
+    "Código departamento": "05",
+    "Código ciudad": "05001",
+    "Teléfono.": "3007503169",
+    "Correo electrónico": "aj2040@gmail.com",
+    "Nombres contacto": "Ameth",
+    "Teléfono de oficina contacto": null,
+    "Teléfono móvil de contacto": "3007503169",
+    "Estado": "Activo",
+    "siigoId": "d51bf4fa-50ff-4285-9b2e-971c89846557"
   }
 ]
