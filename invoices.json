@@ -45820,5 +45820,61 @@
       "valor": 142000
     },
     "observaciones": ""
+  },
+  {
+    "consecutivo": 3370,
+    "tipo_comprobante": 2,
+    "identificacion_tercero": "1103099743",
+    "nombre_tercero": "Ameth Assia",
+    "fecha_elaboracion": "2026-12-20",
+    "identificacion_vendedor": "901906362",
+    "items": [
+      {
+        "sku": "RLAS",
+        "producto": "Regional Lavado SurOeste",
+        "presentacion": "250g",
+        "cantidad": 250,
+        "valor_unitario": 144.76190476190476,
+        "iva": 1809.5238095238096,
+        "iva_pct": 5,
+        "total": 38000
+      },
+      {
+        "sku": "CHLA",
+        "producto": "Chiroso Lavado",
+        "presentacion": "250g",
+        "cantidad": 250,
+        "valor_unitario": 190.47619047619048,
+        "iva": 2380.952380952381,
+        "iva_pct": 5,
+        "total": 50000
+      },
+      {
+        "sku": "PDF",
+        "producto": "Pocillo doble fondo",
+        "presentacion": "Unidad",
+        "cantidad": 1,
+        "valor_unitario": 29411.764705882353,
+        "iva": 5588.235294117647,
+        "iva_pct": 19,
+        "total": 35000
+      },
+      {
+        "sku": "RLAC",
+        "producto": "Regional Lavado Caicedo",
+        "presentacion": "500g",
+        "cantidad": 500,
+        "valor_unitario": 110.47619047619047,
+        "iva": 2761.904761904762,
+        "iva_pct": 5,
+        "total": 58000
+      }
+    ],
+    "iva_total": 12540.6162464986,
+    "forma_pago": {
+      "codigo": 3,
+      "valor": 181000
+    },
+    "observaciones": ""
   }
 ]
