@@ -3630,5 +3630,21 @@
     "Teléfono móvil de contacto": "3134018644",
     "Estado": "Activo",
     "siigoId": "a2ba2fc0-d2c5-44e4-93bf-52dde146a6f8"
+  },
+  {
+    "Nombre tercero": "Vanessa Quintero",
+    "Tipo de identificación": "13",
+    "Identificación": "1143838570",
+    "Dirección": "Calle 5 #43-70 Apto 25 Ed. Uran",
+    "Ciudad": "Cali",
+    "Código departamento": "76",
+    "Código ciudad": "76001",
+    "Teléfono.": "3012609589",
+    "Correo electrónico": "vanesqh@hotmail.com",
+    "Nombres contacto": "Vanessa",
+    "Teléfono de oficina contacto": null,
+    "Teléfono móvil de contacto": "3012609589",
+    "Estado": "Activo",
+    "siigoId": "c917f7a7-97a8-46f4-ae21-a6a8d8748ac0"
   }
 ]
