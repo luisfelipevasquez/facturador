@@ -45837,7 +45837,8 @@
         "valor_unitario": 144.76190476190476,
         "iva": 1809.5238095238096,
         "iva_pct": 5,
-        "total": 38000
+        "total": 38000,
+        "molienda": "grano"
       },
       {
         "sku": "CHLA",
@@ -45847,7 +45848,8 @@
         "valor_unitario": 190.47619047619048,
         "iva": 2380.952380952381,
         "iva_pct": 5,
-        "total": 50000
+        "total": 50000,
+        "molienda": "grano"
       },
       {
         "sku": "PDF",
@@ -45867,7 +45869,8 @@
         "valor_unitario": 110.47619047619047,
         "iva": 2761.904761904762,
         "iva_pct": 5,
-        "total": 58000
+        "total": 58000,
+        "molienda": "molido medio"
       }
     ],
     "iva_total": 12540.6162464986,
@@ -45875,6 +45878,6 @@
       "codigo": 3,
       "valor": 181000
     },
-    "observaciones": ""
+    "observaciones": "Caja grande negra navidad con los dos cafés en grano y el pocillo doble fondo, con tarjeta y 2 stickers. Café de 500g molido en bolsa aparte con 2 sticker"
   }
 ]
