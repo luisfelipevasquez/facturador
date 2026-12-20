@@ -2740,7 +2740,7 @@
   },
   {
     "id": "SOL-1797801912719-6n7pa",
-    "estado": "pendiente",
+    "estado": "revisado",
     "creado": "2026-12-20T21:25:12.719Z",
     "cliente": {
       "nombre": "Ameth Assia",
@@ -2820,6 +2820,7 @@
       "status": "sent",
       "wamid": "wamid.HBgMNTczMDA3NTAzMTY5FQIAERgSM0MxMkMwQTM5RTQxMUM3MzNDAA==",
       "to": "573007503169"
-    }
+    },
+    "actualizado": "2026-12-20T21:30:52.196Z"
   }
 ]
