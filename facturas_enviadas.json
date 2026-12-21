@@ -1550,8 +1550,11 @@
     "nombre": "ANA BELTRAN",
     "identificacion": "1049829855",
     "total": 160000,
-    "estado": "enviando",
-    "reservado_at": "2026-12-21T06:27:04.322Z"
+    "estado": "enviada",
+    "enviado_at": "2026-12-21T06:27:13.633Z",
+    "siigo_id": "b4b6fa34-788a-46d9-97e6-7111bd6ff3e4",
+    "siigo_numero": "FV-2-3371",
+    "cufe": ""
   },
   {
     "plataforma": "shopify",
@@ -1562,8 +1565,11 @@
     "nombre": "sara osorio",
     "identificacion": "1234989547",
     "total": 52000,
-    "estado": "enviando",
-    "reservado_at": "2026-12-21T06:27:04.322Z"
+    "estado": "enviada",
+    "enviado_at": "2026-12-21T06:27:13.633Z",
+    "siigo_id": "9988420e-a117-40be-9173-a87fdd5de040",
+    "siigo_numero": "FV-2-3372",
+    "cufe": ""
   },
   {
     "plataforma": "shopify",
@@ -1574,8 +1580,11 @@
     "nombre": "Faisury Renza Polanco",
     "identificacion": "1118282125",
     "total": 224000,
-    "estado": "enviando",
-    "reservado_at": "2026-12-21T06:27:04.322Z"
+    "estado": "enviada",
+    "enviado_at": "2026-12-21T06:27:13.633Z",
+    "siigo_id": "7dddd681-9fda-44c5-a633-8fdb50655942",
+    "siigo_numero": "FV-2-3373",
+    "cufe": ""
   },
   {
     "plataforma": "shopify",
@@ -1586,8 +1595,11 @@
     "nombre": "DIONELIO JESUS MORENO VILLALOBOS",
     "identificacion": "557008",
     "total": 72900,
-    "estado": "enviando",
-    "reservado_at": "2026-12-21T06:27:04.322Z"
+    "estado": "enviada",
+    "enviado_at": "2026-12-21T06:27:13.633Z",
+    "siigo_id": "d548672d-ddbe-4b64-9e9b-b77e8aa99388",
+    "siigo_numero": "FV-2-3374",
+    "cufe": ""
   },
   {
     "plataforma": "shopify",
@@ -1598,8 +1610,11 @@
     "nombre": "Jaime Andres Alvarez Ospina",
     "identificacion": "98566512",
     "total": 202000,
-    "estado": "enviando",
-    "reservado_at": "2026-12-21T06:27:04.322Z"
+    "estado": "enviada",
+    "enviado_at": "2026-12-21T06:27:13.633Z",
+    "siigo_id": "e97b60d8-371d-45be-9916-3b6386f37920",
+    "siigo_numero": "FV-2-3375",
+    "cufe": ""
   },
   {
     "plataforma": "shopify",
@@ -1610,8 +1625,11 @@
     "nombre": "YESICA MILENA HERRERA ESPINOSA",
     "identificacion": "1045076628",
     "total": 72000,
-    "estado": "enviando",
-    "reservado_at": "2026-12-21T06:27:04.322Z"
+    "estado": "enviada",
+    "enviado_at": "2026-12-21T06:27:13.633Z",
+    "siigo_id": "0bf390b9-037e-497a-b6d0-2bc6e8ba5427",
+    "siigo_numero": "FV-2-3376",
+    "cufe": ""
   },
   {
     "plataforma": "shopify",
@@ -1622,7 +1640,10 @@
     "nombre": "Ismael Piñeres",
     "identificacion": "72004199",
     "total": 79000,
-    "estado": "enviando",
-    "reservado_at": "2026-12-21T06:27:04.322Z"
+    "estado": "enviada",
+    "enviado_at": "2026-12-21T06:27:13.633Z",
+    "siigo_id": "4d395208-796d-4897-9c6c-1cea99e33e88",
+    "siigo_numero": "FV-2-3377",
+    "cufe": ""
   }
 ]
