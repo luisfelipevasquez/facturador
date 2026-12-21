@@ -43015,7 +43015,12 @@
       "codigo": 3,
       "valor": 77000
     },
-    "observaciones": "Molidos MokaLleva chocolates"
+    "observaciones": "Molidos MokaLleva chocolates",
+    "siigoId": "437a5771-86e3-4999-bfd2-b1484ec94d48",
+    "siigoNumber": "FV-2-3327",
+    "cufe": null,
+    "siigoStatus": "Sincronizado",
+    "siigoSyncedAt": "2026-12-21T04:43:28.504Z"
   },
   {
     "consecutivo": 3322,
