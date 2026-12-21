@@ -20508,9 +20508,9 @@
     "fecha": "2026-12-10",
     "tercero": "Luz Myriam Polania",
     "identificacion": "23497107",
-    "productos": "RLAC 100g x100, BHO 100g x100",
+    "productos": "RLAC 100g x100, BHO 100g x100, CHOJO Unidad x1",
     "domicilio": "Local Mensajero",
-    "total": 51000,
+    "total": 77000,
     "forma_pago": "T. Débito",
     "status": "Completado",
     "client_type": "Antiguo",
@@ -20618,7 +20618,7 @@
     "fecha": "2026-12-10",
     "tercero": "Felipe Moreno",
     "identificacion": "1036611868",
-    "productos": "RLAS 100g x100, BNA 100g x100, BHO72 100g x100, CHLA 100g x100, PANA 100g x100, GELA 100g x100, BRO 100g x100, CGA 100g x100, CMA 100g x100, BBO 250g x250",
+    "productos": "RLAS 100g x100, BNA 100g x100, BHO72 100g x100, CHLA 100g x100, PANA 100g x100, GELA 100g x100, BRO 100g x100, CGA 100g x100, CMA 100g x100, BBO 250g x250, CHOJO Unidad x1",
     "domicilio": "Local Mensajero",
     "total": 239000,
     "forma_pago": "T. Débito",
@@ -20743,7 +20743,7 @@
     "fecha": "2026-12-11",
     "tercero": "Keyner Enrique Tatis Villamizar",
     "identificacion": "1235044084",
-    "productos": "RLAS 100g x100, BNA 100g x100, BHO72 100g x100, CHLA 100g x100, PANA 100g x100, GELA 100g x100, BRO 100g x100, CMA 100g x100, CGA 100g x100",
+    "productos": "RLAS 100g x100, BNA 100g x100, BHO72 100g x100, CHLA 100g x100, PANA 100g x100, GELA 100g x100, BRO 100g x100, CMA 100g x100, CGA 100g x100, CHOJO Unidad x1",
     "domicilio": "Nacional Transportadora",
     "total": 239000,
     "forma_pago": "T. Débito",
@@ -20803,9 +20803,9 @@
     "fecha": "2026-12-12",
     "tercero": "Angélica María López Velásquez",
     "identificacion": "42690616",
-    "productos": "CMA 250g x250, CHLA 250g x250, CAMA Bolsa x1",
+    "productos": "CMA 250g x250, CHLA 250g x250, CAMA Bolsa x1, JI Unidad x1, PPB Unidad x1, PPN Unidad x1",
     "domicilio": "Local Mensajero",
-    "total": 146000,
+    "total": 326000,
     "forma_pago": "T. Débito",
     "status": "Completado",
     "client_type": "Antiguo",
@@ -21073,7 +21073,7 @@
     "fecha": "2026-12-14",
     "tercero": "Carolina Ospina",
     "identificacion": "43974625",
-    "productos": "RLAS 100g x100, BNA 100g x100, BHO72 100g x100, CHLA 100g x100, PANA 100g x100, GELA 100g x100, BRO 100g x100, CGA 100g x100, CMA 100g x100",
+    "productos": "RLAS 100g x100, BNA 100g x100, BHO72 100g x100, CHLA 100g x100, PANA 100g x100, GELA 100g x100, BRO 100g x100, CGA 100g x100, CMA 100g x100, CHOJO Unidad x1",
     "domicilio": "Local Mensajero",
     "total": 239000,
     "forma_pago": "T. Débito",
@@ -21133,7 +21133,7 @@
     "fecha": "2026-12-14",
     "tercero": "María Helena Parra",
     "identificacion": "53050235",
-    "productos": "RLAS 100g x100, BNA 100g x100, BHO72 100g x100, CHLA 100g x100, PANA 100g x100, GELA 100g x100, BRO 100g x100, CMA 100g x100, CGA 100g x100",
+    "productos": "RLAS 100g x100, BNA 100g x100, BHO72 100g x100, CHLA 100g x100, PANA 100g x100, GELA 100g x100, BRO 100g x100, CMA 100g x100, CGA 100g x100, CHOJO Unidad x1",
     "domicilio": "Nacional Transportadora",
     "total": 239000,
     "forma_pago": "T. Débito",
@@ -21431,9 +21431,9 @@
     "fecha": "2026-12-16",
     "tercero": "Paola Alexandra Montañez",
     "identificacion": "1090176087",
-    "productos": "RLAS 100g x100, BNA 100g x100, BHO72 100g x100, CHLA 100g x100, PANA 100g x100, GELA 100g x100, BRO 100g x100, CMA 100g x100, CGA 100g x100",
+    "productos": "RLAS 100g x100, BNA 100g x100, BHO72 100g x100, CHLA 100g x100, PANA 100g x100, GELA 100g x100, BRO 100g x100, CMA 100g x100, CGA 100g x100, JI Unidad x1, TGB Unidad x1",
     "domicilio": "Local Mensajero",
-    "total": 239000,
+    "total": 384020,
     "forma_pago": "T. Débito",
     "status": "Completado",
     "client_type": "Nuevo",
@@ -21782,7 +21782,7 @@
     "productos": "RLAC 340g x340",
     "domicilio": "Local Mensajero",
     "total": 61000.00000000001,
-    "forma_pago": "Efectivo",
+    "forma_pago": "T. Débito",
     "status": "Completado",
     "client_type": "Nuevo",
     "recoge": "No",
@@ -22089,6 +22089,41 @@
         "sku": "RLAS",
         "presentacion": "100g",
         "molienda": "molido medio"
+      }
+    ]
+  },
+  {
+    "consecutivo": 3397,
+    "fecha": "2026-12-21",
+    "tercero": "Jhonatan Humberto Chaparro Basto",
+    "identificacion": "1005187656",
+    "productos": "MNA 100g x100, BNA 340g x340, CMA 100g x100, BHO72 100g x100",
+    "domicilio": "Nacional Transportadora",
+    "total": 152000,
+    "forma_pago": "T. Débito",
+    "status": "En proceso",
+    "client_type": "Antiguo",
+    "recoge": "No",
+    "items_molienda": [
+      {
+        "sku": "MNA",
+        "presentacion": "100g",
+        "molienda": "grano"
+      },
+      {
+        "sku": "BNA",
+        "presentacion": "340g",
+        "molienda": "grano"
+      },
+      {
+        "sku": "CMA",
+        "presentacion": "100g",
+        "molienda": "grano"
+      },
+      {
+        "sku": "BHO72",
+        "presentacion": "100g",
+        "molienda": "grano"
       }
     ]
   }
