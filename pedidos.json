@@ -22066,5 +22066,30 @@
         "molienda": "molido medio"
       }
     ]
+  },
+  {
+    "consecutivo": 3372,
+    "fecha": "2026-12-20",
+    "tercero": "Vanessa Duque",
+    "identificacion": "1035226915",
+    "productos": "PDF Unidad x5, PFG Unidad x3, PFG Unidad x2, TCR Unidad x1, TCB Unidad x1, TCV Unidad x1, RLAA 100g x400, RLAS 100g x400",
+    "domicilio": "",
+    "total": 861100,
+    "forma_pago": "T. Débito",
+    "status": "En proceso",
+    "client_type": "Antiguo",
+    "recoge": "No",
+    "items_molienda": [
+      {
+        "sku": "RLAA",
+        "presentacion": "100g",
+        "molienda": "molido medio"
+      },
+      {
+        "sku": "RLAS",
+        "presentacion": "100g",
+        "molienda": "molido medio"
+      }
+    ]
   }
 ]
