@@ -45371,7 +45371,12 @@
       "codigo": 3,
       "valor": 114000
     },
-    "observaciones": ""
+    "observaciones": "",
+    "siigoId": "7485855f-8d1a-4294-b524-baed3ac61115",
+    "siigoNumber": "FV-2-3353",
+    "cufe": null,
+    "siigoStatus": "Sincronizado",
+    "siigoSyncedAt": "2026-12-21T05:44:29.322Z"
   },
   {
     "consecutivo": 3354,
@@ -45427,7 +45432,12 @@
       "codigo": 3,
       "valor": 116999.99999999999
     },
-    "observaciones": ""
+    "observaciones": "",
+    "siigoId": "da5676fd-6597-4a93-b4b0-34dcb21847f9",
+    "siigoNumber": "FV-2-3354",
+    "cufe": null,
+    "siigoStatus": "Sincronizado",
+    "siigoSyncedAt": "2026-12-21T05:44:30.624Z"
   },
   {
     "consecutivo": 3355,
@@ -45493,7 +45503,12 @@
       "codigo": 3,
       "valor": 174000
     },
-    "observaciones": ""
+    "observaciones": "",
+    "siigoId": "7652b6c4-37a1-403b-bab8-d6bd00f9c8df",
+    "siigoNumber": "FV-2-3355",
+    "cufe": null,
+    "siigoStatus": "Sincronizado",
+    "siigoSyncedAt": "2026-12-21T05:44:31.718Z"
   },
   {
     "consecutivo": 3356,
@@ -45561,7 +45576,12 @@
       "codigo": 3,
       "valor": 388000.00000000006
     },
-    "observaciones": "OJO enviar el lunes y pendiente definir molienda"
+    "observaciones": "OJO enviar el lunes y pendiente definir molienda",
+    "siigoId": "7fb67d48-5ba9-47df-b0c6-d401d02d3639",
+    "siigoNumber": "FV-2-3356",
+    "cufe": null,
+    "siigoStatus": "Sincronizado",
+    "siigoSyncedAt": "2026-12-21T05:44:32.569Z"
   },
   {
     "consecutivo": 3357,
@@ -45601,7 +45621,12 @@
       "codigo": 3,
       "valor": 170100
     },
-    "observaciones": "Molido medio-grueso"
+    "observaciones": "Molido medio-grueso",
+    "siigoId": "06cc9bf7-b8e4-40fe-9231-1236a6a393f5",
+    "siigoNumber": "FV-2-3357",
+    "cufe": null,
+    "siigoStatus": "Sincronizado",
+    "siigoSyncedAt": "2026-12-21T05:44:33.282Z"
   },
   {
     "consecutivo": 3358,
@@ -45637,7 +45662,12 @@
       "codigo": 3,
       "valor": 67000
     },
-    "observaciones": ""
+    "observaciones": "",
+    "siigoId": "a687e2dc-24cf-4eaf-969b-8c86c0268551",
+    "siigoNumber": "FV-2-3358",
+    "cufe": null,
+    "siigoStatus": "Sincronizado",
+    "siigoSyncedAt": "2026-12-21T05:44:33.897Z"
   },
   {
     "consecutivo": 3359,
@@ -45695,7 +45725,12 @@
       "codigo": 3,
       "valor": 136000
     },
-    "observaciones": "Redime el maracuyá y lleva nueva tarjeta con 2 stickers"
+    "observaciones": "Redime el maracuyá y lleva nueva tarjeta con 2 stickers",
+    "siigoId": "398f536d-713c-422d-bcbd-a0348da82163",
+    "siigoNumber": "FV-2-3359",
+    "cufe": null,
+    "siigoStatus": "Sincronizado",
+    "siigoSyncedAt": "2026-12-21T05:44:34.641Z"
   },
   {
     "consecutivo": 3360,
@@ -45731,7 +45766,12 @@
       "codigo": 3,
       "valor": 103000
     },
-    "observaciones": ""
+    "observaciones": "",
+    "siigoId": "39121d1c-dbea-42c9-9e35-50f2b524546f",
+    "siigoNumber": "FV-2-3360",
+    "cufe": null,
+    "siigoStatus": "Sincronizado",
+    "siigoSyncedAt": "2026-12-21T05:44:35.233Z"
   },
   {
     "consecutivo": 3361,
@@ -45768,7 +45808,12 @@
       "codigo": 3,
       "valor": 61000.00000000001
     },
-    "observaciones": ""
+    "observaciones": "",
+    "siigoId": "cb71d69d-6e86-4c13-bb94-7807cbc77291",
+    "siigoNumber": "FV-2-3361",
+    "cufe": null,
+    "siigoStatus": "Sincronizado",
+    "siigoSyncedAt": "2026-12-21T05:44:35.842Z"
   },
   {
     "consecutivo": 3362,
@@ -45806,7 +45851,12 @@
       "codigo": 3,
       "valor": 210000
     },
-    "observaciones": ""
+    "observaciones": "",
+    "siigoId": "d0e868bd-ba43-4656-832f-c457b207ee64",
+    "siigoNumber": "FV-2-3362",
+    "cufe": null,
+    "siigoStatus": "Sincronizado",
+    "siigoSyncedAt": "2026-12-21T05:44:36.457Z"
   },
   {
     "consecutivo": 3363,
@@ -45842,7 +45892,12 @@
       "codigo": 3,
       "valor": 82000
     },
-    "observaciones": ""
+    "observaciones": "",
+    "siigoId": "73b0ce66-b35d-418b-90bd-0468c54e68aa",
+    "siigoNumber": "FV-2-3363",
+    "cufe": null,
+    "siigoStatus": "Sincronizado",
+    "siigoSyncedAt": "2026-12-21T05:44:36.991Z"
   },
   {
     "consecutivo": 3364,
@@ -45916,7 +45971,12 @@
       "codigo": 3,
       "valor": 267000
     },
-    "observaciones": ""
+    "observaciones": "",
+    "siigoId": "08b5ec7d-09f5-44b8-93bb-bd5d1fc83b2a",
+    "siigoNumber": "FV-2-3364",
+    "cufe": null,
+    "siigoStatus": "Sincronizado",
+    "siigoSyncedAt": "2026-12-21T05:44:38.098Z"
   },
   {
     "consecutivo": 3365,
@@ -45952,7 +46012,12 @@
       "codigo": 3,
       "valor": 115000.00000000001
     },
-    "observaciones": ""
+    "observaciones": "",
+    "siigoId": "390f8e9d-13ea-45c0-850e-a31b943de59d",
+    "siigoNumber": "FV-2-3365",
+    "cufe": null,
+    "siigoStatus": "Sincronizado",
+    "siigoSyncedAt": "2026-12-21T05:44:38.712Z"
   },
   {
     "consecutivo": 3366,
@@ -45992,7 +46057,12 @@
       "codigo": 3,
       "valor": 199500
     },
-    "observaciones": "1.000g molido prensa y 1.500 g grano"
+    "observaciones": "1.000g molido prensa y 1.500 g grano",
+    "siigoId": "ed487e1e-6e1a-4353-bc20-9f51fc81f516",
+    "siigoNumber": "FV-2-3366",
+    "cufe": null,
+    "siigoStatus": "Sincronizado",
+    "siigoSyncedAt": "2026-12-21T05:44:39.324Z"
   },
   {
     "consecutivo": 3367,
@@ -46048,7 +46118,12 @@
       "codigo": 3,
       "valor": 184000
     },
-    "observaciones": ""
+    "observaciones": "",
+    "siigoId": "73a55c1e-a8d1-416d-abd6-9f2c03bae6ac",
+    "siigoNumber": "FV-2-3367",
+    "cufe": null,
+    "siigoStatus": "Sincronizado",
+    "siigoSyncedAt": "2026-12-21T05:44:40.420Z"
   },
   {
     "consecutivo": 3368,
@@ -46084,7 +46159,12 @@
       "codigo": 3,
       "valor": 65000.00000000001
     },
-    "observaciones": "Molido Moka"
+    "observaciones": "Molido Moka",
+    "siigoId": "ad0d6bda-7cdf-45e3-9aac-58bab6ada9a1",
+    "siigoNumber": "FV-2-3368",
+    "cufe": null,
+    "siigoStatus": "Sincronizado",
+    "siigoSyncedAt": "2026-12-21T05:44:41.064Z"
   },
   {
     "consecutivo": 3369,
@@ -46160,7 +46240,12 @@
       "codigo": 3,
       "valor": 142000
     },
-    "observaciones": ""
+    "observaciones": "",
+    "siigoId": "4ae4693d-89fd-49c0-a30b-6c193f657ae0",
+    "siigoNumber": "FV-2-3369",
+    "cufe": null,
+    "siigoStatus": "Sincronizado",
+    "siigoSyncedAt": "2026-12-21T05:44:42.499Z"
   },
   {
     "consecutivo": 3370,
@@ -46219,7 +46304,12 @@
       "codigo": 3,
       "valor": 181000
     },
-    "observaciones": "Lo lleva Felipe el martes. Caja grande negra navidad con los dos cafés en grano y el pocillo doble fondo, con tarjeta y 2 stickers. Café de 500g molido en bolsa aparte con 2 sticker"
+    "observaciones": "Lo lleva Felipe el martes. Caja grande negra navidad con los dos cafés en grano y el pocillo doble fondo, con tarjeta y 2 stickers. Café de 500g molido en bolsa aparte con 2 sticker",
+    "siigoId": "2e7789a1-aa6f-4da9-8598-689084678bb4",
+    "siigoNumber": "FV-2-3370",
+    "cufe": null,
+    "siigoStatus": "Sincronizado",
+    "siigoSyncedAt": "2026-12-21T05:44:43.699Z"
   },
   {
     "consecutivo": 3371,
