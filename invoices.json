@@ -43660,20 +43660,30 @@
         "total": 90000
       },
       {
-        "sku": "CAMA",
-        "producto": "Cáscara de Maragogype",
-        "presentacion": "Bolsa",
+        "sku": "PPB",
+        "producto": "Pocillo tipo prensa blanco",
+        "presentacion": "Unidad",
         "cantidad": 1,
-        "valor_unitario": 30000,
-        "iva": 0,
-        "iva_pct": 0,
-        "total": 30000
+        "valor_unitario": 37815.12605042017,
+        "iva": 7184.873949579833,
+        "iva_pct": 19,
+        "total": 45000
+      },
+      {
+        "sku": "PPN",
+        "producto": "Pocillo tipo prensa negro",
+        "presentacion": "Unidad",
+        "cantidad": 1,
+        "valor_unitario": 37815.12605042017,
+        "iva": 7184.873949579833,
+        "iva_pct": 19,
+        "total": 45000
       }
     ],
-    "iva_total": 19226.89075630252,
+    "iva_total": 33596.638655462186,
     "forma_pago": {
       "codigo": 3,
-      "valor": 266000
+      "valor": 326000
     },
     "observaciones": "El kit 3 jarra infusora y cáscara va a la dirección de ella, los otros dos van a nombre de Nancy Carmona a otra dirección y todos en caja desarmada. Todas blancas. Pocillo tipo prensa blanco con maracuyá y el negro con chiroso"
   },
