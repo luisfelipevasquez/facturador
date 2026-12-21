@@ -43346,7 +43346,12 @@
       "codigo": 3,
       "valor": 239000
     },
-    "observaciones": "Novenario y redime blend bourbon, enviar 4 stickers sin tarjeta"
+    "observaciones": "Novenario y redime blend bourbon, enviar 4 stickers sin tarjeta",
+    "siigoId": "c0366e93-8bec-4319-976e-7676800e3a8a",
+    "siigoNumber": "FV-2-3328",
+    "cufe": null,
+    "siigoStatus": "Sincronizado",
+    "siigoSyncedAt": "2026-12-21T04:47:44.737Z"
   },
   {
     "consecutivo": 3326,
@@ -43597,7 +43602,12 @@
       "codigo": 3,
       "valor": 239000
     },
-    "observaciones": "Novenario Caja blanca"
+    "observaciones": "Novenario Caja blanca",
+    "siigoId": "16d706c6-7722-476c-b9f9-5ae8ab5b35ec",
+    "siigoNumber": "FV-2-3329",
+    "cufe": null,
+    "siigoStatus": "Sincronizado",
+    "siigoSyncedAt": "2026-12-21T04:47:47.192Z"
   },
   {
     "consecutivo": 3329,
@@ -43685,7 +43695,12 @@
       "codigo": 3,
       "valor": 326000
     },
-    "observaciones": "El kit 3 jarra infusora y cáscara va a la dirección de ella, los otros dos van a nombre de Nancy Carmona a otra dirección y todos en caja desarmada. Todas blancas. Pocillo tipo prensa blanco con maracuyá y el negro con chiroso"
+    "observaciones": "El kit 3 jarra infusora y cáscara va a la dirección de ella, los otros dos van a nombre de Nancy Carmona a otra dirección y todos en caja desarmada. Todas blancas. Pocillo tipo prensa blanco con maracuyá y el negro con chiroso",
+    "siigoId": "e9a355ea-0172-42a0-8b3a-9b1b789a8c5e",
+    "siigoNumber": "FV-2-3330",
+    "cufe": null,
+    "siigoStatus": "Sincronizado",
+    "siigoSyncedAt": "2026-12-21T04:47:48.622Z"
   },
   {
     "consecutivo": 3330,
@@ -43731,7 +43746,12 @@
       "codigo": 3,
       "valor": 141000
     },
-    "observaciones": ""
+    "observaciones": "",
+    "siigoId": "2d4c4f48-bec0-48dc-b226-54ca8a2088c0",
+    "siigoNumber": "FV-2-3331",
+    "cufe": null,
+    "siigoStatus": "Sincronizado",
+    "siigoSyncedAt": "2026-12-21T04:47:49.756Z"
   },
   {
     "consecutivo": 3331,
@@ -43845,7 +43865,12 @@
       "codigo": 3,
       "valor": 110000
     },
-    "observaciones": ""
+    "observaciones": "",
+    "siigoId": "7b216ac6-4f6c-4ea3-992b-ec2aefb4c6cb",
+    "siigoNumber": "FV-2-3332",
+    "cufe": null,
+    "siigoStatus": "Sincronizado",
+    "siigoSyncedAt": "2026-12-21T04:47:50.776Z"
   },
   {
     "consecutivo": 3333,
