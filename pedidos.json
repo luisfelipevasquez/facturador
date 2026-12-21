@@ -22021,5 +22021,50 @@
         "molienda": "molido medio"
       }
     ]
+  },
+  {
+    "consecutivo": 3371,
+    "fecha": "2026-12-20",
+    "tercero": "Vanessa Duque",
+    "identificacion": "1035226915",
+    "productos": "PFP Unidad x2, PDF Unidad x6, TCB Unidad x1, TCR Unidad x1, TCV Unidad x1, RLAS 100g x500, RLAA 100g x500, BNA 100g x100, BHO 100g x100, BHO72 100g x100, BHO120 100g x100, TCA Unidad x1",
+    "domicilio": "",
+    "total": 880000,
+    "forma_pago": "T. Débito",
+    "status": "En proceso",
+    "client_type": "Nuevo",
+    "recoge": "No",
+    "items_molienda": [
+      {
+        "sku": "RLAS",
+        "presentacion": "100g",
+        "molienda": "molido medio"
+      },
+      {
+        "sku": "RLAA",
+        "presentacion": "100g",
+        "molienda": "molido medio"
+      },
+      {
+        "sku": "BNA",
+        "presentacion": "100g",
+        "molienda": "molido medio"
+      },
+      {
+        "sku": "BHO",
+        "presentacion": "100g",
+        "molienda": "molido medio"
+      },
+      {
+        "sku": "BHO72",
+        "presentacion": "100g",
+        "molienda": "molido medio"
+      },
+      {
+        "sku": "BHO120",
+        "presentacion": "100g",
+        "molienda": "molido medio"
+      }
+    ]
   }
 ]
