@@ -45749,7 +45749,8 @@
         "valor_unitario": 131.65266106442579,
         "iva": 2238.0952380952385,
         "iva_pct": 5,
-        "total": 47000.00000000001
+        "total": 47000.00000000001,
+        "molienda": "grano"
       },
       {
         "sku": "DOM",
@@ -45764,7 +45765,7 @@
     ],
     "iva_total": 2238.0952380952385,
     "forma_pago": {
-      "codigo": 1,
+      "codigo": 3,
       "valor": 61000.00000000001
     },
     "observaciones": ""
