@@ -46012,5 +46012,103 @@
       "valor": 880000
     },
     "observaciones": ""
+  },
+  {
+    "consecutivo": 3372,
+    "tipo_comprobante": 2,
+    "identificacion_tercero": "1035226915",
+    "nombre_tercero": "Vanessa Duque",
+    "fecha_elaboracion": "2026-12-20",
+    "identificacion_vendedor": "901906362",
+    "items": [
+      {
+        "sku": "PDF",
+        "producto": "Pocillo doble fondo",
+        "presentacion": "Unidad",
+        "cantidad": 5,
+        "valor_unitario": 29411.764705882353,
+        "iva": 27941.176470588238,
+        "iva_pct": 19,
+        "total": 175000
+      },
+      {
+        "sku": "PFG",
+        "producto": "Prensa francesa grande",
+        "presentacion": "Unidad",
+        "cantidad": 3,
+        "valor_unitario": 58823.529411764706,
+        "iva": 33529.41176470588,
+        "iva_pct": 19,
+        "total": 210000
+      },
+      {
+        "sku": "PFG",
+        "producto": "Prensa francesa grande",
+        "presentacion": "Unidad",
+        "cantidad": 2,
+        "valor_unitario": 58823.529411764706,
+        "iva": 15982.35294117647,
+        "iva_pct": 19,
+        "total": 100100,
+        "descuento_pct": 28.5,
+        "descuento_valor": 33529.41176470588
+      },
+      {
+        "sku": "TCR",
+        "producto": "Termo color rosa",
+        "presentacion": "Unidad",
+        "cantidad": 1,
+        "valor_unitario": 67226.89075630253,
+        "iva": 12773.10924369748,
+        "iva_pct": 19,
+        "total": 80000
+      },
+      {
+        "sku": "TCB",
+        "producto": "Termo color blanco",
+        "presentacion": "Unidad",
+        "cantidad": 1,
+        "valor_unitario": 67226.89075630253,
+        "iva": 12773.10924369748,
+        "iva_pct": 19,
+        "total": 80000
+      },
+      {
+        "sku": "TCV",
+        "producto": "Termo color verde",
+        "presentacion": "Unidad",
+        "cantidad": 1,
+        "valor_unitario": 67226.89075630253,
+        "iva": 12773.10924369748,
+        "iva_pct": 19,
+        "total": 80000
+      },
+      {
+        "sku": "RLAA",
+        "producto": "Regional Lavado Andes",
+        "presentacion": "100g",
+        "cantidad": 400,
+        "valor_unitario": 161.9047619047619,
+        "iva": 3238.095238095238,
+        "iva_pct": 5,
+        "total": 68000
+      },
+      {
+        "sku": "RLAS",
+        "producto": "Regional Lavado SurOeste",
+        "presentacion": "100g",
+        "cantidad": 400,
+        "valor_unitario": 161.9047619047619,
+        "iva": 3238.095238095238,
+        "iva_pct": 5,
+        "total": 68000
+      }
+    ],
+    "iva_total": 122248.4593837535,
+    "forma_pago": {
+      "codigo": 3,
+      "valor": 861100
+    },
+    "observaciones": ""
   }
 ]
