@@ -43327,6 +43327,18 @@
         "total": 0,
         "descuento_pct": 100,
         "descuento_valor": 14000
+      },
+      {
+        "sku": "CHOJO",
+        "producto": "Caja chocolates x 10 unidades",
+        "presentacion": "Unidad",
+        "cantidad": 1,
+        "valor_unitario": 21848.73949579832,
+        "iva": 0,
+        "iva_pct": 19,
+        "total": 0,
+        "descuento_pct": 100,
+        "descuento_valor": 21848.73949579832
       }
     ],
     "iva_total": 11380.952380952382,
