@@ -42691,7 +42691,12 @@
       "codigo": 3,
       "valor": 53000
     },
-    "observaciones": ""
+    "observaciones": "",
+    "siigoId": "0d1b37ba-db62-4be5-8eb9-71a884853540",
+    "siigoNumber": "FV-2-3317",
+    "cufe": null,
+    "siigoStatus": "Sincronizado",
+    "siigoSyncedAt": "2026-12-21T04:10:22.454Z"
   },
   {
     "consecutivo": 3316,
@@ -42731,7 +42736,12 @@
       "codigo": 3,
       "valor": 0
     },
-    "observaciones": "Llegó abierto y se regó. Se repone"
+    "observaciones": "Llegó abierto y se regó. Se repone",
+    "siigoId": "bbffc657-4706-4375-a6a0-69628810e83e",
+    "siigoNumber": "FV-2-3318",
+    "cufe": null,
+    "siigoStatus": "Sincronizado",
+    "siigoSyncedAt": "2026-12-21T04:10:25.082Z"
   },
   {
     "consecutivo": 3317,
@@ -42767,7 +42777,12 @@
       "codigo": 3,
       "valor": 86000
     },
-    "observaciones": ""
+    "observaciones": "",
+    "siigoId": "9b3f709f-47ec-4d88-b731-5438c44b959d",
+    "siigoNumber": "FV-2-3319",
+    "cufe": null,
+    "siigoStatus": "Sincronizado",
+    "siigoSyncedAt": "2026-12-21T04:10:25.898Z"
   },
   {
     "consecutivo": 3318,
@@ -42803,7 +42818,12 @@
       "codigo": 3,
       "valor": 72000
     },
-    "observaciones": ""
+    "observaciones": "",
+    "siigoId": "225f1d3e-4902-450b-a831-caa7be0bb96b",
+    "siigoNumber": "FV-2-3320",
+    "cufe": null,
+    "siigoStatus": "Sincronizado",
+    "siigoSyncedAt": "2026-12-21T04:10:26.922Z"
   },
   {
     "consecutivo": 3319,
@@ -42849,7 +42869,12 @@
       "codigo": 3,
       "valor": 58000
     },
-    "observaciones": ""
+    "observaciones": "",
+    "siigoId": "645ca483-7670-4f4e-be6d-dff06007a33b",
+    "siigoNumber": "FV-2-3321",
+    "cufe": null,
+    "siigoStatus": "Sincronizado",
+    "siigoSyncedAt": "2026-12-21T04:10:27.946Z"
   },
   {
     "consecutivo": 3320,
@@ -42927,7 +42952,12 @@
       "codigo": 3,
       "valor": 308000
     },
-    "observaciones": ""
+    "observaciones": "",
+    "siigoId": "21534015-074f-41b3-b66f-beb4f10c85aa",
+    "siigoNumber": "FV-2-3322",
+    "cufe": null,
+    "siigoStatus": "Sincronizado",
+    "siigoSyncedAt": "2026-12-21T04:10:28.953Z"
   },
   {
     "consecutivo": 3321,
