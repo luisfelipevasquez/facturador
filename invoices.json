@@ -43926,7 +43926,12 @@
       "codigo": 3,
       "valor": 131999.99999999997
     },
-    "observaciones": ""
+    "observaciones": "",
+    "siigoId": "d70bf377-89f6-4632-ae7f-11b99e974004",
+    "siigoNumber": "FV-2-3333",
+    "cufe": null,
+    "siigoStatus": "Sincronizado",
+    "siigoSyncedAt": "2026-12-21T04:52:46.600Z"
   },
   {
     "consecutivo": 3334,
@@ -43974,7 +43979,12 @@
       "codigo": 3,
       "valor": 307000
     },
-    "observaciones": "Lo lleva Pipe"
+    "observaciones": "Lo lleva Pipe",
+    "siigoId": "0bae62ea-065c-482b-b143-1ae0f59de84c",
+    "siigoNumber": "FV-2-3334",
+    "cufe": null,
+    "siigoStatus": "Sincronizado",
+    "siigoSyncedAt": "2026-12-21T04:52:48.250Z"
   },
   {
     "consecutivo": 3335,
@@ -44030,7 +44040,12 @@
       "codigo": 3,
       "valor": 194000
     },
-    "observaciones": ""
+    "observaciones": "",
+    "siigoId": "91455b72-ee55-4599-b3e7-a0575d5121cc",
+    "siigoNumber": "FV-2-3335",
+    "cufe": null,
+    "siigoStatus": "Sincronizado",
+    "siigoSyncedAt": "2026-12-21T04:52:49.583Z"
   },
   {
     "consecutivo": 3336,
@@ -44086,7 +44101,12 @@
       "codigo": 3,
       "valor": 152000
     },
-    "observaciones": "Pago contraentrega 98.000+40.000"
+    "observaciones": "Pago contraentrega 98.000+40.000",
+    "siigoId": "b93760ad-e9b1-46f7-9044-834a05d132ed",
+    "siigoNumber": "FV-2-3336",
+    "cufe": null,
+    "siigoStatus": "Sincronizado",
+    "siigoSyncedAt": "2026-12-21T04:52:50.914Z"
   },
   {
     "consecutivo": 3337,
@@ -44124,7 +44144,12 @@
       "codigo": 3,
       "valor": 289999.99999999994
     },
-    "observaciones": "OJO Es Carrera no calle la dirección"
+    "observaciones": "OJO Es Carrera no calle la dirección",
+    "siigoId": "25dffc96-eef0-40c3-8e8e-6b158527cd8a",
+    "siigoNumber": "FV-2-3337",
+    "cufe": null,
+    "siigoStatus": "Sincronizado",
+    "siigoSyncedAt": "2026-12-21T04:52:51.734Z"
   },
   {
     "consecutivo": 3338,
@@ -44150,7 +44175,12 @@
       "codigo": 3,
       "valor": 23000
     },
-    "observaciones": "Recoge jueves en la mañana"
+    "observaciones": "Recoge jueves en la mañana",
+    "siigoId": "df8695ae-4295-4ea3-963b-9d8413d1213a",
+    "siigoNumber": "FV-2-3338",
+    "cufe": null,
+    "siigoStatus": "Sincronizado",
+    "siigoSyncedAt": "2026-12-21T04:52:52.549Z"
   },
   {
     "consecutivo": 3339,
@@ -44289,7 +44319,12 @@
       "codigo": 3,
       "valor": 239000
     },
-    "observaciones": "Novernario"
+    "observaciones": "Novernario",
+    "siigoId": "79ae1d62-0ca3-4336-83af-58995d2f30bf",
+    "siigoNumber": "FV-2-3339",
+    "cufe": null,
+    "siigoStatus": "Sincronizado",
+    "siigoSyncedAt": "2026-12-21T04:52:54.617Z"
   },
   {
     "consecutivo": 3340,
@@ -44428,7 +44463,12 @@
       "codigo": 3,
       "valor": 239000
     },
-    "observaciones": "Novenario. Enviar con tarjeta (te la dejé encima) a Alejandra BetancourtCalle 147 # 13-67 Torre 5 Apto 218 Conjunto Residencial Portal de CaobosCiudad: Bogotá+573016358527"
+    "observaciones": "Novenario. Enviar con tarjeta (te la dejé encima) a Alejandra BetancourtCalle 147 # 13-67 Torre 5 Apto 218 Conjunto Residencial Portal de CaobosCiudad: Bogotá+573016358527",
+    "siigoId": "d931e7b2-12ca-43ea-810f-7c35321e976d",
+    "siigoNumber": "FV-2-3340",
+    "cufe": null,
+    "siigoStatus": "Sincronizado",
+    "siigoSyncedAt": "2026-12-21T04:52:57.070Z"
   },
   {
     "consecutivo": 3341,
@@ -44474,7 +44514,12 @@
       "codigo": 3,
       "valor": 98000
     },
-    "observaciones": ""
+    "observaciones": "",
+    "siigoId": "984efb3d-c09d-4785-b985-ea4492ceebc1",
+    "siigoNumber": "FV-2-3341",
+    "cufe": null,
+    "siigoStatus": "Sincronizado",
+    "siigoSyncedAt": "2026-12-21T04:52:58.389Z"
   },
   {
     "consecutivo": 3342,
