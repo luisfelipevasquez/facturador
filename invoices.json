@@ -43063,7 +43063,12 @@
       "codigo": 3,
       "valor": 330000
     },
-    "observaciones": ""
+    "observaciones": "",
+    "siigoId": "f9df5e22-e13e-4276-91a1-9aff309d6de8",
+    "siigoNumber": "FV-2-3323",
+    "cufe": null,
+    "siigoStatus": "Sincronizado",
+    "siigoSyncedAt": "2026-12-21T04:33:56.874Z"
   },
   {
     "consecutivo": 3323,
@@ -43141,7 +43146,12 @@
       "codigo": 3,
       "valor": 200000
     },
-    "observaciones": ""
+    "observaciones": "",
+    "siigoId": "bb5281ac-506a-44fc-aa01-1888b5b1eecc",
+    "siigoNumber": "FV-2-3324",
+    "cufe": null,
+    "siigoStatus": "Sincronizado",
+    "siigoSyncedAt": "2026-12-21T04:33:58.690Z"
   },
   {
     "consecutivo": 3324,
@@ -43367,7 +43377,12 @@
       "codigo": 3,
       "valor": 75000
     },
-    "observaciones": "Manda un DiDi por el a las 11"
+    "observaciones": "Manda un DiDi por el a las 11",
+    "siigoId": "887933d7-cd5e-4bbb-ab37-172dd2ceffd8",
+    "siigoNumber": "FV-2-3325",
+    "cufe": null,
+    "siigoStatus": "Sincronizado",
+    "siigoSyncedAt": "2026-12-21T04:33:59.648Z"
   },
   {
     "consecutivo": 3327,
@@ -43433,7 +43448,12 @@
       "codigo": 3,
       "valor": 116000
     },
-    "observaciones": ""
+    "observaciones": "",
+    "siigoId": "fefa88ef-debd-44b3-b288-cdce910e68ca",
+    "siigoNumber": "FV-2-3326",
+    "cufe": null,
+    "siigoStatus": "Sincronizado",
+    "siigoSyncedAt": "2026-12-21T04:34:01.068Z"
   },
   {
     "consecutivo": 3328,
