@@ -44605,7 +44605,12 @@
       "codigo": 3,
       "valor": 172000
     },
-    "observaciones": "Enviar hoy en lo posible, si no alcanza, mañana. Son dos cajitas pequeñas blancas con tarjeta regalo: la primera con los 3 primeros y la segunda con los 3 últimos (los stickers Para ella 3 y pegaditos detrás del nombre)"
+    "observaciones": "Enviar hoy en lo posible, si no alcanza, mañana. Son dos cajitas pequeñas blancas con tarjeta regalo: la primera con los 3 primeros y la segunda con los 3 últimos (los stickers Para ella 3 y pegaditos detrás del nombre)",
+    "siigoId": "31ccfa85-282a-4a3c-888a-8b3caefef45b",
+    "siigoNumber": "FV-2-3342",
+    "cufe": null,
+    "siigoStatus": "Sincronizado",
+    "siigoSyncedAt": "2026-12-21T05:03:32.521Z"
   },
   {
     "consecutivo": 3343,
@@ -44803,7 +44808,12 @@
       "codigo": 3,
       "valor": 521000
     },
-    "observaciones": "Redime los 2 bourbon 250g y no se envía tarjeta ni stickers. Enviar 4 bolsas tela pequeñas aparte"
+    "observaciones": "Redime los 2 bourbon 250g y no se envía tarjeta ni stickers. Enviar 4 bolsas tela pequeñas aparte",
+    "siigoId": "6ff7b9e4-b49f-4195-b062-638289465a12",
+    "siigoNumber": "FV-2-3343",
+    "cufe": null,
+    "siigoStatus": "Sincronizado",
+    "siigoSyncedAt": "2026-12-21T05:03:35.917Z"
   },
   {
     "consecutivo": 3344,
@@ -44829,7 +44839,12 @@
       "codigo": 3,
       "valor": 210000
     },
-    "observaciones": "Lo lleva Felipe"
+    "observaciones": "Lo lleva Felipe",
+    "siigoId": "3f499b64-7336-4b2d-b336-25a644b35f7c",
+    "siigoNumber": "FV-2-3344",
+    "cufe": null,
+    "siigoStatus": "Sincronizado",
+    "siigoSyncedAt": "2026-12-21T05:03:37.057Z"
   },
   {
     "consecutivo": 3345,
@@ -44865,7 +44880,12 @@
       "codigo": 3,
       "valor": 157000
     },
-    "observaciones": ""
+    "observaciones": "",
+    "siigoId": "dc93494c-7732-4476-9a35-7b2b9156050a",
+    "siigoNumber": "FV-2-3345",
+    "cufe": null,
+    "siigoStatus": "Sincronizado",
+    "siigoSyncedAt": "2026-12-21T05:03:38.114Z"
   },
   {
     "consecutivo": 3346,
@@ -44901,7 +44921,12 @@
       "codigo": 3,
       "valor": 52000
     },
-    "observaciones": "Pocillo tipo prensa blanco y tarjeta navidad sin marcar"
+    "observaciones": "Pocillo tipo prensa blanco y tarjeta navidad sin marcar",
+    "siigoId": "5e7b14c7-b95a-4662-a413-8a75a495aaa5",
+    "siigoNumber": "FV-2-3346",
+    "cufe": null,
+    "siigoStatus": "Sincronizado",
+    "siigoSyncedAt": "2026-12-21T05:03:39.056Z"
   },
   {
     "consecutivo": 3347,
@@ -44947,7 +44972,12 @@
       "codigo": 3,
       "valor": 60000
     },
-    "observaciones": ""
+    "observaciones": "",
+    "siigoId": "c3a0c4c8-0f27-4d73-b7fb-685e01172d0d",
+    "siigoNumber": "FV-2-3347",
+    "cufe": null,
+    "siigoStatus": "Sincronizado",
+    "siigoSyncedAt": "2026-12-21T05:03:39.938Z"
   },
   {
     "consecutivo": 3348,
@@ -45096,7 +45126,12 @@
       "codigo": 3,
       "valor": 384020
     },
-    "observaciones": "Caja negra grande para regalo con jarra infusora y termo borra beige"
+    "observaciones": "Caja negra grande para regalo con jarra infusora y termo borra beige",
+    "siigoId": "d51f9107-e387-4081-acdd-78c3380747b3",
+    "siigoNumber": "FV-2-3348",
+    "cufe": null,
+    "siigoStatus": "Sincronizado",
+    "siigoSyncedAt": "2026-12-21T05:03:43.111Z"
   },
   {
     "consecutivo": 3349,
@@ -45132,7 +45167,12 @@
       "codigo": 3,
       "valor": 86000
     },
-    "observaciones": ""
+    "observaciones": "",
+    "siigoId": "ab9fdfcc-3cdd-490d-86cf-3d9ba98fefc6",
+    "siigoNumber": "FV-2-3349",
+    "cufe": null,
+    "siigoStatus": "Sincronizado",
+    "siigoSyncedAt": "2026-12-21T05:03:44.219Z"
   },
   {
     "consecutivo": 3350,
@@ -45168,7 +45208,12 @@
       "codigo": 3,
       "valor": 60000
     },
-    "observaciones": ""
+    "observaciones": "",
+    "siigoId": "777f90eb-ad28-46f7-8b50-6d8a0cc9930d",
+    "siigoNumber": "FV-2-3350",
+    "cufe": null,
+    "siigoStatus": "Sincronizado",
+    "siigoSyncedAt": "2026-12-21T05:03:45.057Z"
   },
   {
     "consecutivo": 3351,
@@ -45204,7 +45249,12 @@
       "codigo": 3,
       "valor": 82000
     },
-    "observaciones": ""
+    "observaciones": "",
+    "siigoId": "ab5e2365-20fd-4f1f-a8cb-733583b3a033",
+    "siigoNumber": "FV-2-3351",
+    "cufe": null,
+    "siigoStatus": "Sincronizado",
+    "siigoSyncedAt": "2026-12-21T05:03:45.979Z"
   },
   {
     "consecutivo": 3352,
@@ -45280,7 +45330,12 @@
       "codigo": 3,
       "valor": 240000
     },
-    "observaciones": ""
+    "observaciones": "",
+    "siigoId": "c641716d-4af7-4404-8d99-1e7a149d3fce",
+    "siigoNumber": "FV-2-3352",
+    "cufe": null,
+    "siigoStatus": "Sincronizado",
+    "siigoSyncedAt": "2026-12-21T05:03:47.072Z"
   },
   {
     "consecutivo": 3353,
