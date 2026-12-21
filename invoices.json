@@ -44965,7 +44965,8 @@
         "valor_unitario": 161.9047619047619,
         "iva": 809.5238095238095,
         "iva_pct": 5,
-        "total": 17000
+        "total": 17000,
+        "molienda": "molido grueso"
       },
       {
         "sku": "BNA",
@@ -44975,7 +44976,8 @@
         "valor_unitario": 190.47619047619048,
         "iva": 952.3809523809525,
         "iva_pct": 5,
-        "total": 20000.000000000004
+        "total": 20000.000000000004,
+        "molienda": "molido grueso"
       },
       {
         "sku": "BHO72",
@@ -44985,7 +44987,8 @@
         "valor_unitario": 190.47619047619048,
         "iva": 952.3809523809525,
         "iva_pct": 5,
-        "total": 20000.000000000004
+        "total": 20000.000000000004,
+        "molienda": "molido grueso"
       },
       {
         "sku": "CHLA",
@@ -44995,7 +44998,8 @@
         "valor_unitario": 209.52380952380952,
         "iva": 1047.6190476190475,
         "iva_pct": 5,
-        "total": 21999.999999999996
+        "total": 21999.999999999996,
+        "molienda": "molido grueso"
       },
       {
         "sku": "PANA",
@@ -45005,7 +45009,8 @@
         "valor_unitario": 361.90476190476187,
         "iva": 1809.5238095238092,
         "iva_pct": 5,
-        "total": 37999.99999999999
+        "total": 37999.99999999999,
+        "molienda": "molido grueso"
       },
       {
         "sku": "GELA",
@@ -45015,7 +45020,8 @@
         "valor_unitario": 361.90476190476187,
         "iva": 1809.5238095238092,
         "iva_pct": 5,
-        "total": 37999.99999999999
+        "total": 37999.99999999999,
+        "molienda": "molido grueso"
       },
       {
         "sku": "BRO",
@@ -45025,7 +45031,8 @@
         "valor_unitario": 361.90476190476187,
         "iva": 1809.5238095238092,
         "iva_pct": 5,
-        "total": 37999.99999999999
+        "total": 37999.99999999999,
+        "molienda": "molido grueso"
       },
       {
         "sku": "CMA",
@@ -45035,7 +45042,8 @@
         "valor_unitario": 219.04761904761904,
         "iva": 1095.2380952380952,
         "iva_pct": 5,
-        "total": 23000
+        "total": 23000,
+        "molienda": "molido grueso"
       },
       {
         "sku": "CGA",
@@ -45045,7 +45053,8 @@
         "valor_unitario": 219.04761904761904,
         "iva": 1095.2380952380952,
         "iva_pct": 5,
-        "total": 23000
+        "total": 23000,
+        "molienda": "molido grueso"
       },
       {
         "sku": "DOM",
@@ -45058,12 +45067,34 @@
         "total": 0,
         "descuento_pct": 100,
         "descuento_valor": 14000
+      },
+      {
+        "sku": "JI",
+        "producto": "Jarra Infusora",
+        "presentacion": "Unidad",
+        "cantidad": 1,
+        "valor_unitario": 75630.25210084034,
+        "iva": 14369.747899159665,
+        "iva_pct": 19,
+        "total": 90000
+      },
+      {
+        "sku": "TGB",
+        "producto": "Termo to go beige",
+        "presentacion": "Unidad",
+        "cantidad": 1,
+        "valor_unitario": 50420.16806722689,
+        "iva": 8784.705882352942,
+        "iva_pct": 19,
+        "total": 55020.00000000001,
+        "descuento_pct": 8.3,
+        "descuento_valor": 4184.873949579833
       }
     ],
-    "iva_total": 11380.952380952382,
+    "iva_total": 34535.40616246499,
     "forma_pago": {
       "codigo": 3,
-      "valor": 239000
+      "valor": 384020
     },
     "observaciones": "Caja negra grande para regalo con jarra infusora y termo borra beige"
   },
