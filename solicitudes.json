@@ -2822,5 +2822,83 @@
       "to": "573007503169"
     },
     "actualizado": "2026-12-20T21:30:52.196Z"
+  },
+  {
+    "id": "SOL-1797860849617-s260v",
+    "estado": "pendiente",
+    "creado": "2026-12-21T13:47:29.617Z",
+    "cliente": {
+      "nombre": "Jhonatan Humberto Chaparro Basto",
+      "tipo_documento": "13",
+      "documento": "1005187656",
+      "email": "jhonatan.chaparro@gmail.com",
+      "celular": "57 3183813414",
+      "ciudad": "Barrancabermeja",
+      "direccion": "Cra 22 # 68a-16 Barrio Villa Luz",
+      "observaciones": "",
+      "pais": "COL",
+      "departamento": "Santander",
+      "cod_dpto": "68",
+      "cod_ciudad": "68081"
+    },
+    "productos": [
+      {
+        "sku": "MNA",
+        "nombre": "Maragogype Natural",
+        "presentacion": "100g",
+        "molienda": "grano",
+        "cantidad": 1,
+        "precio": 38000
+      },
+      {
+        "sku": "BNA",
+        "nombre": "Natural 56 horas",
+        "presentacion": "340g",
+        "molienda": "grano",
+        "cantidad": 1,
+        "precio": 53000
+      },
+      {
+        "sku": "CMA",
+        "nombre": "Maracuyá",
+        "presentacion": "100g",
+        "molienda": "grano",
+        "cantidad": 1,
+        "precio": 23000
+      },
+      {
+        "sku": "BHO72",
+        "nombre": "Honey 72 Horas",
+        "presentacion": "100g",
+        "molienda": "grano",
+        "cantidad": 1,
+        "precio": 20000
+      },
+      {
+        "sku": "DOM",
+        "nombre": "Domicilio",
+        "presentacion": "Envío Nacional",
+        "molienda": "",
+        "cantidad": 1,
+        "precio": 18000
+      }
+    ],
+    "total_estimado": 152000,
+    "siigo_customer_found": true,
+    "siigo_customer_id": "14296d6a-2694-46c2-bab8-7193d876888b",
+    "envio": {
+      "registered_address": "Cra 22 # 68a-16 Barrio Villa Luz",
+      "shipping_address_same_as_registered": true,
+      "shipping_address": "Cra 22 # 68a-16 Barrio Villa Luz",
+      "customer_overrode_address": false,
+      "shipping_method": "Envío nacional por transportadora",
+      "shipping_base_cost": 18000,
+      "shipping_cost": 18000,
+      "free_shipping": false,
+      "shipping_departamento": "Santander",
+      "shipping_ciudad": "Barrancabermeja",
+      "cod_dpto_envio": "68",
+      "cod_ciudad_envio": "68081"
+    }
   }
 ]
