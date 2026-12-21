@@ -45837,8 +45837,7 @@
         "valor_unitario": 144.76190476190476,
         "iva": 1809.5238095238096,
         "iva_pct": 5,
-        "total": 38000,
-        "molienda": "grano"
+        "total": 38000
       },
       {
         "sku": "CHLA",
@@ -45848,8 +45847,7 @@
         "valor_unitario": 190.47619047619048,
         "iva": 2380.952380952381,
         "iva_pct": 5,
-        "total": 50000,
-        "molienda": "grano"
+        "total": 50000
       },
       {
         "sku": "PDF",
@@ -45869,8 +45867,7 @@
         "valor_unitario": 110.47619047619047,
         "iva": 2761.904761904762,
         "iva_pct": 5,
-        "total": 58000,
-        "molienda": "molido medio"
+        "total": 58000
       }
     ],
     "iva_total": 12540.6162464986,
@@ -45879,5 +45876,141 @@
       "valor": 181000
     },
     "observaciones": "Lo lleva Felipe el martes. Caja grande negra navidad con los dos cafés en grano y el pocillo doble fondo, con tarjeta y 2 stickers. Café de 500g molido en bolsa aparte con 2 sticker"
+  },
+  {
+    "consecutivo": 3371,
+    "tipo_comprobante": 2,
+    "identificacion_tercero": "1035226915",
+    "nombre_tercero": "Vanessa Duque",
+    "fecha_elaboracion": "2026-12-20",
+    "identificacion_vendedor": "901906362",
+    "items": [
+      {
+        "sku": "PFP",
+        "producto": "Prensa francesa pequeña",
+        "presentacion": "Unidad",
+        "cantidad": 2,
+        "valor_unitario": 42016.80672268908,
+        "iva": 15966.38655462185,
+        "iva_pct": 19,
+        "total": 100000
+      },
+      {
+        "sku": "PDF",
+        "producto": "Pocillo doble fondo",
+        "presentacion": "Unidad",
+        "cantidad": 6,
+        "valor_unitario": 29411.764705882353,
+        "iva": 33529.41176470588,
+        "iva_pct": 19,
+        "total": 210000
+      },
+      {
+        "sku": "TCB",
+        "producto": "Termo color blanco",
+        "presentacion": "Unidad",
+        "cantidad": 1,
+        "valor_unitario": 67226.89075630253,
+        "iva": 12773.10924369748,
+        "iva_pct": 19,
+        "total": 80000
+      },
+      {
+        "sku": "TCR",
+        "producto": "Termo color rosa",
+        "presentacion": "Unidad",
+        "cantidad": 1,
+        "valor_unitario": 67226.89075630253,
+        "iva": 12773.10924369748,
+        "iva_pct": 19,
+        "total": 80000
+      },
+      {
+        "sku": "TCV",
+        "producto": "Termo color verde",
+        "presentacion": "Unidad",
+        "cantidad": 1,
+        "valor_unitario": 67226.89075630253,
+        "iva": 12773.10924369748,
+        "iva_pct": 19,
+        "total": 80000
+      },
+      {
+        "sku": "RLAS",
+        "producto": "Regional Lavado SurOeste",
+        "presentacion": "100g",
+        "cantidad": 500,
+        "valor_unitario": 161.9047619047619,
+        "iva": 4047.6190476190477,
+        "iva_pct": 5,
+        "total": 85000
+      },
+      {
+        "sku": "RLAA",
+        "producto": "Regional Lavado Andes",
+        "presentacion": "100g",
+        "cantidad": 500,
+        "valor_unitario": 161.9047619047619,
+        "iva": 4047.6190476190477,
+        "iva_pct": 5,
+        "total": 85000
+      },
+      {
+        "sku": "BNA",
+        "producto": "Blend Natural 56h",
+        "presentacion": "100g",
+        "cantidad": 100,
+        "valor_unitario": 190.47619047619048,
+        "iva": 952.3809523809525,
+        "iva_pct": 5,
+        "total": 20000.000000000004
+      },
+      {
+        "sku": "BHO",
+        "producto": "Blend Honey 56h",
+        "presentacion": "100g",
+        "cantidad": 100,
+        "valor_unitario": 190.47619047619048,
+        "iva": 952.3809523809525,
+        "iva_pct": 5,
+        "total": 20000.000000000004
+      },
+      {
+        "sku": "BHO72",
+        "producto": "Blend Honey72h",
+        "presentacion": "100g",
+        "cantidad": 100,
+        "valor_unitario": 190.47619047619048,
+        "iva": 952.3809523809525,
+        "iva_pct": 5,
+        "total": 20000.000000000004
+      },
+      {
+        "sku": "BHO120",
+        "producto": "Blend Honey 120h",
+        "presentacion": "100g",
+        "cantidad": 100,
+        "valor_unitario": 190.47619047619048,
+        "iva": 952.3809523809525,
+        "iva_pct": 5,
+        "total": 20000.000000000004
+      },
+      {
+        "sku": "TCA",
+        "producto": "Termo color azul",
+        "presentacion": "Unidad",
+        "cantidad": 1,
+        "valor_unitario": 67226.89075630253,
+        "iva": 12773.10924369748,
+        "iva_pct": 19,
+        "total": 80000
+      }
+    ],
+    "iva_total": 112492.99719887954,
+    "forma_pago": {
+      "codigo": 3,
+      "valor": 880000
+    },
+    "observaciones": ""
   }
 ]
