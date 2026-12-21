@@ -1655,8 +1655,11 @@
     "nombre": "Silvia Gutierrez",
     "identificacion": "43547514",
     "total": 496000,
-    "estado": "enviando",
-    "reservado_at": "2026-12-21T07:27:42.249Z"
+    "estado": "enviada",
+    "enviado_at": "2026-12-21T07:27:51.970Z",
+    "siigo_id": "d4cbce70-47d7-4902-a162-7873d5aa4f8f",
+    "siigo_numero": "FV-2-3389",
+    "cufe": ""
   },
   {
     "plataforma": "shopify",
@@ -1667,8 +1670,11 @@
     "nombre": "Ariungerel Lara",
     "identificacion": "49090003",
     "total": 128000,
-    "estado": "enviando",
-    "reservado_at": "2026-12-21T07:27:42.249Z"
+    "estado": "enviada",
+    "enviado_at": "2026-12-21T07:27:51.970Z",
+    "siigo_id": "155e6465-7575-45f7-8343-3b3910d7e5bd",
+    "siigo_numero": "FV-2-3390",
+    "cufe": ""
   },
   {
     "plataforma": "shopify",
@@ -1679,8 +1685,11 @@
     "nombre": "Alejandro Passos",
     "identificacion": "1128443579",
     "total": 86000,
-    "estado": "enviando",
-    "reservado_at": "2026-12-21T07:27:42.249Z"
+    "estado": "enviada",
+    "enviado_at": "2026-12-21T07:27:51.970Z",
+    "siigo_id": "b87d6038-04ba-4d91-84aa-d423493ef18b",
+    "siigo_numero": "FV-2-3391",
+    "cufe": ""
   },
   {
     "plataforma": "shopify",
@@ -1691,8 +1700,11 @@
     "nombre": "Tatiana Velasquez",
     "identificacion": "1036606670",
     "total": 230000,
-    "estado": "enviando",
-    "reservado_at": "2026-12-21T07:27:42.249Z"
+    "estado": "enviada",
+    "enviado_at": "2026-12-21T07:27:51.970Z",
+    "siigo_id": "00e4ab9a-ddf6-42e8-8c23-ed9a9b8d41cb",
+    "siigo_numero": "FV-2-3392",
+    "cufe": ""
   },
   {
     "plataforma": "shopify",
@@ -1703,8 +1715,11 @@
     "nombre": "Juan Guillermo González",
     "identificacion": "71746112",
     "total": 67000,
-    "estado": "enviando",
-    "reservado_at": "2026-12-21T07:27:42.249Z"
+    "estado": "enviada",
+    "enviado_at": "2026-12-21T07:27:51.970Z",
+    "siigo_id": "b1b1b05b-979c-48ea-ae7d-71033ac92763",
+    "siigo_numero": "FV-2-3393",
+    "cufe": ""
   },
   {
     "plataforma": "shopify",
@@ -1715,8 +1730,11 @@
     "nombre": "Manuel Nino",
     "identificacion": "1098660629",
     "total": 349000,
-    "estado": "enviando",
-    "reservado_at": "2026-12-21T07:27:42.249Z"
+    "estado": "enviada",
+    "enviado_at": "2026-12-21T07:27:51.970Z",
+    "siigo_id": "77ec9a66-4df2-4909-92a2-6d2297bff3d7",
+    "siigo_numero": "FV-2-3394",
+    "cufe": ""
   },
   {
     "plataforma": "shopify",
@@ -1727,8 +1745,11 @@
     "nombre": "Samantha Forero",
     "identificacion": "1233903823",
     "total": 56000,
-    "estado": "enviando",
-    "reservado_at": "2026-12-21T07:27:42.249Z"
+    "estado": "enviada",
+    "enviado_at": "2026-12-21T07:27:51.970Z",
+    "siigo_id": "a1c214bf-ad3d-4f23-9e76-bdcd3e58a861",
+    "siigo_numero": "FV-2-3395",
+    "cufe": ""
   },
   {
     "plataforma": "shopify",
@@ -1739,7 +1760,10 @@
     "nombre": "Juan Camilo Rubio Arrieta",
     "identificacion": "1143382182",
     "total": 275000,
-    "estado": "enviando",
-    "reservado_at": "2026-12-21T07:27:42.249Z"
+    "estado": "enviada",
+    "enviado_at": "2026-12-21T07:27:51.970Z",
+    "siigo_id": "d8c1cf1c-9af1-4656-94a6-94eaad6f4da7",
+    "siigo_numero": "FV-2-3396",
+    "cufe": ""
   }
 ]
