@@ -2825,7 +2825,7 @@
   },
   {
     "id": "SOL-1797860849617-s260v",
-    "estado": "pendiente",
+    "estado": "revisado",
     "creado": "2026-12-21T13:47:29.617Z",
     "cliente": {
       "nombre": "Jhonatan Humberto Chaparro Basto",
@@ -2905,7 +2905,8 @@
       "status": "sent",
       "wamid": "wamid.HBgMNTczMTgzODEzNDE0FQIAERgSMDkzRkVBRUIwNzY2NkY5RjBBAA==",
       "to": "573183813414"
-    }
+    },
+    "actualizado": "2026-12-22T11:41:34.978Z"
   },
   {
     "id": "SOL-1797883941077-80cfs",
