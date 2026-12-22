@@ -3694,5 +3694,21 @@
     "Teléfono móvil de contacto": "3226142759",
     "Estado": "Activo",
     "siigoId": "0506ecf4-2729-46c4-b2f3-8cd2b71e44d1"
+  },
+  {
+    "Nombre tercero": "Omar Alberto Hernández Gómez",
+    "Tipo de identificación": "13",
+    "Identificación": "1040741230",
+    "Dirección": "Calle 79b#85a-56 Casa Robledo el diamante",
+    "Ciudad": "Medellín",
+    "Código departamento": "05",
+    "Código ciudad": "05001",
+    "Teléfono.": "3153767590",
+    "Correo electrónico": "oahernandezgo@gmail.com",
+    "Nombres contacto": "Omar Alberto",
+    "Teléfono de oficina contacto": null,
+    "Teléfono móvil de contacto": "3153767590",
+    "Estado": "Activo",
+    "siigoId": "75e80985-8623-4991-9571-92c7f092dd74"
   }
 ]
