@@ -3726,5 +3726,21 @@
     "Teléfono móvil de contacto": "3136380723",
     "Estado": "Activo",
     "siigoId": "8d38b317-558b-4e21-bb3b-ace6abc1ceff"
+  },
+  {
+    "Nombre tercero": "Carlos Toro",
+    "Tipo de identificación": "13",
+    "Identificación": "1037616361",
+    "Dirección": "Carrera 65F, 32 - 40",
+    "Ciudad": "Medellín",
+    "Código departamento": "05",
+    "Código ciudad": "05001",
+    "Teléfono.": "3192410902",
+    "Correo electrónico": "catoror1@gmail.com",
+    "Nombres contacto": "Carlos",
+    "Teléfono de oficina contacto": null,
+    "Teléfono móvil de contacto": "3192410902",
+    "Estado": "Activo",
+    "siigoId": "dcec569f-30de-4044-a2bc-94b08009ef69"
   }
 ]
