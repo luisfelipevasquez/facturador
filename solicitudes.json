@@ -3028,5 +3028,91 @@
       "wamid": "wamid.HBgMNTczMTM2MzgwNzIzFQIAERgSRUFDNzA5QkE5MzU3RDM1QzVEAA==",
       "to": "573136380723"
     }
+  },
+  {
+    "id": "SOL-1797949327926-nj8r8",
+    "estado": "pendiente",
+    "creado": "2026-12-22T14:22:07.926Z",
+    "cliente": {
+      "nombre": "Carlos Toro",
+      "tipo_documento": "13",
+      "documento": "1037616361",
+      "email": "catoror1@gmail.com",
+      "celular": "3192410902",
+      "ciudad": "Medellín",
+      "direccion": "Carrera 65F, 32 - 40",
+      "observaciones": "Edificio Badalona apto 103",
+      "pais": "COL",
+      "departamento": "Antioquia",
+      "cod_dpto": "05",
+      "cod_ciudad": "05001"
+    },
+    "productos": [
+      {
+        "sku": "PPN",
+        "nombre": "Pocillo Tipo Prensa",
+        "presentacion": "200ml · Negro",
+        "molienda": "",
+        "cantidad": 1,
+        "precio": 45000
+      },
+      {
+        "sku": "CGA",
+        "nombre": "Galleta Mantequilla",
+        "presentacion": "100g",
+        "molienda": "grano",
+        "cantidad": 1,
+        "precio": 23000
+      },
+      {
+        "sku": "RLAS",
+        "nombre": "Regional Lavado Frutos Amarillos",
+        "presentacion": "100g",
+        "molienda": "grano",
+        "cantidad": 1,
+        "precio": 17000
+      },
+      {
+        "sku": "BHO120",
+        "nombre": "Honey 120 Horas",
+        "presentacion": "100g",
+        "molienda": "grano",
+        "cantidad": 1,
+        "precio": 20000
+      },
+      {
+        "sku": "CGA",
+        "nombre": "Galleta Mantequilla",
+        "presentacion": "250g",
+        "molienda": "grano",
+        "cantidad": 1,
+        "precio": 52000
+      },
+      {
+        "sku": "DOM",
+        "nombre": "Domicilio",
+        "presentacion": "Envío Área Metropolitana",
+        "molienda": "",
+        "cantidad": 1,
+        "precio": 14000
+      }
+    ],
+    "total_estimado": 171000,
+    "siigo_customer_found": false,
+    "siigo_customer_id": "",
+    "envio": {
+      "registered_address": "Carrera 65F, 32 - 40",
+      "shipping_address_same_as_registered": true,
+      "shipping_address": "Carrera 65F, 32 - 40",
+      "customer_overrode_address": false,
+      "shipping_method": "Medellín y Área Metropolitana (de Bello a La Estrella)",
+      "shipping_base_cost": 14000,
+      "shipping_cost": 14000,
+      "free_shipping": false,
+      "shipping_departamento": "Antioquia",
+      "shipping_ciudad": "Medellín",
+      "cod_dpto_envio": "05",
+      "cod_ciudad_envio": "05001"
+    }
   }
 ]
