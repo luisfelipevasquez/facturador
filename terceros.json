@@ -3678,5 +3678,21 @@
     "Teléfono móvil de contacto": "3235902752",
     "Estado": "Activo",
     "siigoId": "0aee5ce3-0d08-4af3-902f-536e42c1f74d"
+  },
+  {
+    "Nombre tercero": "Catalina Hurtado",
+    "Tipo de identificación": "13",
+    "Identificación": "1037623033",
+    "Dirección": "Diag 47 a núm 16 a sur 74",
+    "Ciudad": "Medellín",
+    "Código departamento": "05",
+    "Código ciudad": "05001",
+    "Teléfono.": "3226142759",
+    "Correo electrónico": "catalina.hurtado1092@gmail.com",
+    "Nombres contacto": "Catalina",
+    "Teléfono de oficina contacto": null,
+    "Teléfono móvil de contacto": "3226142759",
+    "Estado": "Activo",
+    "siigoId": "0506ecf4-2729-46c4-b2f3-8cd2b71e44d1"
   }
 ]
