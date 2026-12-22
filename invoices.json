@@ -46708,5 +46708,31 @@
       "valor": 161000
     },
     "observaciones": "Kit sugerido va en caja pequeña"
+  },
+  {
+    "consecutivo": 3400,
+    "tipo_comprobante": 2,
+    "identificacion_tercero": "1037623033",
+    "nombre_tercero": "Catalina Hurtado",
+    "fecha_elaboracion": "2026-12-22",
+    "identificacion_vendedor": "901906362",
+    "items": [
+      {
+        "sku": "RLAC",
+        "producto": "Regional Lavado Caicedo",
+        "presentacion": "500g",
+        "cantidad": 500,
+        "valor_unitario": 110.47619047619047,
+        "iva": 2761.904761904762,
+        "iva_pct": 5,
+        "total": 58000
+      }
+    ],
+    "iva_total": 2761.904761904762,
+    "forma_pago": {
+      "codigo": 3,
+      "valor": 58000
+    },
+    "observaciones": ""
   }
 ]
