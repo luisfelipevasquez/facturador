@@ -3662,5 +3662,21 @@
     "Teléfono móvil de contacto": "3007503169",
     "Estado": "Activo",
     "siigoId": "d51bf4fa-50ff-4285-9b2e-971c89846557"
+  },
+  {
+    "Nombre tercero": "Andrea Medina Luque",
+    "Tipo de identificación": "13",
+    "Identificación": "1000443901",
+    "Dirección": "Calle 97aa#80-27 casa 1 piso",
+    "Ciudad": "Medellín",
+    "Código departamento": "05",
+    "Código ciudad": "05001",
+    "Teléfono.": "3235902752",
+    "Correo electrónico": "Andremedinaluque@gmail.com",
+    "Nombres contacto": "Andrea",
+    "Teléfono de oficina contacto": null,
+    "Teléfono móvil de contacto": "3235902752",
+    "Estado": "Activo",
+    "siigoId": "0aee5ce3-0d08-4af3-902f-536e42c1f74d"
   }
 ]
