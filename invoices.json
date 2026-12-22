@@ -46874,5 +46874,61 @@
       "valor": 111999.99999999997
     },
     "observaciones": "Tarjeta navidad de: Manuela Gutiérrez para: Carlos Toro"
+  },
+  {
+    "consecutivo": 3404,
+    "tipo_comprobante": 2,
+    "identificacion_tercero": "1000000000",
+    "nombre_tercero": "Baxter Delgado Osejo",
+    "fecha_elaboracion": "2026-12-22",
+    "identificacion_vendedor": "901906362",
+    "items": [
+      {
+        "sku": "CMA",
+        "producto": "Cofermentado Maracuyá",
+        "presentacion": "500g",
+        "cantidad": 500,
+        "valor_unitario": 169.52380952380952,
+        "iva": 4238.0952380952385,
+        "iva_pct": 5,
+        "total": 89000
+      },
+      {
+        "sku": "PANA",
+        "producto": "Papayo Natural",
+        "presentacion": "100g",
+        "cantidad": 100,
+        "valor_unitario": 361.90476190476187,
+        "iva": 1809.5238095238092,
+        "iva_pct": 5,
+        "total": 37999.99999999999
+      },
+      {
+        "sku": "RLAC",
+        "producto": "Regional Lavado Caicedo",
+        "presentacion": "2500g",
+        "cantidad": 2500,
+        "valor_unitario": 80,
+        "iva": 10000,
+        "iva_pct": 5,
+        "total": 210000
+      },
+      {
+        "sku": "DOM",
+        "producto": "Domicilio",
+        "presentacion": "Otro",
+        "cantidad": 1,
+        "valor_unitario": 196000,
+        "iva": 0,
+        "iva_pct": 0,
+        "total": 196000
+      }
+    ],
+    "iva_total": 16047.619047619048,
+    "forma_pago": {
+      "codigo": 3,
+      "valor": 533000
+    },
+    "observaciones": ""
   }
 ]
