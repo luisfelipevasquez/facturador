@@ -22296,5 +22296,35 @@
         "molienda": "grano"
       }
     ]
+  },
+  {
+    "consecutivo": 3404,
+    "fecha": "2026-12-22",
+    "tercero": "Baxter Delgado Osejo",
+    "identificacion": "1000000000",
+    "productos": "CMA 500g x500, PANA 100g x100, RLAC 2500g x2500",
+    "domicilio": "Otro",
+    "total": 533000,
+    "forma_pago": "T. Débito",
+    "status": "En proceso",
+    "client_type": "Antiguo",
+    "recoge": "No",
+    "items_molienda": [
+      {
+        "sku": "CMA",
+        "presentacion": "500g",
+        "molienda": "grano"
+      },
+      {
+        "sku": "PANA",
+        "presentacion": "100g",
+        "molienda": "grano"
+      },
+      {
+        "sku": "RLAC",
+        "presentacion": "2500g",
+        "molienda": "grano"
+      }
+    ]
   }
 ]
