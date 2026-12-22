@@ -46725,8 +46725,7 @@
         "valor_unitario": 110.47619047619047,
         "iva": 2761.904761904762,
         "iva_pct": 5,
-        "total": 58000,
-        "molienda": "grano"
+        "total": 58000
       }
     ],
     "iva_total": 2761.904761904762,
@@ -46735,5 +46734,51 @@
       "valor": 58000
     },
     "observaciones": "Lo lleva Felipe"
+  },
+  {
+    "consecutivo": 3401,
+    "tipo_comprobante": 2,
+    "identificacion_tercero": "1085267855",
+    "nombre_tercero": "Eliana Santacruz Castillo",
+    "fecha_elaboracion": "2026-12-22",
+    "identificacion_vendedor": "901906362",
+    "items": [
+      {
+        "sku": "PNA",
+        "producto": "Pacamara Natural",
+        "presentacion": "100g",
+        "cantidad": 100,
+        "valor_unitario": 361.90476190476187,
+        "iva": 1809.5238095238092,
+        "iva_pct": 5,
+        "total": 37999.99999999999
+      },
+      {
+        "sku": "JNA",
+        "producto": "Java Natural",
+        "presentacion": "100g",
+        "cantidad": 100,
+        "valor_unitario": 361.90476190476187,
+        "iva": 1809.5238095238092,
+        "iva_pct": 5,
+        "total": 37999.99999999999
+      },
+      {
+        "sku": "DOM",
+        "producto": "Domicilio",
+        "presentacion": "Local Mensajero",
+        "cantidad": 1,
+        "valor_unitario": 14000,
+        "iva": 0,
+        "iva_pct": 0,
+        "total": 14000
+      }
+    ],
+    "iva_total": 3619.0476190476184,
+    "forma_pago": {
+      "codigo": 3,
+      "valor": 89999.99999999999
+    },
+    "observaciones": ""
   }
 ]
