@@ -22232,7 +22232,7 @@
     "total": 89999.99999999999,
     "forma_pago": "T. Débito",
     "status": "En proceso",
-    "client_type": "Antiguo",
+    "client_type": "Nuevo",
     "recoge": "No",
     "items_molienda": [
       {
