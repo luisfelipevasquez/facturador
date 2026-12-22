@@ -2968,5 +2968,59 @@
       "to": "573226142759"
     },
     "actualizado": "2026-12-22T12:41:26.437Z"
+  },
+  {
+    "id": "SOL-1797947367137-nxtts",
+    "estado": "pendiente",
+    "creado": "2026-12-22T13:49:27.137Z",
+    "cliente": {
+      "nombre": "Sebastian Pareja",
+      "tipo_documento": "13",
+      "documento": "1037622957",
+      "email": "sebastian.parejag@udea.edu.co",
+      "celular": "3136380723",
+      "ciudad": "Medellín",
+      "direccion": "Carrera 43 #17 - 581. Apt 1133 La Riviera",
+      "observaciones": "",
+      "pais": "COL",
+      "departamento": "Antioquia",
+      "cod_dpto": "05",
+      "cod_ciudad": "05001"
+    },
+    "productos": [
+      {
+        "sku": "PNA",
+        "nombre": "Pacamara Natural",
+        "presentacion": "250g",
+        "molienda": "grano",
+        "cantidad": 1,
+        "precio": 76000
+      },
+      {
+        "sku": "DOM",
+        "nombre": "Domicilio",
+        "presentacion": "Envío Área Metropolitana",
+        "molienda": "",
+        "cantidad": 1,
+        "precio": 14000
+      }
+    ],
+    "total_estimado": 90000,
+    "siigo_customer_found": false,
+    "siigo_customer_id": "",
+    "envio": {
+      "registered_address": "Carrera 43 #17 - 581. Apt 1133 La Riviera",
+      "shipping_address_same_as_registered": true,
+      "shipping_address": "Carrera 43 #17 - 581. Apt 1133 La Riviera",
+      "customer_overrode_address": false,
+      "shipping_method": "Medellín y Área Metropolitana (de Bello a La Estrella)",
+      "shipping_base_cost": 14000,
+      "shipping_cost": 14000,
+      "free_shipping": false,
+      "shipping_departamento": "Antioquia",
+      "shipping_ciudad": "Medellín",
+      "cod_dpto_envio": "05",
+      "cod_ciudad_envio": "05001"
+    }
   }
 ]
