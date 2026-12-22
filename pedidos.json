@@ -22306,7 +22306,7 @@
     "domicilio": "Otro",
     "total": 533000,
     "forma_pago": "T. Débito",
-    "status": "En proceso",
+    "status": "Completado",
     "client_type": "Antiguo",
     "recoge": "No",
     "items_molienda": [
@@ -22378,6 +22378,26 @@
       {
         "sku": "CGA",
         "presentacion": "250g",
+        "molienda": "grano"
+      }
+    ]
+  },
+  {
+    "consecutivo": 3407,
+    "fecha": "2026-12-22",
+    "tercero": "Cristian Javier Mayorga Carreño",
+    "identificacion": "1065246500",
+    "productos": "CHLA 500g x500",
+    "domicilio": "Nacional Transportadora",
+    "total": 98000,
+    "forma_pago": "T. Débito",
+    "status": "En proceso",
+    "client_type": "Antiguo",
+    "recoge": "No",
+    "items_molienda": [
+      {
+        "sku": "CHLA",
+        "presentacion": "500g",
         "molienda": "grano"
       }
     ]
