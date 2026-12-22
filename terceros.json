@@ -3710,5 +3710,21 @@
     "Teléfono móvil de contacto": "3153767590",
     "Estado": "Activo",
     "siigoId": "75e80985-8623-4991-9571-92c7f092dd74"
+  },
+  {
+    "Nombre tercero": "Sebastian Pareja",
+    "Tipo de identificación": "13",
+    "Identificación": "1037622957",
+    "Dirección": "Carrera 43 #17 - 581. Apt 1133 La Riviera",
+    "Ciudad": "Envigado",
+    "Código departamento": "05",
+    "Código ciudad": "05266",
+    "Teléfono.": "3136380723",
+    "Correo electrónico": "sebastian.parejag@udea.edu.co",
+    "Nombres contacto": "Sebastian",
+    "Teléfono de oficina contacto": null,
+    "Teléfono móvil de contacto": "3136380723",
+    "Estado": "Activo",
+    "siigoId": "8d38b317-558b-4e21-bb3b-ace6abc1ceff"
   }
 ]
