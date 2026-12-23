@@ -47226,5 +47226,61 @@
       "valor": 234000
     },
     "observaciones": "Recoge 8:30 a 9am. Cada uno en bolsa aparte y con tarjeta de navidad. El honey dice para: César gracias por toda tu ayuda"
+  },
+  {
+    "consecutivo": 3411,
+    "tipo_comprobante": 2,
+    "identificacion_tercero": "43220408",
+    "nombre_tercero": "Carolina Arias Botero",
+    "fecha_elaboracion": "2026-12-22",
+    "identificacion_vendedor": "901906362",
+    "items": [
+      {
+        "sku": "RLAC",
+        "producto": "Regional Lavado Caicedo",
+        "presentacion": "250g",
+        "cantidad": 250,
+        "valor_unitario": 144.76190476190476,
+        "iva": 1809.5238095238096,
+        "iva_pct": 5,
+        "total": 38000
+      },
+      {
+        "sku": "RLAC",
+        "producto": "Regional Lavado Caicedo",
+        "presentacion": "250g",
+        "cantidad": 250,
+        "valor_unitario": 144.76190476190476,
+        "iva": 1809.5238095238096,
+        "iva_pct": 5,
+        "total": 38000
+      },
+      {
+        "sku": "RLAC",
+        "producto": "Regional Lavado Caicedo",
+        "presentacion": "250g",
+        "cantidad": 250,
+        "valor_unitario": 144.76190476190476,
+        "iva": 1809.5238095238096,
+        "iva_pct": 5,
+        "total": 38000
+      },
+      {
+        "sku": "PANA",
+        "producto": "Papayo Natural",
+        "presentacion": "100g",
+        "cantidad": 100,
+        "valor_unitario": 361.90476190476187,
+        "iva": 1809.5238095238092,
+        "iva_pct": 5,
+        "total": 37999.99999999999
+      }
+    ],
+    "iva_total": 7238.0952380952385,
+    "forma_pago": {
+      "codigo": 3,
+      "valor": 152000
+    },
+    "observaciones": "Recoge"
   }
 ]
