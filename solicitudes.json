@@ -3181,5 +3181,67 @@
       "wamid": "wamid.HBgMNTczMTA0MTUzNjg1FQIAERgSRUZGMEFCNURCNjAxODZCODlCAA==",
       "to": "573104153685"
     }
+  },
+  {
+    "id": "SOL-1798048009906-k56eg",
+    "estado": "pendiente",
+    "creado": "2026-12-23T17:46:49.906Z",
+    "cliente": {
+      "nombre": "Carlos Enrique Gamero",
+      "tipo_documento": "13",
+      "documento": "98771546",
+      "email": "caenga@gmail.com",
+      "celular": "3103933667",
+      "ciudad": "Medellín",
+      "direccion": "Carrera 81b #7A 40",
+      "observaciones": "",
+      "pais": "COL",
+      "departamento": "Antioquia",
+      "cod_dpto": "05",
+      "cod_ciudad": "05001"
+    },
+    "productos": [
+      {
+        "sku": "PANA",
+        "nombre": "Papayo Natural",
+        "presentacion": "250g",
+        "molienda": "molido medio",
+        "cantidad": 1,
+        "precio": 76000
+      },
+      {
+        "sku": "MNA",
+        "nombre": "Maragogype Natural",
+        "presentacion": "250g",
+        "molienda": "molido medio",
+        "cantidad": 1,
+        "precio": 76000
+      },
+      {
+        "sku": "DOM",
+        "nombre": "Domicilio",
+        "presentacion": "Envío Área Metropolitana",
+        "molienda": "",
+        "cantidad": 1,
+        "precio": 14000
+      }
+    ],
+    "total_estimado": 166000,
+    "siigo_customer_found": false,
+    "siigo_customer_id": "",
+    "envio": {
+      "registered_address": "Carrera 81b #7A 40",
+      "shipping_address_same_as_registered": true,
+      "shipping_address": "Carrera 81b #7A 40",
+      "customer_overrode_address": false,
+      "shipping_method": "Medellín y Área Metropolitana (de Bello a La Estrella)",
+      "shipping_base_cost": 14000,
+      "shipping_cost": 14000,
+      "free_shipping": false,
+      "shipping_departamento": "Antioquia",
+      "shipping_ciudad": "Medellín",
+      "cod_dpto_envio": "05",
+      "cod_ciudad_envio": "05001"
+    }
   }
 ]
