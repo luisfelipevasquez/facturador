@@ -22591,5 +22591,30 @@
         "molienda": "molido medio"
       }
     ]
+  },
+  {
+    "consecutivo": 3413,
+    "fecha": "2026-12-23",
+    "tercero": "Carlos Enrique Gamero",
+    "identificacion": "98771546",
+    "productos": "PANA 250g x250, MNA 250g x250",
+    "domicilio": "Local Mensajero",
+    "total": 166000,
+    "forma_pago": "Efectivo",
+    "status": "En proceso",
+    "client_type": "Nuevo",
+    "recoge": "No",
+    "items_molienda": [
+      {
+        "sku": "PANA",
+        "presentacion": "250g",
+        "molienda": "molido medio"
+      },
+      {
+        "sku": "MNA",
+        "presentacion": "250g",
+        "molienda": "molido medio"
+      }
+    ]
   }
 ]
