@@ -3742,5 +3742,21 @@
     "Teléfono móvil de contacto": "3192410902",
     "Estado": "Activo",
     "siigoId": "dcec569f-30de-4044-a2bc-94b08009ef69"
+  },
+  {
+    "Nombre tercero": "Lisbet Paternina Mercado",
+    "Tipo de identificación": "13",
+    "Identificación": "1001833212",
+    "Dirección": "Mz 48 Lt 7",
+    "Ciudad": "Cartagena de Indias",
+    "Código departamento": "13",
+    "Código ciudad": "13001",
+    "Teléfono.": "3014795167",
+    "Correo electrónico": "lispater833@gmail.com",
+    "Nombres contacto": "Lisbet",
+    "Teléfono de oficina contacto": null,
+    "Teléfono móvil de contacto": "3014795167",
+    "Estado": "Activo",
+    "siigoId": "788559d1-8896-4afa-8e12-a23e3a126525"
   }
 ]
