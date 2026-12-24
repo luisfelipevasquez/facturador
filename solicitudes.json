@@ -2971,7 +2971,7 @@
   },
   {
     "id": "SOL-1797947367137-nxtts",
-    "estado": "pendiente",
+    "estado": "completado",
     "creado": "2026-12-22T13:49:27.137Z",
     "cliente": {
       "nombre": "Sebastian Pareja",
@@ -3027,7 +3027,8 @@
       "status": "sent",
       "wamid": "wamid.HBgMNTczMTM2MzgwNzIzFQIAERgSRUFDNzA5QkE5MzU3RDM1QzVEAA==",
       "to": "573136380723"
-    }
+    },
+    "actualizado": "2026-12-24T03:47:33.387Z"
   },
   {
     "id": "SOL-1797949327926-nj8r8",
