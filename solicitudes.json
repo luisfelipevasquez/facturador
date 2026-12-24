@@ -3125,7 +3125,7 @@
   },
   {
     "id": "SOL-1798047713778-vjyt8",
-    "estado": "pendiente",
+    "estado": "revisado",
     "creado": "2026-12-23T17:41:53.778Z",
     "cliente": {
       "nombre": "Natalia Rosero Franco",
@@ -3181,7 +3181,8 @@
       "status": "sent",
       "wamid": "wamid.HBgMNTczMTA0MTUzNjg1FQIAERgSRUZGMEFCNURCNjAxODZCODlCAA==",
       "to": "573104153685"
-    }
+    },
+    "actualizado": "2026-12-24T04:00:21.473Z"
   },
   {
     "id": "SOL-1798048009906-k56eg",
