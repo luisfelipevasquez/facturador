@@ -3184,7 +3184,7 @@
   },
   {
     "id": "SOL-1798048009906-k56eg",
-    "estado": "pendiente",
+    "estado": "revisado",
     "creado": "2026-12-23T17:46:49.906Z",
     "cliente": {
       "nombre": "Carlos Enrique Gamero",
@@ -3248,6 +3248,7 @@
       "status": "sent",
       "wamid": "wamid.HBgMNTczMTAzOTMzNjY3FQIAERgSREY3MUNEQ0U0MTgyODYxNjMyAA==",
       "to": "573103933667"
-    }
+    },
+    "actualizado": "2026-12-24T03:46:29.919Z"
   }
 ]
