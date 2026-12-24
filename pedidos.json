@@ -22600,7 +22600,7 @@
     "productos": "PANA 250g x250, MNA 250g x250",
     "domicilio": "Local Mensajero",
     "total": 166000,
-    "forma_pago": "Efectivo",
+    "forma_pago": "T. Débito",
     "status": "Completado",
     "client_type": "Nuevo",
     "recoge": "No",
@@ -22627,7 +22627,7 @@
     "total": 76000,
     "forma_pago": "T. Débito",
     "status": "En proceso",
-    "client_type": "Nuevo",
+    "client_type": "Antiguo",
     "recoge": "No",
     "items_molienda": [
       {
