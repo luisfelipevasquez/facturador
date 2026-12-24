@@ -3774,5 +3774,21 @@
     "Teléfono móvil de contacto": "3103933667",
     "Estado": "Activo",
     "siigoId": "1152dc09-51af-4fac-a7b3-4bfecd297f3c"
+  },
+  {
+    "Nombre tercero": "Laura Andrea Martínez Bello",
+    "Tipo de identificación": "13",
+    "Identificación": "1248568290",
+    "Dirección": "Calle 27 sur #27-21 TO1 Apto 1004 Ed. Lyon. Loma el esmeraldal",
+    "Ciudad": "Envigado",
+    "Código departamento": "05",
+    "Código ciudad": "05266",
+    "Teléfono.": "3024910666",
+    "Correo electrónico": "lauraamartinezb@gmail.com",
+    "Nombres contacto": "Laura Andrea",
+    "Teléfono de oficina contacto": null,
+    "Teléfono móvil de contacto": "3024910666",
+    "Estado": "Activo",
+    "siigoId": "ce30f0be-dafc-4be7-8cfa-85d06cf7fc8e"
   }
 ]
