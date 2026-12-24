@@ -3758,5 +3758,21 @@
     "Teléfono móvil de contacto": "3014795167",
     "Estado": "Activo",
     "siigoId": "788559d1-8896-4afa-8e12-a23e3a126525"
+  },
+  {
+    "Nombre tercero": "Carlos Enrique Gamero",
+    "Tipo de identificación": "13",
+    "Identificación": "98771546",
+    "Dirección": "Carrera 81b #7A 40 Villaverde 1 Casa 25. Loma de los Bernal",
+    "Ciudad": "Medellín",
+    "Código departamento": "05",
+    "Código ciudad": "05001",
+    "Teléfono.": "3103933667",
+    "Correo electrónico": "caenga@gmail.com",
+    "Nombres contacto": "Carlos",
+    "Teléfono de oficina contacto": null,
+    "Teléfono móvil de contacto": "3103933667",
+    "Estado": "Activo",
+    "siigoId": "1152dc09-51af-4fac-a7b3-4bfecd297f3c"
   }
 ]
