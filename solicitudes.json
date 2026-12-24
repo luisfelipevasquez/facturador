@@ -2910,7 +2910,7 @@
   },
   {
     "id": "SOL-1797883941077-80cfs",
-    "estado": "revisado",
+    "estado": "completado",
     "creado": "2026-12-21T20:12:21.077Z",
     "cliente": {
       "nombre": "Catalina Hurtado",
@@ -2967,7 +2967,7 @@
       "wamid": "wamid.HBgMNTczMjI2MTQyNzU5FQIAERgSQjFBRDU2RDFGMzA0MTIwMDA3AA==",
       "to": "573226142759"
     },
-    "actualizado": "2026-12-22T12:41:26.437Z"
+    "actualizado": "2026-12-24T04:00:55.664Z"
   },
   {
     "id": "SOL-1797947367137-nxtts",
