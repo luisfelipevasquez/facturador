@@ -47760,5 +47760,41 @@
       "valor": 42000
     },
     "observaciones": "Recoge"
+  },
+  {
+    "consecutivo": 3421,
+    "tipo_comprobante": 2,
+    "identificacion_tercero": "1040738109",
+    "nombre_tercero": "Santiago Roquemen",
+    "fecha_elaboracion": "2026-12-26",
+    "identificacion_vendedor": "901906362",
+    "items": [
+      {
+        "sku": "RLAS",
+        "producto": "Regional Lavado SurOeste",
+        "presentacion": "500g",
+        "cantidad": 500,
+        "valor_unitario": 110.47619047619047,
+        "iva": 2761.904761904762,
+        "iva_pct": 5,
+        "total": 58000
+      },
+      {
+        "sku": "BHO72",
+        "producto": "Blend Honey72h",
+        "presentacion": "340g",
+        "cantidad": 340,
+        "valor_unitario": 148.45938375350138,
+        "iva": 2523.809523809524,
+        "iva_pct": 5,
+        "total": 53000
+      }
+    ],
+    "iva_total": 5285.714285714286,
+    "forma_pago": {
+      "codigo": 3,
+      "valor": 111000
+    },
+    "observaciones": "Recoge"
   }
 ]
