@@ -22776,5 +22776,18 @@
         "molienda": "grano"
       }
     ]
+  },
+  {
+    "consecutivo": 3420,
+    "fecha": "2026-12-26",
+    "tercero": "Sebastian Rojo Londoño",
+    "identificacion": "1020469065",
+    "productos": "BHO72 250g x250",
+    "domicilio": "",
+    "total": 42000,
+    "forma_pago": "T. Débito",
+    "status": "Completado",
+    "client_type": "Antiguo",
+    "recoge": "No"
   }
 ]
