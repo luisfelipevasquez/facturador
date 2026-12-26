@@ -3252,5 +3252,59 @@
       "to": "573103933667"
     },
     "actualizado": "2026-12-24T03:56:51.783Z"
+  },
+  {
+    "id": "SOL-1798288057632-1gryh",
+    "estado": "pendiente",
+    "creado": "2026-12-26T12:27:37.632Z",
+    "cliente": {
+      "nombre": "Daniela Brand Cadavid",
+      "tipo_documento": "13",
+      "documento": "1037635477",
+      "email": "danielabrandc@gmail.com",
+      "celular": "+573148946350",
+      "ciudad": "Medellín",
+      "direccion": "Calle 81, # 50C-32",
+      "observaciones": "",
+      "pais": "COL",
+      "departamento": "Antioquia",
+      "cod_dpto": "05",
+      "cod_ciudad": "05001"
+    },
+    "productos": [
+      {
+        "sku": "RLAC",
+        "nombre": "Regional Lavado Nueces",
+        "presentacion": "340g",
+        "molienda": "grano",
+        "cantidad": 1,
+        "precio": 47000
+      },
+      {
+        "sku": "DOM",
+        "nombre": "Domicilio",
+        "presentacion": "Envío Área Metropolitana",
+        "molienda": "",
+        "cantidad": 1,
+        "precio": 14000
+      }
+    ],
+    "total_estimado": 61000,
+    "siigo_customer_found": false,
+    "siigo_customer_id": "",
+    "envio": {
+      "registered_address": "Calle 81, # 50C-32",
+      "shipping_address_same_as_registered": true,
+      "shipping_address": "Calle 81, # 50C-32",
+      "customer_overrode_address": false,
+      "shipping_method": "Medellín y Área Metropolitana (de Bello a La Estrella)",
+      "shipping_base_cost": 14000,
+      "shipping_cost": 14000,
+      "free_shipping": false,
+      "shipping_departamento": "Antioquia",
+      "shipping_ciudad": "Medellín",
+      "cod_dpto_envio": "05",
+      "cod_ciudad_envio": "05001"
+    }
   }
 ]
