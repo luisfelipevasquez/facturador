@@ -22789,5 +22789,30 @@
     "status": "Completado",
     "client_type": "Antiguo",
     "recoge": "No"
+  },
+  {
+    "consecutivo": 3421,
+    "fecha": "2026-12-26",
+    "tercero": "Santiago Roquemen",
+    "identificacion": "1040738109",
+    "productos": "RLAS 500g x500, BHO72 340g x340",
+    "domicilio": "",
+    "total": 111000,
+    "forma_pago": "T. Débito",
+    "status": "En proceso",
+    "client_type": "Nuevo",
+    "recoge": "No",
+    "items_molienda": [
+      {
+        "sku": "RLAS",
+        "presentacion": "500g",
+        "molienda": "grano"
+      },
+      {
+        "sku": "BHO72",
+        "presentacion": "340g",
+        "molienda": "grano"
+      }
+    ]
   }
 ]
