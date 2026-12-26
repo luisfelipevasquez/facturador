@@ -47555,8 +47555,7 @@
         "valor_unitario": 110.47619047619047,
         "iva": 2761.904761904762,
         "iva_pct": 5,
-        "total": 58000,
-        "molienda": "grano"
+        "total": 58000
       },
       {
         "sku": "RLAC",
@@ -47566,8 +47565,7 @@
         "valor_unitario": 110.47619047619047,
         "iva": 2761.904761904762,
         "iva_pct": 5,
-        "total": 58000,
-        "molienda": "grano"
+        "total": 58000
       },
       {
         "sku": "DOM",
@@ -47603,8 +47601,7 @@
         "valor_unitario": 148.45938375350138,
         "iva": 2523.809523809524,
         "iva_pct": 5,
-        "total": 53000,
-        "molienda": "molido medio"
+        "total": 53000
       },
       {
         "sku": "BNA120",
@@ -47614,8 +47611,7 @@
         "valor_unitario": 148.45938375350138,
         "iva": 2523.809523809524,
         "iva_pct": 5,
-        "total": 53000,
-        "molienda": "molido medio"
+        "total": 53000
       },
       {
         "sku": "BNA",
@@ -47625,8 +47621,7 @@
         "valor_unitario": 148.45938375350138,
         "iva": 2523.809523809524,
         "iva_pct": 5,
-        "total": 53000,
-        "molienda": "molido medio"
+        "total": 53000
       },
       {
         "sku": "RLAC",
@@ -47636,8 +47631,7 @@
         "valor_unitario": 110.47619047619047,
         "iva": 2761.904761904762,
         "iva_pct": 5,
-        "total": 58000,
-        "molienda": "molido medio"
+        "total": 58000
       },
       {
         "sku": "DOM",
@@ -47659,8 +47653,7 @@
         "iva_pct": 5,
         "total": 0,
         "descuento_pct": 100,
-        "descuento_valor": 55238.09523809524,
-        "molienda": "molido medio"
+        "descuento_valor": 55238.09523809524
       }
     ],
     "iva_total": 10333.333333333334,
@@ -47686,8 +47679,7 @@
         "valor_unitario": 289.5238095238095,
         "iva": 3619.0476190476193,
         "iva_pct": 5,
-        "total": 76000,
-        "molienda": "molido medio"
+        "total": 76000
       },
       {
         "sku": "DOM",
@@ -47706,5 +47698,41 @@
       "valor": 90000
     },
     "observaciones": "Enviar al HMUA"
+  },
+  {
+    "consecutivo": 3419,
+    "tipo_comprobante": 2,
+    "identificacion_tercero": "1037635477",
+    "nombre_tercero": "Daniela Brand Cadavid",
+    "fecha_elaboracion": "2026-12-26",
+    "identificacion_vendedor": "901906362",
+    "items": [
+      {
+        "sku": "RLAC",
+        "producto": "Regional Lavado Caicedo",
+        "presentacion": "340g",
+        "cantidad": 340,
+        "valor_unitario": 131.65266106442579,
+        "iva": 2238.0952380952385,
+        "iva_pct": 5,
+        "total": 47000.00000000001
+      },
+      {
+        "sku": "DOM",
+        "producto": "Domicilio",
+        "presentacion": "Local Mensajero",
+        "cantidad": 1,
+        "valor_unitario": 14000,
+        "iva": 0,
+        "iva_pct": 0,
+        "total": 14000
+      }
+    ],
+    "iva_total": 2238.0952380952385,
+    "forma_pago": {
+      "codigo": 3,
+      "valor": 61000.00000000001
+    },
+    "observaciones": ""
   }
 ]
