@@ -3790,5 +3790,21 @@
     "Teléfono móvil de contacto": "3024910666",
     "Estado": "Activo",
     "siigoId": "ce30f0be-dafc-4be7-8cfa-85d06cf7fc8e"
+  },
+  {
+    "Nombre tercero": "Daniela Brand Cadavid",
+    "Tipo de identificación": "13",
+    "Identificación": "1037635477",
+    "Dirección": "Calle 81, # 50C-32",
+    "Ciudad": "Medellín",
+    "Código departamento": "05",
+    "Código ciudad": "05001",
+    "Teléfono.": "+573148946350",
+    "Correo electrónico": "danielabrandc@gmail.com",
+    "Nombres contacto": "Daniela",
+    "Teléfono de oficina contacto": null,
+    "Teléfono móvil de contacto": "+573148946350",
+    "Estado": "Activo",
+    "siigoId": "66de0def-2f88-4279-b7aa-611980b923a8"
   }
 ]
