@@ -22681,7 +22681,7 @@
     "domicilio": "Nacional Transportadora",
     "total": 134000,
     "forma_pago": "T. Débito",
-    "status": "Completado",
+    "status": "En proceso",
     "client_type": "Antiguo",
     "recoge": "No",
     "items_molienda": [
@@ -22706,7 +22706,7 @@
     "domicilio": "Nacional Transportadora",
     "total": 235000,
     "forma_pago": "T. Débito",
-    "status": "Completado",
+    "status": "En proceso",
     "client_type": "Antiguo",
     "recoge": "No",
     "items_molienda": [
@@ -22774,26 +22774,6 @@
         "sku": "RLAC",
         "presentacion": "340g",
         "molienda": "grano"
-      }
-    ]
-  },
-  {
-    "consecutivo": 3420,
-    "fecha": "2026-12-26",
-    "tercero": "Sebastian Rojo Londoño",
-    "identificacion": "1020469065",
-    "productos": "BHO72 250g x250",
-    "domicilio": "",
-    "total": 42000,
-    "forma_pago": "T. Débito",
-    "status": "En proceso",
-    "client_type": "Antiguo",
-    "recoge": "Si",
-    "items_molienda": [
-      {
-        "sku": "BHO72",
-        "presentacion": "250g",
-        "molienda": "molido grueso"
       }
     ]
   }
