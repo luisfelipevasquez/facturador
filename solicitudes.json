@@ -3255,7 +3255,7 @@
   },
   {
     "id": "SOL-1798288057632-1gryh",
-    "estado": "pendiente",
+    "estado": "completado",
     "creado": "2026-12-26T12:27:37.632Z",
     "cliente": {
       "nombre": "Daniela Brand Cadavid",
@@ -3311,6 +3311,7 @@
       "status": "sent",
       "wamid": "wamid.HBgMNTczMTQ4OTQ2MzUwFQIAERgSNDhBMTc4RjFBMTczNjI0QTUzAA==",
       "to": "573148946350"
-    }
+    },
+    "actualizado": "2026-12-27T20:37:33.304Z"
   }
 ]
