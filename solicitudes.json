@@ -3313,5 +3313,75 @@
       "to": "573148946350"
     },
     "actualizado": "2026-12-27T20:37:33.304Z"
+  },
+  {
+    "id": "SOL-1798411196860-d2fby",
+    "estado": "pendiente",
+    "creado": "2026-12-27T22:39:56.860Z",
+    "cliente": {
+      "nombre": "carlos leon",
+      "tipo_documento": "13",
+      "documento": "86044862",
+      "email": "lbritojk@gmail.com",
+      "celular": "+573102548666",
+      "ciudad": "Bogotá D.C.",
+      "direccion": "Carrera 86 #17-90 Porto hayuelos 1 torre 1 apto 1004",
+      "observaciones": "",
+      "pais": "COL",
+      "departamento": "Bogotá D.C.",
+      "cod_dpto": "11",
+      "cod_ciudad": "11001"
+    },
+    "productos": [
+      {
+        "sku": "BHO",
+        "nombre": "Honey 56 Horas",
+        "presentacion": "100g",
+        "molienda": "grano",
+        "cantidad": 1,
+        "precio": 20000
+      },
+      {
+        "sku": "BNA120",
+        "nombre": "Natural 120 horas",
+        "presentacion": "100g",
+        "molienda": "grano",
+        "cantidad": 1,
+        "precio": 20000
+      },
+      {
+        "sku": "BRO",
+        "nombre": "Bourbon Rosado",
+        "presentacion": "100g",
+        "molienda": "grano",
+        "cantidad": 1,
+        "precio": 38000
+      },
+      {
+        "sku": "DOM",
+        "nombre": "Domicilio",
+        "presentacion": "Envío Nacional",
+        "molienda": "",
+        "cantidad": 1,
+        "precio": 18000
+      }
+    ],
+    "total_estimado": 96000,
+    "siigo_customer_found": false,
+    "siigo_customer_id": "",
+    "envio": {
+      "registered_address": "Carrera 86 #17-90 Porto hayuelos 1 torre 1 apto 1004",
+      "shipping_address_same_as_registered": true,
+      "shipping_address": "Carrera 86 #17-90 Porto hayuelos 1 torre 1 apto 1004",
+      "customer_overrode_address": false,
+      "shipping_method": "Envío nacional por transportadora",
+      "shipping_base_cost": 18000,
+      "shipping_cost": 18000,
+      "free_shipping": false,
+      "shipping_departamento": "Bogotá D.C.",
+      "shipping_ciudad": "Bogotá D.C.",
+      "cod_dpto_envio": "11",
+      "cod_ciudad_envio": "11001"
+    }
   }
 ]
