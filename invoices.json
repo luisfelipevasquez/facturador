@@ -47898,5 +47898,93 @@
       "valor": 136000
     },
     "observaciones": ""
+  },
+  {
+    "consecutivo": 3424,
+    "tipo_comprobante": 2,
+    "identificacion_tercero": "1030526152",
+    "nombre_tercero": "Carolina Peña Miranda",
+    "fecha_elaboracion": "2026-12-27",
+    "identificacion_vendedor": "901906362",
+    "items": [
+      {
+        "sku": "PANA",
+        "producto": "Papayo Natural",
+        "presentacion": "100g",
+        "cantidad": 100,
+        "valor_unitario": 361.90476190476187,
+        "iva": 1809.5238095238092,
+        "iva_pct": 5,
+        "total": 37999.99999999999
+      },
+      {
+        "sku": "CGA",
+        "producto": "Cofermentado Galleta",
+        "presentacion": "100g",
+        "cantidad": 100,
+        "valor_unitario": 219.04761904761904,
+        "iva": 1095.2380952380952,
+        "iva_pct": 5,
+        "total": 23000
+      },
+      {
+        "sku": "CMA",
+        "producto": "Cofermentado Maracuyá",
+        "presentacion": "100g",
+        "cantidad": 100,
+        "valor_unitario": 219.04761904761904,
+        "iva": 1095.2380952380952,
+        "iva_pct": 5,
+        "total": 23000
+      },
+      {
+        "sku": "JNA",
+        "producto": "Java Natural",
+        "presentacion": "100g",
+        "cantidad": 100,
+        "valor_unitario": 361.90476190476187,
+        "iva": 1809.5238095238092,
+        "iva_pct": 5,
+        "total": 37999.99999999999
+      },
+      {
+        "sku": "GELA",
+        "producto": "Gesha Lavado",
+        "presentacion": "100g",
+        "cantidad": 100,
+        "valor_unitario": 361.90476190476187,
+        "iva": 1809.5238095238092,
+        "iva_pct": 5,
+        "total": 37999.99999999999
+      },
+      {
+        "sku": "SURU",
+        "producto": "Sudan Rumé Natural",
+        "presentacion": "100g",
+        "cantidad": 100,
+        "valor_unitario": 361.90476190476187,
+        "iva": 1809.5238095238092,
+        "iva_pct": 5,
+        "total": 37999.99999999999
+      },
+      {
+        "sku": "CHOJO",
+        "producto": "Caja chocolates x 10 unidades",
+        "presentacion": "Unidad",
+        "cantidad": 1,
+        "valor_unitario": 21848.73949579832,
+        "iva": 0,
+        "iva_pct": 19,
+        "total": 0,
+        "descuento_pct": 100,
+        "descuento_valor": 21848.73949579832
+      }
+    ],
+    "iva_total": 9428.571428571428,
+    "forma_pago": {
+      "codigo": 3,
+      "valor": 198000
+    },
+    "observaciones": "Lleva termo caliente negro y chocolates de obsequio. Envío por flota terminal del sur"
   }
 ]
