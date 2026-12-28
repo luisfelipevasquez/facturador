@@ -47281,7 +47281,12 @@
       "codigo": 3,
       "valor": 152000
     },
-    "observaciones": "Recoge. Dejar obsequio también con el pedido"
+    "observaciones": "Recoge. Dejar obsequio también con el pedido",
+    "siigoId": "094d9370-c3b3-4be5-8f7d-bbb14a421ebc",
+    "siigoNumber": "FV-2-3398",
+    "cufe": null,
+    "siigoStatus": "Sincronizado",
+    "siigoSyncedAt": "2026-12-28T07:09:52.609Z"
   },
   {
     "consecutivo": 3412,
