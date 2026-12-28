@@ -3838,5 +3838,21 @@
     "Teléfono móvil de contacto": "+573102548666",
     "Estado": "Activo",
     "siigoId": "40d3df05-d20c-4e7c-bda7-90e9ac491a3b"
+  },
+  {
+    "Nombre tercero": "Cristian Jesus Díaz Alfonso",
+    "Tipo de identificación": "13",
+    "Identificación": "1118123843",
+    "Dirección": "Cra 34#33-45  Conjunto laurel  Ciudad verde Soacha",
+    "Ciudad": "Soacha",
+    "Código departamento": "25",
+    "Código ciudad": "25758",
+    "Teléfono.": "3505931087",
+    "Correo electrónico": "darkwakko18@gmail.com",
+    "Nombres contacto": "Cristian Jesus",
+    "Teléfono de oficina contacto": null,
+    "Teléfono móvil de contacto": "3505931087",
+    "Estado": "Activo",
+    "siigoId": "fbd087f1-48c1-4b10-8e09-0aac2ce2c5f8"
   }
 ]
