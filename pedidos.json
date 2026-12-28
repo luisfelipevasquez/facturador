@@ -22994,5 +22994,35 @@
         "molienda": "grano"
       }
     ]
+  },
+  {
+    "consecutivo": 3427,
+    "fecha": "2026-12-28",
+    "tercero": "carlos leon",
+    "identificacion": "86044862",
+    "productos": "BHO 100g x100, BNA120 100g x100, BRO 100g x100",
+    "domicilio": "Nacional Transportadora",
+    "total": 96000,
+    "forma_pago": "T. Débito",
+    "status": "En proceso",
+    "client_type": "Nuevo",
+    "recoge": "No",
+    "items_molienda": [
+      {
+        "sku": "BHO",
+        "presentacion": "100g",
+        "molienda": "grano"
+      },
+      {
+        "sku": "BNA120",
+        "presentacion": "100g",
+        "molienda": "grano"
+      },
+      {
+        "sku": "BRO",
+        "presentacion": "100g",
+        "molienda": "grano"
+      }
+    ]
   }
 ]
