@@ -48224,5 +48224,51 @@
       "valor": 96000
     },
     "observaciones": ""
+  },
+  {
+    "consecutivo": 3428,
+    "tipo_comprobante": 2,
+    "identificacion_tercero": "1017259405",
+    "nombre_tercero": "Juan David Reyes",
+    "fecha_elaboracion": "2026-12-28",
+    "identificacion_vendedor": "901906362",
+    "items": [
+      {
+        "sku": "RLAC",
+        "producto": "Regional Lavado Caicedo",
+        "presentacion": "340g",
+        "cantidad": 340,
+        "valor_unitario": 131.65266106442579,
+        "iva": 2238.0952380952385,
+        "iva_pct": 5,
+        "total": 47000.00000000001
+      },
+      {
+        "sku": "RLAS",
+        "producto": "Regional Lavado SurOeste",
+        "presentacion": "500g",
+        "cantidad": 500,
+        "valor_unitario": 110.47619047619047,
+        "iva": 2761.904761904762,
+        "iva_pct": 5,
+        "total": 58000
+      },
+      {
+        "sku": "BHO72",
+        "producto": "Blend Honey72h",
+        "presentacion": "500g",
+        "cantidad": 500,
+        "valor_unitario": 137.14285714285714,
+        "iva": 3428.5714285714284,
+        "iva_pct": 5,
+        "total": 72000
+      }
+    ],
+    "iva_total": 8428.571428571428,
+    "forma_pago": {
+      "codigo": 3,
+      "valor": 177000
+    },
+    "observaciones": ""
   }
 ]
