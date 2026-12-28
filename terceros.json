@@ -3822,5 +3822,21 @@
     "Teléfono móvil de contacto": "3157540663",
     "Estado": "Activo",
     "siigoId": "13eaed33-2564-46a0-9f87-27b78af044d0"
+  },
+  {
+    "Nombre tercero": "carlos leon",
+    "Tipo de identificación": "13",
+    "Identificación": "86044862",
+    "Dirección": "Carrera 86 #17-90 Porto hayuelos 1 torre 1 apto 1004",
+    "Ciudad": "Bogotá D.C.",
+    "Código departamento": "11",
+    "Código ciudad": "11001",
+    "Teléfono.": "+573102548666",
+    "Correo electrónico": "lbritojk@gmail.com",
+    "Nombres contacto": "carlos",
+    "Teléfono de oficina contacto": null,
+    "Teléfono móvil de contacto": "+573102548666",
+    "Estado": "Activo",
+    "siigoId": "40d3df05-d20c-4e7c-bda7-90e9ac491a3b"
   }
 ]
