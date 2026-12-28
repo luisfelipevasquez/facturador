@@ -3316,7 +3316,7 @@
   },
   {
     "id": "SOL-1798411196860-d2fby",
-    "estado": "pendiente",
+    "estado": "revisado",
     "creado": "2026-12-27T22:39:56.860Z",
     "cliente": {
       "nombre": "carlos leon",
@@ -3388,6 +3388,7 @@
       "status": "sent",
       "wamid": "wamid.HBgMNTczMTAyNTQ4NjY2FQIAERgSRDExMTVGQjYyRjgwMTlFNDM2AA==",
       "to": "573102548666"
-    }
+    },
+    "actualizado": "2026-12-28T16:52:33.577Z"
   }
 ]
