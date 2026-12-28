@@ -48036,8 +48036,7 @@
         "iva_pct": 5,
         "total": 14084.5,
         "descuento_pct": 17.15,
-        "descuento_valor": 2776.666666666666,
-        "molienda": "grano"
+        "descuento_valor": 2776.666666666666
       },
       {
         "sku": "BNA",
@@ -48049,8 +48048,7 @@
         "iva_pct": 5,
         "total": 16570.000000000004,
         "descuento_pct": 17.15,
-        "descuento_valor": 3266.6666666666665,
-        "molienda": "grano"
+        "descuento_valor": 3266.6666666666665
       },
       {
         "sku": "BHO72",
@@ -48062,8 +48060,7 @@
         "iva_pct": 5,
         "total": 16570.000000000004,
         "descuento_pct": 17.15,
-        "descuento_valor": 3266.6666666666665,
-        "molienda": "grano"
+        "descuento_valor": 3266.6666666666665
       },
       {
         "sku": "GELA",
@@ -48075,8 +48072,7 @@
         "iva_pct": 5,
         "total": 31482.999999999996,
         "descuento_pct": 17.15,
-        "descuento_valor": 6206.666666666665,
-        "molienda": "grano"
+        "descuento_valor": 6206.666666666665
       },
       {
         "sku": "CHLA",
@@ -48088,8 +48084,7 @@
         "iva_pct": 5,
         "total": 18227,
         "descuento_pct": 17.15,
-        "descuento_valor": 3593.3333333333326,
-        "molienda": "grano"
+        "descuento_valor": 3593.3333333333326
       },
       {
         "sku": "PANA",
@@ -48101,8 +48096,7 @@
         "iva_pct": 5,
         "total": 31482.999999999996,
         "descuento_pct": 17.15,
-        "descuento_valor": 6206.666666666665,
-        "molienda": "grano"
+        "descuento_valor": 6206.666666666665
       },
       {
         "sku": "BRO",
@@ -48114,8 +48108,7 @@
         "iva_pct": 5,
         "total": 31482.999999999996,
         "descuento_pct": 17.15,
-        "descuento_valor": 6206.666666666665,
-        "molienda": "grano"
+        "descuento_valor": 6206.666666666665
       },
       {
         "sku": "CHOJO",
@@ -48149,8 +48142,7 @@
         "iva_pct": 5,
         "total": 19055.5,
         "descuento_pct": 17.15,
-        "descuento_valor": 3756.6666666666665,
-        "molienda": "grano"
+        "descuento_valor": 3756.6666666666665
       },
       {
         "sku": "CMA",
@@ -48162,8 +48154,7 @@
         "iva_pct": 5,
         "total": 19055.5,
         "descuento_pct": 17.15,
-        "descuento_valor": 3756.6666666666665,
-        "molienda": "grano"
+        "descuento_valor": 3756.6666666666665
       }
     ],
     "iva_total": 9429.119047619048,
@@ -48177,5 +48168,61 @@
     "cufe": null,
     "siigoStatus": "Sincronizado",
     "siigoSyncedAt": "2026-12-28T07:07:42.418Z"
+  },
+  {
+    "consecutivo": 3427,
+    "tipo_comprobante": 2,
+    "identificacion_tercero": "86044862",
+    "nombre_tercero": "carlos leon",
+    "fecha_elaboracion": "2026-12-28",
+    "identificacion_vendedor": "901906362",
+    "items": [
+      {
+        "sku": "BHO",
+        "producto": "Blend Honey 56h",
+        "presentacion": "100g",
+        "cantidad": 100,
+        "valor_unitario": 190.47619047619048,
+        "iva": 952.3809523809525,
+        "iva_pct": 5,
+        "total": 20000.000000000004
+      },
+      {
+        "sku": "BNA120",
+        "producto": "Blend Natural 120h",
+        "presentacion": "100g",
+        "cantidad": 100,
+        "valor_unitario": 190.47619047619048,
+        "iva": 952.3809523809525,
+        "iva_pct": 5,
+        "total": 20000.000000000004
+      },
+      {
+        "sku": "BRO",
+        "producto": "Bourbon Rosado",
+        "presentacion": "100g",
+        "cantidad": 100,
+        "valor_unitario": 361.90476190476187,
+        "iva": 1809.5238095238092,
+        "iva_pct": 5,
+        "total": 37999.99999999999
+      },
+      {
+        "sku": "DOM",
+        "producto": "Domicilio",
+        "presentacion": "Nacional Transportadora",
+        "cantidad": 1,
+        "valor_unitario": 18000,
+        "iva": 0,
+        "iva_pct": 0,
+        "total": 18000
+      }
+    ],
+    "iva_total": 3714.285714285714,
+    "forma_pago": {
+      "codigo": 3,
+      "valor": 96000
+    },
+    "observaciones": ""
   }
 ]
