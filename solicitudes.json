@@ -3390,5 +3390,59 @@
       "to": "573102548666"
     },
     "actualizado": "2026-12-28T16:52:33.577Z"
+  },
+  {
+    "id": "SOL-1798545683346-d0dra",
+    "estado": "pendiente",
+    "creado": "2026-12-29T12:01:23.346Z",
+    "cliente": {
+      "nombre": "Luz Adriana Ortiz",
+      "tipo_documento": "13",
+      "documento": "1020407113",
+      "email": "Luzaortiz23@gmail.com",
+      "celular": "57 3002370580",
+      "ciudad": "Medellín",
+      "direccion": "Calle42#63c-40 Ed. Sativa Apto 201. Conquistadores",
+      "observaciones": "Sin envío. Entrega en el HPTU",
+      "pais": "COL",
+      "departamento": "Antioquia",
+      "cod_dpto": "05",
+      "cod_ciudad": "05001"
+    },
+    "productos": [
+      {
+        "sku": "RLAC",
+        "nombre": "Regional Lavado Nueces",
+        "presentacion": "500g",
+        "molienda": "molido medio",
+        "cantidad": 1,
+        "precio": 58000
+      },
+      {
+        "sku": "DOM",
+        "nombre": "Domicilio",
+        "presentacion": "Envío Área Metropolitana",
+        "molienda": "",
+        "cantidad": 1,
+        "precio": 14000
+      }
+    ],
+    "total_estimado": 72000,
+    "siigo_customer_found": true,
+    "siigo_customer_id": "9b154d7c-1ff4-415b-9f14-88b88dd1bc2d",
+    "envio": {
+      "registered_address": "Calle42#63c-40 Ed. Sativa Apto 201. Conquistadores",
+      "shipping_address_same_as_registered": true,
+      "shipping_address": "Calle42#63c-40 Ed. Sativa Apto 201. Conquistadores",
+      "customer_overrode_address": false,
+      "shipping_method": "Medellín y Área Metropolitana (de Bello a La Estrella)",
+      "shipping_base_cost": 14000,
+      "shipping_cost": 14000,
+      "free_shipping": false,
+      "shipping_departamento": "Antioquia",
+      "shipping_ciudad": "Medellín",
+      "cod_dpto_envio": "05",
+      "cod_ciudad_envio": "05001"
+    }
   }
 ]
