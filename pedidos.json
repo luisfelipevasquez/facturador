@@ -23174,5 +23174,45 @@
         "molienda": "molido grueso"
       }
     ]
+  },
+  {
+    "consecutivo": 3434,
+    "fecha": "2026-12-29",
+    "tercero": "Zaraith Coy",
+    "identificacion": "1005256860",
+    "productos": "RLAC 500g x500, RLAC 500g x500, RLAC 500g x500, RLAC 500g x500, RLAC 500g x500",
+    "domicilio": "Local Mensajero",
+    "total": 290000,
+    "forma_pago": "T. Débito",
+    "status": "En proceso",
+    "client_type": "Nuevo",
+    "recoge": "No",
+    "items_molienda": [
+      {
+        "sku": "RLAC",
+        "presentacion": "500g",
+        "molienda": "grano"
+      },
+      {
+        "sku": "RLAC",
+        "presentacion": "500g",
+        "molienda": "grano"
+      },
+      {
+        "sku": "RLAC",
+        "presentacion": "500g",
+        "molienda": "grano"
+      },
+      {
+        "sku": "RLAC",
+        "presentacion": "500g",
+        "molienda": "grano"
+      },
+      {
+        "sku": "RLAC",
+        "presentacion": "500g",
+        "molienda": "grano"
+      }
+    ]
   }
 ]
