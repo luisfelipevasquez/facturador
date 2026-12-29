@@ -48441,8 +48441,7 @@
         "valor_unitario": 219.04761904761904,
         "iva": 5476.190476190476,
         "iva_pct": 5,
-        "total": 114999.99999999999,
-        "molienda": "molido grueso"
+        "total": 114999.99999999999
       },
       {
         "sku": "CGA",
@@ -48452,8 +48451,7 @@
         "valor_unitario": 219.04761904761904,
         "iva": 5476.190476190476,
         "iva_pct": 5,
-        "total": 114999.99999999999,
-        "molienda": "molido grueso"
+        "total": 114999.99999999999
       },
       {
         "sku": "CMA",
@@ -48463,8 +48461,7 @@
         "valor_unitario": 169.52380952380952,
         "iva": 4238.0952380952385,
         "iva_pct": 5,
-        "total": 89000,
-        "molienda": "molido grueso"
+        "total": 89000
       },
       {
         "sku": "DOM",
@@ -48563,5 +48560,41 @@
       "valor": 290000
     },
     "observaciones": ""
+  },
+  {
+    "consecutivo": 3435,
+    "tipo_comprobante": 2,
+    "identificacion_tercero": "1107092551",
+    "nombre_tercero": "Juliana García",
+    "fecha_elaboracion": "2026-12-29",
+    "identificacion_vendedor": "901906362",
+    "items": [
+      {
+        "sku": "BHO72",
+        "producto": "Blend Honey72h",
+        "presentacion": "250g",
+        "cantidad": 250,
+        "valor_unitario": 160,
+        "iva": 2000,
+        "iva_pct": 5,
+        "total": 42000
+      },
+      {
+        "sku": "DOM",
+        "producto": "Domicilio",
+        "presentacion": "Nacional Transportadora",
+        "cantidad": 1,
+        "valor_unitario": 18000,
+        "iva": 0,
+        "iva_pct": 0,
+        "total": 18000
+      }
+    ],
+    "iva_total": 2000,
+    "forma_pago": {
+      "codigo": 3,
+      "valor": 60000
+    },
+    "observaciones": "Molido medio grueso"
   }
 ]
