@@ -48441,7 +48441,8 @@
         "valor_unitario": 219.04761904761904,
         "iva": 5476.190476190476,
         "iva_pct": 5,
-        "total": 114999.99999999999
+        "total": 114999.99999999999,
+        "molienda": "molido grueso"
       },
       {
         "sku": "CGA",
@@ -48451,7 +48452,8 @@
         "valor_unitario": 219.04761904761904,
         "iva": 5476.190476190476,
         "iva_pct": 5,
-        "total": 114999.99999999999
+        "total": 114999.99999999999,
+        "molienda": "molido grueso"
       },
       {
         "sku": "CMA",
@@ -48461,7 +48463,8 @@
         "valor_unitario": 169.52380952380952,
         "iva": 4238.0952380952385,
         "iva_pct": 5,
-        "total": 89000
+        "total": 89000,
+        "molienda": "molido grueso"
       },
       {
         "sku": "DOM",
@@ -48481,7 +48484,7 @@
       "codigo": 3,
       "valor": 319000
     },
-    "observaciones": ""
+    "observaciones": "Para envío a CEHO Katherine Salazar Ciudad : Medellin  Direccion :  Calle 32F # 75C-86 Edificio 3-33 Local 511 Cel 3126450666"
   },
   {
     "consecutivo": 3434,
