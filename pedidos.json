@@ -23144,5 +23144,35 @@
         "molienda": "molido medio"
       }
     ]
+  },
+  {
+    "consecutivo": 3433,
+    "fecha": "2026-12-29",
+    "tercero": "Katherine Salazar Cardona",
+    "identificacion": "101722713",
+    "productos": "CMA 100g x500, CGA 100g x500, CMA 500g x500",
+    "domicilio": "Local Mensajero",
+    "total": 319000,
+    "forma_pago": "T. Débito",
+    "status": "En proceso",
+    "client_type": "Antiguo",
+    "recoge": "No",
+    "items_molienda": [
+      {
+        "sku": "CMA",
+        "presentacion": "100g",
+        "molienda": "molido grueso"
+      },
+      {
+        "sku": "CGA",
+        "presentacion": "100g",
+        "molienda": "molido grueso"
+      },
+      {
+        "sku": "CMA",
+        "presentacion": "500g",
+        "molienda": "molido grueso"
+      }
+    ]
   }
 ]
