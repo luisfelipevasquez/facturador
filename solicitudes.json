@@ -3443,6 +3443,12 @@
       "shipping_ciudad": "Medellín",
       "cod_dpto_envio": "05",
       "cod_ciudad_envio": "05001"
+    },
+    "wa": {
+      "at": "2026-12-29T12:01:26.839Z",
+      "status": "sent",
+      "wamid": "wamid.HBgMNTczMDAyMzcwNTgwFQIAERgSRUVEOTVBMkM1NThBNUU4OEYzAA==",
+      "to": "573002370580"
     }
   }
 ]
