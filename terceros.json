@@ -3854,5 +3854,21 @@
     "Teléfono móvil de contacto": "3505931087",
     "Estado": "Activo",
     "siigoId": "fbd087f1-48c1-4b10-8e09-0aac2ce2c5f8"
+  },
+  {
+    "Nombre tercero": "Claudia Johana Lara",
+    "Tipo de identificación": "13",
+    "Identificación": "52911765",
+    "Dirección": "diagonal 16b bis #98_49 San lorenzo 2 torre 6 apto 124",
+    "Ciudad": "Bogotá D.C.",
+    "Código departamento": "11",
+    "Código ciudad": "11001",
+    "Teléfono.": "3223166459",
+    "Correo electrónico": "M.l.gonegrita@hotmail.com",
+    "Nombres contacto": "Claudia",
+    "Teléfono de oficina contacto": null,
+    "Teléfono móvil de contacto": "3223166459",
+    "Estado": "Activo",
+    "siigoId": "1a602cc3-8f56-4874-82af-4437e1ffc1fc"
   }
 ]
