@@ -23124,5 +23124,25 @@
         "molienda": "molido medio"
       }
     ]
+  },
+  {
+    "consecutivo": 3432,
+    "fecha": "2026-12-29",
+    "tercero": "Luz Adriana Ortiz",
+    "identificacion": "1020407113",
+    "productos": "RLAC 500g x500",
+    "domicilio": "",
+    "total": 58000,
+    "forma_pago": "T. Débito",
+    "status": "En proceso",
+    "client_type": "Antiguo",
+    "recoge": "No",
+    "items_molienda": [
+      {
+        "sku": "RLAC",
+        "presentacion": "500g",
+        "molienda": "molido medio"
+      }
+    ]
   }
 ]
