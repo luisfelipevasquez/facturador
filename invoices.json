@@ -48398,5 +48398,31 @@
       "valor": 115000.00000000001
     },
     "observaciones": "Contraentrega"
+  },
+  {
+    "consecutivo": 3432,
+    "tipo_comprobante": 2,
+    "identificacion_tercero": "1020407113",
+    "nombre_tercero": "Luz Adriana Ortiz",
+    "fecha_elaboracion": "2026-12-29",
+    "identificacion_vendedor": "901906362",
+    "items": [
+      {
+        "sku": "RLAC",
+        "producto": "Regional Lavado Caicedo",
+        "presentacion": "500g",
+        "cantidad": 500,
+        "valor_unitario": 110.47619047619047,
+        "iva": 2761.904761904762,
+        "iva_pct": 5,
+        "total": 58000
+      }
+    ],
+    "iva_total": 2761.904761904762,
+    "forma_pago": {
+      "codigo": 3,
+      "valor": 58000
+    },
+    "observaciones": ""
   }
 ]
