@@ -3870,5 +3870,21 @@
     "Teléfono móvil de contacto": "3223166459",
     "Estado": "Activo",
     "siigoId": "1a602cc3-8f56-4874-82af-4437e1ffc1fc"
+  },
+  {
+    "Nombre tercero": "Juliana García",
+    "Tipo de identificación": "13",
+    "Identificación": "1107092551",
+    "Dirección": "Calle 4 oeste #53-43 Barrio Belisario Caicedo",
+    "Ciudad": "Cali",
+    "Código departamento": "76",
+    "Código ciudad": "76001",
+    "Teléfono.": "3194067753",
+    "Correo electrónico": "maria.piamba@correounivalle.edu.co",
+    "Nombres contacto": "Juliana",
+    "Teléfono de oficina contacto": null,
+    "Teléfono móvil de contacto": "3194067753",
+    "Estado": "Activo",
+    "siigoId": "1e66c8de-9f4c-4499-86a6-d3d0a2081f5e"
   }
 ]
