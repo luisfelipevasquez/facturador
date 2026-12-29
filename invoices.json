@@ -48424,5 +48424,63 @@
       "valor": 58000
     },
     "observaciones": ""
+  },
+  {
+    "consecutivo": 3433,
+    "tipo_comprobante": 2,
+    "identificacion_tercero": "101722713",
+    "nombre_tercero": "Katherine Salazar Cardona",
+    "fecha_elaboracion": "2026-12-29",
+    "identificacion_vendedor": "901906362",
+    "items": [
+      {
+        "sku": "CMA",
+        "producto": "Cofermentado Maracuyá",
+        "presentacion": "100g",
+        "cantidad": 500,
+        "valor_unitario": 219.04761904761904,
+        "iva": 5476.190476190476,
+        "iva_pct": 5,
+        "total": 114999.99999999999
+      },
+      {
+        "sku": "CGA",
+        "producto": "Cofermentado Galleta",
+        "presentacion": "100g",
+        "cantidad": 500,
+        "valor_unitario": 219.04761904761904,
+        "iva": 5476.190476190476,
+        "iva_pct": 5,
+        "total": 114999.99999999999
+      },
+      {
+        "sku": "CMA",
+        "producto": "Cofermentado Maracuyá",
+        "presentacion": "500g",
+        "cantidad": 500,
+        "valor_unitario": 169.52380952380952,
+        "iva": 4238.0952380952385,
+        "iva_pct": 5,
+        "total": 89000
+      },
+      {
+        "sku": "DOM",
+        "producto": "Domicilio",
+        "presentacion": "Local Mensajero",
+        "cantidad": 1,
+        "valor_unitario": 14000,
+        "iva": 0,
+        "iva_pct": 0,
+        "total": 0,
+        "descuento_pct": 100,
+        "descuento_valor": 14000
+      }
+    ],
+    "iva_total": 15190.47619047619,
+    "forma_pago": {
+      "codigo": 3,
+      "valor": 319000
+    },
+    "observaciones": ""
   }
 ]
