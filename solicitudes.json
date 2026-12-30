@@ -3393,7 +3393,7 @@
   },
   {
     "id": "SOL-1798545683346-d0dra",
-    "estado": "pendiente",
+    "estado": "revisado",
     "creado": "2026-12-29T12:01:23.346Z",
     "cliente": {
       "nombre": "Luz Adriana Ortiz",
@@ -3449,6 +3449,7 @@
       "status": "sent",
       "wamid": "wamid.HBgMNTczMDAyMzcwNTgwFQIAERgSRUVEOTVBMkM1NThBNUU4OEYzAA==",
       "to": "573002370580"
-    }
+    },
+    "actualizado": "2026-12-30T17:35:33.739Z"
   }
 ]
