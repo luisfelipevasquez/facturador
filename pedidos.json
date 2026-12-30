@@ -23234,5 +23234,30 @@
         "molienda": "molido medio"
       }
     ]
+  },
+  {
+    "consecutivo": 3436,
+    "fecha": "2026-12-29",
+    "tercero": "Daniel Santiago Junca Bayona",
+    "identificacion": "1026571374",
+    "productos": "BNA120 100g x100, RLAC 100g x100",
+    "domicilio": "Nacional Transportadora",
+    "total": 55000,
+    "forma_pago": "T. Débito",
+    "status": "En proceso",
+    "client_type": "Nuevo",
+    "recoge": "No",
+    "items_molienda": [
+      {
+        "sku": "BNA120",
+        "presentacion": "100g",
+        "molienda": "grano"
+      },
+      {
+        "sku": "RLAC",
+        "presentacion": "100g",
+        "molienda": "grano"
+      }
+    ]
   }
 ]
