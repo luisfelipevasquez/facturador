@@ -48577,7 +48577,8 @@
         "valor_unitario": 160,
         "iva": 2000,
         "iva_pct": 5,
-        "total": 42000
+        "total": 42000,
+        "molienda": "molido medio"
       },
       {
         "sku": "DOM",
