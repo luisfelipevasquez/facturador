@@ -23299,5 +23299,18 @@
         "molienda": "grano"
       }
     ]
+  },
+  {
+    "consecutivo": 3439,
+    "fecha": "2026-12-30",
+    "tercero": "Diana Cardona",
+    "identificacion": "1151954629",
+    "productos": "RLAC 340g x340, BNA120 250g x250",
+    "domicilio": "Nacional Transportadora",
+    "total": 107000,
+    "forma_pago": "T. Débito",
+    "status": "Completado",
+    "client_type": "Nuevo",
+    "recoge": "No"
   }
 ]
