@@ -3886,5 +3886,21 @@
     "Teléfono móvil de contacto": "3194067753",
     "Estado": "Activo",
     "siigoId": "1e66c8de-9f4c-4499-86a6-d3d0a2081f5e"
+  },
+  {
+    "Nombre tercero": "Daniel Santiago Junca Bayona",
+    "Tipo de identificación": "13",
+    "Identificación": "1026571374",
+    "Dirección": "Calle 64 #71-61 casa",
+    "Ciudad": "Bogotá D.C.",
+    "Código departamento": "11",
+    "Código ciudad": "11001",
+    "Teléfono.": "3132675204",
+    "Correo electrónico": "danielrs500@gmail.com",
+    "Nombres contacto": "Daniel Santiago",
+    "Teléfono de oficina contacto": null,
+    "Teléfono móvil de contacto": "3132675204",
+    "Estado": "Activo",
+    "siigoId": "f98c9875-09e6-487c-9ec9-4b936f5b7e67"
   }
 ]
