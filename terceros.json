@@ -3902,5 +3902,21 @@
     "Teléfono móvil de contacto": "3132675204",
     "Estado": "Activo",
     "siigoId": "f98c9875-09e6-487c-9ec9-4b936f5b7e67"
+  },
+  {
+    "Nombre tercero": "Diana Cardona",
+    "Tipo de identificación": "13",
+    "Identificación": "1151954629",
+    "Dirección": "Calle 12 # 27norte-17 Sesquicentenario. Es una casa",
+    "Ciudad": "Palmira",
+    "Código departamento": "76",
+    "Código ciudad": "76520",
+    "Teléfono.": "641 52 32 30",
+    "Correo electrónico": "lamonakaterine@gmail.com",
+    "Nombres contacto": "Diana",
+    "Teléfono de oficina contacto": null,
+    "Teléfono móvil de contacto": "641 52 32 30",
+    "Estado": "Activo",
+    "siigoId": "4a736bdc-976a-44a7-b2bd-e7459bf1f35f"
   }
 ]
