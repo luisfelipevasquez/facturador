@@ -46843,10 +46843,11 @@
       "valor": 420000
     },
     "observaciones": "Enviar dos sachets de cáscara",
-    "siigoNumber": null,
+    "siigoId": "a9d76fec-b5d7-455b-9728-c56ab64f8b86",
+    "siigoNumber": "FV-2-3408",
     "cufe": null,
     "siigoStatus": "Sincronizado",
-    "siigoSyncedAt": "2026-12-31T23:37:11.259Z"
+    "siigoSyncedAt": "2026-12-31T23:38:44.454Z"
   },
   {
     "consecutivo": 3403,
