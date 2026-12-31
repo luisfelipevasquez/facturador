@@ -23324,5 +23324,25 @@
         "molienda": "molido grueso"
       }
     ]
+  },
+  {
+    "consecutivo": 3440,
+    "fecha": "2026-12-30",
+    "tercero": "Jhon Jairo Cárdenas Moreno",
+    "identificacion": "74082941",
+    "productos": "TANA 340g x340",
+    "domicilio": "Local Mensajero",
+    "total": 111000.00000000001,
+    "forma_pago": "T. Débito",
+    "status": "En proceso",
+    "client_type": "Antiguo",
+    "recoge": "No",
+    "items_molienda": [
+      {
+        "sku": "TANA",
+        "presentacion": "340g",
+        "molienda": "grano"
+      }
+    ]
   }
 ]
