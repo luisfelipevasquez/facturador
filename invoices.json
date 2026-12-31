@@ -43796,7 +43796,12 @@
       "codigo": 3,
       "valor": 227000
     },
-    "observaciones": "Enviar el 24 o después"
+    "observaciones": "Enviar el 24 o después",
+    "siigoId": "a18f186d-5185-4634-bdac-9ad2cfe18a02",
+    "siigoNumber": "FV-2-3413",
+    "cufe": null,
+    "siigoStatus": "Sincronizado",
+    "siigoSyncedAt": "2026-12-31T23:53:36.732Z"
   },
   {
     "consecutivo": 3332,
@@ -47117,7 +47122,12 @@
       "codigo": 3,
       "valor": 98000
     },
-    "observaciones": ""
+    "observaciones": "",
+    "siigoId": "04b396a7-eab6-4d7b-bfc2-33dcd9b654c2",
+    "siigoNumber": "FV-2-3414",
+    "cufe": null,
+    "siigoStatus": "Sincronizado",
+    "siigoSyncedAt": "2026-12-31T23:53:37.780Z"
   },
   {
     "consecutivo": 3408,
@@ -47193,7 +47203,12 @@
       "codigo": 3,
       "valor": 141000
     },
-    "observaciones": ""
+    "observaciones": "",
+    "siigoId": "904827e0-3f72-468f-9455-7580e4100739",
+    "siigoNumber": "FV-2-3415",
+    "cufe": null,
+    "siigoStatus": "Sincronizado",
+    "siigoSyncedAt": "2026-12-31T23:53:39.921Z"
   },
   {
     "consecutivo": 3409,
@@ -47229,7 +47244,12 @@
       "codigo": 3,
       "valor": 61000.00000000001
     },
-    "observaciones": ""
+    "observaciones": "",
+    "siigoId": "6dd574b9-5230-40d9-aacf-7c437da5eb13",
+    "siigoNumber": "FV-2-3416",
+    "cufe": null,
+    "siigoStatus": "Sincronizado",
+    "siigoSyncedAt": "2026-12-31T23:53:40.974Z"
   },
   {
     "consecutivo": 3410,
@@ -47275,7 +47295,12 @@
       "codigo": 3,
       "valor": 234000
     },
-    "observaciones": "Recoge 8:30 a 9am. Cada uno en bolsa aparte y con tarjeta de navidad. El honey dice para: César gracias por toda tu ayuda"
+    "observaciones": "Recoge 8:30 a 9am. Cada uno en bolsa aparte y con tarjeta de navidad. El honey dice para: César gracias por toda tu ayuda",
+    "siigoId": "6cec4ca1-3dd0-4b62-8a07-6ea4a9dc3078",
+    "siigoNumber": "FV-2-3417",
+    "cufe": null,
+    "siigoStatus": "Sincronizado",
+    "siigoSyncedAt": "2026-12-31T23:53:42.869Z"
   },
   {
     "consecutivo": 3411,
@@ -47454,7 +47479,12 @@
       "codigo": 3,
       "valor": 239000
     },
-    "observaciones": ""
+    "observaciones": "",
+    "siigoId": "775090d8-b232-45a6-b8d7-fcf18402d291",
+    "siigoNumber": "FV-2-3418",
+    "cufe": null,
+    "siigoStatus": "Sincronizado",
+    "siigoSyncedAt": "2026-12-31T23:53:45.292Z"
   },
   {
     "consecutivo": 3413,
@@ -47500,7 +47530,12 @@
       "codigo": 3,
       "valor": 166000
     },
-    "observaciones": ""
+    "observaciones": "",
+    "siigoId": "28ae8d03-8fa7-42f4-a948-4e9badb261d6",
+    "siigoNumber": "FV-2-3419",
+    "cufe": null,
+    "siigoStatus": "Sincronizado",
+    "siigoSyncedAt": "2026-12-31T23:53:46.520Z"
   },
   {
     "consecutivo": 3414,
@@ -47526,7 +47561,12 @@
       "codigo": 3,
       "valor": 76000
     },
-    "observaciones": "Lo lleva pipe el lunes"
+    "observaciones": "Lo lleva pipe el lunes",
+    "siigoId": "a5da6cc1-d281-42a1-9ca8-8efb33c30a16",
+    "siigoNumber": "FV-2-3420",
+    "cufe": null,
+    "siigoStatus": "Sincronizado",
+    "siigoSyncedAt": "2026-12-31T23:53:47.663Z"
   },
   {
     "consecutivo": 3415,
@@ -47592,7 +47632,12 @@
       "codigo": 3,
       "valor": 103000
     },
-    "observaciones": ""
+    "observaciones": "",
+    "siigoId": "c6b9018e-fa76-46b9-9b95-c456bdb41ac1",
+    "siigoNumber": "FV-2-3421",
+    "cufe": null,
+    "siigoStatus": "Sincronizado",
+    "siigoSyncedAt": "2026-12-31T23:53:49.187Z"
   },
   {
     "consecutivo": 3416,
@@ -47638,7 +47683,12 @@
       "codigo": 3,
       "valor": 134000
     },
-    "observaciones": "Torre 2 apto 606"
+    "observaciones": "Torre 2 apto 606",
+    "siigoId": "b19c58fc-5ca1-4df7-bb1a-bb60d8e99e2a",
+    "siigoNumber": "FV-2-3422",
+    "cufe": null,
+    "siigoStatus": "Sincronizado",
+    "siigoSyncedAt": "2026-12-31T23:53:50.231Z"
   },
   {
     "consecutivo": 3417,
@@ -47716,7 +47766,12 @@
       "codigo": 3,
       "valor": 235000
     },
-    "observaciones": "Redime BBO"
+    "observaciones": "Redime BBO",
+    "siigoId": "9577bf9d-ffae-4e99-8721-014fffc40fb9",
+    "siigoNumber": "FV-2-3423",
+    "cufe": null,
+    "siigoStatus": "Sincronizado",
+    "siigoSyncedAt": "2026-12-31T23:53:53.408Z"
   },
   {
     "consecutivo": 3418,
@@ -47752,7 +47807,12 @@
       "codigo": 3,
       "valor": 90000
     },
-    "observaciones": "Enviar al HMUA"
+    "observaciones": "Enviar al HMUA",
+    "siigoId": "4565dd2f-4b17-48fd-9eab-7c6af69b5475",
+    "siigoNumber": "FV-2-3424",
+    "cufe": null,
+    "siigoStatus": "Sincronizado",
+    "siigoSyncedAt": "2026-12-31T23:53:54.834Z"
   },
   {
     "consecutivo": 3419,
@@ -47788,7 +47848,12 @@
       "codigo": 3,
       "valor": 61000.00000000001
     },
-    "observaciones": ""
+    "observaciones": "",
+    "siigoId": "436b520f-20ad-4999-a24e-b5778b0e030b",
+    "siigoNumber": "FV-2-3425",
+    "cufe": null,
+    "siigoStatus": "Sincronizado",
+    "siigoSyncedAt": "2026-12-31T23:53:56.445Z"
   },
   {
     "consecutivo": 3420,
@@ -47814,7 +47879,12 @@
       "codigo": 3,
       "valor": 42000
     },
-    "observaciones": "Recoge"
+    "observaciones": "Recoge",
+    "siigoId": "3ddee116-4e59-4fe9-98ef-ac67dba19266",
+    "siigoNumber": "FV-2-3426",
+    "cufe": null,
+    "siigoStatus": "Sincronizado",
+    "siigoSyncedAt": "2026-12-31T23:53:57.411Z"
   },
   {
     "consecutivo": 3421,
@@ -47850,7 +47920,12 @@
       "codigo": 3,
       "valor": 111000
     },
-    "observaciones": "Recoge"
+    "observaciones": "Recoge",
+    "siigoId": "65af203c-0a30-43d2-992d-957bc40089a3",
+    "siigoNumber": "FV-2-3427",
+    "cufe": null,
+    "siigoStatus": "Sincronizado",
+    "siigoSyncedAt": "2026-12-31T23:53:58.488Z"
   },
   {
     "consecutivo": 3422,
