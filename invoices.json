@@ -48721,7 +48721,8 @@
         "valor_unitario": 160,
         "iva": 2000,
         "iva_pct": 5,
-        "total": 42000
+        "total": 42000,
+        "molienda": "molido grueso"
       },
       {
         "sku": "BHO120",
@@ -48731,7 +48732,8 @@
         "valor_unitario": 160,
         "iva": 2000,
         "iva_pct": 5,
-        "total": 42000
+        "total": 42000,
+        "molienda": "molido grueso"
       },
       {
         "sku": "DOM",
