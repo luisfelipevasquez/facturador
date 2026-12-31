@@ -48721,8 +48721,7 @@
         "valor_unitario": 160,
         "iva": 2000,
         "iva_pct": 5,
-        "total": 42000,
-        "molienda": "molido grueso"
+        "total": 42000
       },
       {
         "sku": "BHO120",
@@ -48732,8 +48731,7 @@
         "valor_unitario": 160,
         "iva": 2000,
         "iva_pct": 5,
-        "total": 42000,
-        "molienda": "molido grueso"
+        "total": 42000
       },
       {
         "sku": "DOM",
@@ -48752,5 +48750,41 @@
       "valor": 98000
     },
     "observaciones": "Molido medio-grueso"
+  },
+  {
+    "consecutivo": 3440,
+    "tipo_comprobante": 2,
+    "identificacion_tercero": "74082941",
+    "nombre_tercero": "Jhon Jairo Cárdenas Moreno",
+    "fecha_elaboracion": "2026-12-30",
+    "identificacion_vendedor": "901906362",
+    "items": [
+      {
+        "sku": "TANA",
+        "producto": "Tabi Natural",
+        "presentacion": "340g",
+        "cantidad": 340,
+        "valor_unitario": 271.7086834733894,
+        "iva": 4619.04761904762,
+        "iva_pct": 5,
+        "total": 97000.00000000001
+      },
+      {
+        "sku": "DOM",
+        "producto": "Domicilio",
+        "presentacion": "Local Mensajero",
+        "cantidad": 1,
+        "valor_unitario": 14000,
+        "iva": 0,
+        "iva_pct": 0,
+        "total": 14000
+      }
+    ],
+    "iva_total": 4619.04761904762,
+    "forma_pago": {
+      "codigo": 3,
+      "valor": 111000.00000000001
+    },
+    "observaciones": ""
   }
 ]
