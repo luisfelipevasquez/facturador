@@ -23303,14 +23303,26 @@
   {
     "consecutivo": 3439,
     "fecha": "2026-12-30",
-    "tercero": "Diana Cardona",
-    "identificacion": "1151954629",
-    "productos": "RLAC 340g x340, BNA120 250g x250",
-    "domicilio": "Nacional Transportadora",
-    "total": 107000,
+    "tercero": "Maria Camila Cano Rave",
+    "identificacion": "1023628465",
+    "productos": "BNA 250g x250, BHO120 250g x250",
+    "domicilio": "Local Mensajero",
+    "total": 98000,
     "forma_pago": "T. Débito",
     "status": "Completado",
     "client_type": "Nuevo",
-    "recoge": "No"
+    "recoge": "No",
+    "items_molienda": [
+      {
+        "sku": "BNA",
+        "presentacion": "250g",
+        "molienda": "molido grueso"
+      },
+      {
+        "sku": "BHO120",
+        "presentacion": "250g",
+        "molienda": "molido grueso"
+      }
+    ]
   }
 ]
