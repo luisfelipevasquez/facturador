@@ -46903,7 +46903,12 @@
       "codigo": 3,
       "valor": 111999.99999999997
     },
-    "observaciones": "Tarjeta navidad de: Manuela Gutiérrez para: Carlos Toro"
+    "observaciones": "Tarjeta navidad de: Manuela Gutiérrez para: Carlos Toro",
+    "siigoId": "f7407957-69d3-48c2-a3bd-3a4dfdb1906f",
+    "siigoNumber": "FV-2-3412",
+    "cufe": null,
+    "siigoStatus": "Sincronizado",
+    "siigoSyncedAt": "2026-12-31T23:38:53.559Z"
   },
   {
     "consecutivo": 3404,
