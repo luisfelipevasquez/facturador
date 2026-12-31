@@ -47971,7 +47971,12 @@
       "codigo": 3,
       "valor": 52000.00000000001
     },
-    "observaciones": ""
+    "observaciones": "",
+    "siigoId": "73f7b291-ff91-4e83-a646-1479f734b8c0",
+    "siigoNumber": "FV-2-3428",
+    "cufe": null,
+    "siigoStatus": "Sincronizado",
+    "siigoSyncedAt": "2026-12-31T23:56:18.534Z"
   },
   {
     "consecutivo": 3423,
@@ -48027,7 +48032,12 @@
       "codigo": 3,
       "valor": 136000
     },
-    "observaciones": ""
+    "observaciones": "",
+    "siigoId": "9749b9d1-c281-4dd9-b0fd-d225a3e95db0",
+    "siigoNumber": "FV-2-3429",
+    "cufe": null,
+    "siigoStatus": "Sincronizado",
+    "siigoSyncedAt": "2026-12-31T23:56:21.577Z"
   },
   {
     "consecutivo": 3424,
@@ -48115,7 +48125,12 @@
       "codigo": 3,
       "valor": 198000
     },
-    "observaciones": "Lleva termo caliente negro y chocolates de obsequio. Envío por flota terminal del sur"
+    "observaciones": "Lleva termo caliente negro y chocolates de obsequio. Envío por flota terminal del sur",
+    "siigoId": "b969e2bb-02e4-4b49-9cad-bd2512fb08f0",
+    "siigoNumber": "FV-2-3430",
+    "cufe": null,
+    "siigoStatus": "Sincronizado",
+    "siigoSyncedAt": "2026-12-31T23:56:36.752Z"
   },
   {
     "consecutivo": 3425,
@@ -48141,7 +48156,12 @@
       "codigo": 3,
       "valor": 72000
     },
-    "observaciones": ""
+    "observaciones": "",
+    "siigoId": "dd567621-9c7c-465c-862e-32f40b4395de",
+    "siigoNumber": "FV-2-3431",
+    "cufe": null,
+    "siigoStatus": "Sincronizado",
+    "siigoSyncedAt": "2026-12-31T23:56:38.246Z"
   },
   {
     "consecutivo": 3426,
@@ -48348,7 +48368,12 @@
       "codigo": 3,
       "valor": 96000
     },
-    "observaciones": ""
+    "observaciones": "",
+    "siigoId": "f9eb9ee8-8717-4517-9810-5c2df4214778",
+    "siigoNumber": "FV-2-3432",
+    "cufe": null,
+    "siigoStatus": "Sincronizado",
+    "siigoSyncedAt": "2026-12-31T23:56:40.187Z"
   },
   {
     "consecutivo": 3428,
@@ -48394,7 +48419,12 @@
       "codigo": 3,
       "valor": 177000
     },
-    "observaciones": ""
+    "observaciones": "",
+    "siigoId": "34dd3699-937e-4e9c-b42c-2831c66421f1",
+    "siigoNumber": "FV-2-3433",
+    "cufe": null,
+    "siigoStatus": "Sincronizado",
+    "siigoSyncedAt": "2026-12-31T23:56:43.549Z"
   },
   {
     "consecutivo": 3429,
@@ -48430,7 +48460,12 @@
       "codigo": 3,
       "valor": 67000
     },
-    "observaciones": "Para envío a Cra 39 #71-43 Manrique oriental. Medellín"
+    "observaciones": "Para envío a Cra 39 #71-43 Manrique oriental. Medellín",
+    "siigoId": "71b4ab18-120e-49b7-b086-6457571d1baf",
+    "siigoNumber": "FV-2-3434",
+    "cufe": null,
+    "siigoStatus": "Sincronizado",
+    "siigoSyncedAt": "2026-12-31T23:56:44.621Z"
   },
   {
     "consecutivo": 3430,
@@ -48486,7 +48521,12 @@
       "codigo": 3,
       "valor": 192000
     },
-    "observaciones": ""
+    "observaciones": "",
+    "siigoId": "c2dcd6d0-887b-4526-b0a3-5976c0a131b9",
+    "siigoNumber": "FV-2-3435",
+    "cufe": null,
+    "siigoStatus": "Sincronizado",
+    "siigoSyncedAt": "2026-12-31T23:56:46.144Z"
   },
   {
     "consecutivo": 3431,
@@ -48522,7 +48562,12 @@
       "codigo": 3,
       "valor": 115000.00000000001
     },
-    "observaciones": "Contraentrega"
+    "observaciones": "Contraentrega",
+    "siigoId": "a05398e7-e453-45f3-addc-1ee74d004106",
+    "siigoNumber": "FV-2-3436",
+    "cufe": null,
+    "siigoStatus": "Sincronizado",
+    "siigoSyncedAt": "2026-12-31T23:56:46.943Z"
   },
   {
     "consecutivo": 3432,
@@ -48548,7 +48593,12 @@
       "codigo": 3,
       "valor": 58000
     },
-    "observaciones": ""
+    "observaciones": "",
+    "siigoId": "0e60eb13-8988-4bc6-a553-823312576b34",
+    "siigoNumber": "FV-2-3437",
+    "cufe": null,
+    "siigoStatus": "Sincronizado",
+    "siigoSyncedAt": "2026-12-31T23:56:48.009Z"
   },
   {
     "consecutivo": 3433,
@@ -48606,7 +48656,12 @@
       "codigo": 3,
       "valor": 319000
     },
-    "observaciones": "Para envío a CEHO Katherine Salazar Ciudad : Medellin  Direccion :  Calle 32F # 75C-86 Edificio 3-33 Local 511 Cel 3126450666"
+    "observaciones": "Para envío a CEHO Katherine Salazar Ciudad : Medellin  Direccion :  Calle 32F # 75C-86 Edificio 3-33 Local 511 Cel 3126450666",
+    "siigoId": "3e00c105-f844-4cf8-9965-1b1d3115e340",
+    "siigoNumber": "FV-2-3438",
+    "cufe": null,
+    "siigoStatus": "Sincronizado",
+    "siigoSyncedAt": "2026-12-31T23:56:49.782Z"
   },
   {
     "consecutivo": 3434,
@@ -48696,7 +48751,12 @@
       "codigo": 3,
       "valor": 290000
     },
-    "observaciones": ""
+    "observaciones": "",
+    "siigoId": "0427be48-239a-40d5-b1a6-b7b3359e6b8f",
+    "siigoNumber": "FV-2-3439",
+    "cufe": null,
+    "siigoStatus": "Sincronizado",
+    "siigoSyncedAt": "2026-12-31T23:56:51.330Z"
   },
   {
     "consecutivo": 3435,
@@ -48732,7 +48792,12 @@
       "codigo": 3,
       "valor": 60000
     },
-    "observaciones": "Molido medio grueso"
+    "observaciones": "Molido medio grueso",
+    "siigoId": "a96a8886-400b-4cea-a7c3-4a232c834245",
+    "siigoNumber": "FV-2-3440",
+    "cufe": null,
+    "siigoStatus": "Sincronizado",
+    "siigoSyncedAt": "2026-12-31T23:56:53.181Z"
   },
   {
     "consecutivo": 3436,
@@ -48778,7 +48843,12 @@
       "codigo": 3,
       "valor": 55000
     },
-    "observaciones": ""
+    "observaciones": "",
+    "siigoId": "81d4882d-ec2e-4de1-8391-ce7bfe550c5f",
+    "siigoNumber": "FV-2-3441",
+    "cufe": null,
+    "siigoStatus": "Sincronizado",
+    "siigoSyncedAt": "2026-12-31T23:56:54.868Z"
   },
   {
     "consecutivo": 3437,
@@ -48804,7 +48874,12 @@
       "codigo": 3,
       "valor": 58000
     },
-    "observaciones": ""
+    "observaciones": "",
+    "siigoId": "63564bab-23db-4ed9-b5b0-90ba667b86a3",
+    "siigoNumber": "FV-2-3442",
+    "cufe": null,
+    "siigoStatus": "Sincronizado",
+    "siigoSyncedAt": "2026-12-31T23:56:55.868Z"
   },
   {
     "consecutivo": 3438,
