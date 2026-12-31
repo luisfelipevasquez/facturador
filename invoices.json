@@ -46565,7 +46565,12 @@
       "codigo": 3,
       "valor": 152000
     },
-    "observaciones": ""
+    "observaciones": "",
+    "siigoId": "b2456102-fd86-44b0-8790-c4d5b1cbdd92",
+    "siigoNumber": "FV-2-3403",
+    "cufe": null,
+    "siigoStatus": "Sincronizado",
+    "siigoSyncedAt": "2026-12-31T23:36:57.680Z"
   },
   {
     "consecutivo": 3398,
@@ -46621,7 +46626,12 @@
       "codigo": 3,
       "valor": 169000
     },
-    "observaciones": ""
+    "observaciones": "",
+    "siigoId": "edd2c9a2-53ee-4720-a14f-d8b01f8f1dae",
+    "siigoNumber": "FV-2-3404",
+    "cufe": null,
+    "siigoStatus": "Sincronizado",
+    "siigoSyncedAt": "2026-12-31T23:37:00.164Z"
   },
   {
     "consecutivo": 3399,
@@ -46707,7 +46717,12 @@
       "codigo": 3,
       "valor": 161000
     },
-    "observaciones": "Kit sugerido va en caja pequeña"
+    "observaciones": "Kit sugerido va en caja pequeña",
+    "siigoId": "86c1d4f5-6d4b-4f43-b6ce-ead38588432d",
+    "siigoNumber": "FV-2-3405",
+    "cufe": null,
+    "siigoStatus": "Sincronizado",
+    "siigoSyncedAt": "2026-12-31T23:37:03.435Z"
   },
   {
     "consecutivo": 3400,
@@ -46733,7 +46748,12 @@
       "codigo": 3,
       "valor": 58000
     },
-    "observaciones": "Lo lleva Felipe"
+    "observaciones": "Lo lleva Felipe",
+    "siigoId": "4d7e1b5e-14b9-4dfe-95cc-c4dec442cc1e",
+    "siigoNumber": "FV-2-3406",
+    "cufe": null,
+    "siigoStatus": "Sincronizado",
+    "siigoSyncedAt": "2026-12-31T23:37:04.834Z"
   },
   {
     "consecutivo": 3401,
@@ -46779,7 +46799,12 @@
       "codigo": 3,
       "valor": 89999.99999999999
     },
-    "observaciones": "Ponele un sticker"
+    "observaciones": "Ponele un sticker",
+    "siigoId": "a00d0261-0d5b-4cb4-9371-96f560bb72ce",
+    "siigoNumber": "FV-2-3407",
+    "cufe": null,
+    "siigoStatus": "Sincronizado",
+    "siigoSyncedAt": "2026-12-31T23:37:06.162Z"
   },
   {
     "consecutivo": 3402,
@@ -46817,7 +46842,11 @@
       "codigo": 3,
       "valor": 420000
     },
-    "observaciones": "Enviar dos sachets de cáscara"
+    "observaciones": "Enviar dos sachets de cáscara",
+    "siigoNumber": null,
+    "cufe": null,
+    "siigoStatus": "Sincronizado",
+    "siigoSyncedAt": "2026-12-31T23:37:11.259Z"
   },
   {
     "consecutivo": 3403,
@@ -46929,7 +46958,12 @@
       "codigo": 3,
       "valor": 533000
     },
-    "observaciones": ""
+    "observaciones": "",
+    "siigoId": "8b76d88b-8fcf-4ad3-9925-2ea13ddc6797",
+    "siigoNumber": "FV-2-3409",
+    "cufe": null,
+    "siigoStatus": "Sincronizado",
+    "siigoSyncedAt": "2026-12-31T23:37:24.833Z"
   },
   {
     "consecutivo": 3405,
@@ -46955,7 +46989,12 @@
       "codigo": 3,
       "valor": 76000
     },
-    "observaciones": "Lo lleva Felipe"
+    "observaciones": "Lo lleva Felipe",
+    "siigoId": "3c2da824-a60e-4064-bdc8-c6df366337c3",
+    "siigoNumber": "FV-2-3410",
+    "cufe": null,
+    "siigoStatus": "Sincronizado",
+    "siigoSyncedAt": "2026-12-31T23:37:26.275Z"
   },
   {
     "consecutivo": 3406,
@@ -47031,7 +47070,12 @@
       "codigo": 3,
       "valor": 171000
     },
-    "observaciones": ""
+    "observaciones": "",
+    "siigoId": "c7bc2242-a404-475b-8845-d220878cebbd",
+    "siigoNumber": "FV-2-3411",
+    "cufe": null,
+    "siigoStatus": "Sincronizado",
+    "siigoSyncedAt": "2026-12-31T23:37:28.035Z"
   },
   {
     "consecutivo": 3407,
