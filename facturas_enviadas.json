@@ -1775,8 +1775,11 @@
     "nombre": "Maria Jose Villadiego Beltran",
     "identificacion": "1044921313",
     "total": 88000,
-    "estado": "enviando",
-    "reservado_at": "2027-01-01T00:17:29.613Z"
+    "estado": "enviada",
+    "enviado_at": "2027-01-01T00:18:00.199Z",
+    "siigo_id": "6e441293-037f-41f3-a49e-5c06e59c8506",
+    "siigo_numero": "FV-2-3447",
+    "cufe": ""
   },
   {
     "plataforma": "shopify",
@@ -1787,8 +1790,11 @@
     "nombre": "Katherine Gutierrez",
     "identificacion": "1015425272",
     "total": 83000,
-    "estado": "enviando",
-    "reservado_at": "2027-01-01T00:17:29.614Z"
+    "estado": "enviada",
+    "enviado_at": "2027-01-01T00:18:00.199Z",
+    "siigo_id": "832b6712-ed54-4fad-81e6-7ae685a760d2",
+    "siigo_numero": "FV-2-3448",
+    "cufe": ""
   },
   {
     "plataforma": "shopify",
@@ -1799,8 +1805,11 @@
     "nombre": "John Moreno",
     "identificacion": "1022367825",
     "total": 70000,
-    "estado": "enviando",
-    "reservado_at": "2027-01-01T00:17:29.614Z"
+    "estado": "enviada",
+    "enviado_at": "2027-01-01T00:18:00.200Z",
+    "siigo_id": "9ee551f3-b11d-4fa3-a658-9b5647366e98",
+    "siigo_numero": "FV-2-3449",
+    "cufe": ""
   },
   {
     "plataforma": "shopify",
@@ -1811,8 +1820,11 @@
     "nombre": "Juan Felipe Donado",
     "identificacion": "1018468679",
     "total": 210000,
-    "estado": "enviando",
-    "reservado_at": "2027-01-01T00:17:29.614Z"
+    "estado": "enviada",
+    "enviado_at": "2027-01-01T00:18:00.200Z",
+    "siigo_id": "288873b0-5425-4392-ba9f-5fdc8cbe39e8",
+    "siigo_numero": "FV-2-3450",
+    "cufe": ""
   },
   {
     "plataforma": "shopify",
@@ -1823,8 +1835,11 @@
     "nombre": "Alexander Molina",
     "identificacion": "1077145300",
     "total": 210000,
-    "estado": "enviando",
-    "reservado_at": "2027-01-01T00:17:29.614Z"
+    "estado": "enviada",
+    "enviado_at": "2027-01-01T00:18:00.200Z",
+    "siigo_id": "56d54015-584a-4be2-ac3a-06929dd8f3e3",
+    "siigo_numero": "FV-2-3451",
+    "cufe": ""
   },
   {
     "plataforma": "shopify",
@@ -1835,8 +1850,11 @@
     "nombre": "Oscar Barbosa",
     "identificacion": "79971971",
     "total": 216000,
-    "estado": "enviando",
-    "reservado_at": "2027-01-01T00:17:29.614Z"
+    "estado": "enviada",
+    "enviado_at": "2027-01-01T00:18:00.200Z",
+    "siigo_id": "307fdc8e-5ae8-48fe-856e-2c18bad2da3a",
+    "siigo_numero": "FV-2-3452",
+    "cufe": ""
   },
   {
     "plataforma": "shopify",
@@ -1847,8 +1865,11 @@
     "nombre": "Angel David Vale Mengual",
     "identificacion": "1118881421",
     "total": 68000,
-    "estado": "enviando",
-    "reservado_at": "2027-01-01T00:17:29.614Z"
+    "estado": "enviada",
+    "enviado_at": "2027-01-01T00:18:00.200Z",
+    "siigo_id": "71ab124d-ec12-412d-95f5-985521404097",
+    "siigo_numero": "FV-2-3453",
+    "cufe": ""
   },
   {
     "plataforma": "shopify",
@@ -1859,8 +1880,11 @@
     "nombre": "Carlos Andres Lopez Ramirez",
     "identificacion": "14802380",
     "total": 115000,
-    "estado": "enviando",
-    "reservado_at": "2027-01-01T00:17:29.614Z"
+    "estado": "enviada",
+    "enviado_at": "2027-01-01T00:18:00.200Z",
+    "siigo_id": "a6e9fc87-ab12-4da0-92f3-7fbd960dea57",
+    "siigo_numero": "FV-2-3454",
+    "cufe": ""
   },
   {
     "plataforma": "shopify",
@@ -1871,8 +1895,11 @@
     "nombre": "Abner Martínez",
     "identificacion": "1067946295",
     "total": 93000,
-    "estado": "enviando",
-    "reservado_at": "2027-01-01T00:17:29.614Z"
+    "estado": "enviada",
+    "enviado_at": "2027-01-01T00:18:00.200Z",
+    "siigo_id": "ffee32a4-88a3-434b-8c25-4215d2a5df75",
+    "siigo_numero": "FV-2-3455",
+    "cufe": ""
   },
   {
     "plataforma": "shopify",
@@ -1883,8 +1910,11 @@
     "nombre": "Fernando Diaz Acero",
     "identificacion": "80410833",
     "total": 251000,
-    "estado": "enviando",
-    "reservado_at": "2027-01-01T00:17:29.614Z"
+    "estado": "enviada",
+    "enviado_at": "2027-01-01T00:18:00.200Z",
+    "siigo_id": "5ea21fed-8648-4cd7-bb22-9280df2c117a",
+    "siigo_numero": "FV-2-3456",
+    "cufe": ""
   },
   {
     "plataforma": "shopify",
@@ -1895,8 +1925,11 @@
     "nombre": "Carlos Andres Lopez Ramirez",
     "identificacion": "14802380",
     "total": 233000,
-    "estado": "enviando",
-    "reservado_at": "2027-01-01T00:17:29.614Z"
+    "estado": "enviada",
+    "enviado_at": "2027-01-01T00:18:00.200Z",
+    "siigo_id": "b56c0989-8409-4af0-b60a-1b1641b5cfb5",
+    "siigo_numero": "FV-2-3457",
+    "cufe": ""
   },
   {
     "plataforma": "shopify",
@@ -1907,8 +1940,11 @@
     "nombre": "Diego Fernando Prada Romero",
     "identificacion": "1130266716",
     "total": 114000,
-    "estado": "enviando",
-    "reservado_at": "2027-01-01T00:17:29.614Z"
+    "estado": "enviada",
+    "enviado_at": "2027-01-01T00:18:00.200Z",
+    "siigo_id": "4d1da507-1a28-4814-ae45-3f5e5348141a",
+    "siigo_numero": "FV-2-3458",
+    "cufe": ""
   },
   {
     "plataforma": "shopify",
@@ -1919,8 +1955,11 @@
     "nombre": "Kevin Semmler",
     "identificacion": "1098774988",
     "total": 210000,
-    "estado": "enviando",
-    "reservado_at": "2027-01-01T00:17:29.614Z"
+    "estado": "enviada",
+    "enviado_at": "2027-01-01T00:18:00.200Z",
+    "siigo_id": "2a7bebab-b123-4982-b5c5-ab910212b3c8",
+    "siigo_numero": "FV-2-3459",
+    "cufe": ""
   },
   {
     "plataforma": "shopify",
@@ -1931,8 +1970,11 @@
     "nombre": "Luis Roberto Jimenez Artera",
     "identificacion": "1002011600",
     "total": 90000,
-    "estado": "enviando",
-    "reservado_at": "2027-01-01T00:17:29.614Z"
+    "estado": "enviada",
+    "enviado_at": "2027-01-01T00:18:00.200Z",
+    "siigo_id": "91ccb908-e2cf-4e11-aabb-9e3f2ed3b8a3",
+    "siigo_numero": "FV-2-3460",
+    "cufe": ""
   },
   {
     "plataforma": "shopify",
@@ -1943,8 +1985,11 @@
     "nombre": "Samuel Castro Granados",
     "identificacion": "1025535538",
     "total": 201000,
-    "estado": "enviando",
-    "reservado_at": "2027-01-01T00:17:29.614Z"
+    "estado": "enviada",
+    "enviado_at": "2027-01-01T00:18:00.200Z",
+    "siigo_id": "f8e40cd9-1146-469b-88a3-66a03264489d",
+    "siigo_numero": "FV-2-3461",
+    "cufe": ""
   },
   {
     "plataforma": "shopify",
@@ -1955,8 +2000,11 @@
     "nombre": "Nicolás Gaitán",
     "identificacion": "1015404451",
     "total": 98000,
-    "estado": "enviando",
-    "reservado_at": "2027-01-01T00:17:29.614Z"
+    "estado": "enviada",
+    "enviado_at": "2027-01-01T00:18:00.200Z",
+    "siigo_id": "fa97abe1-bd2f-4732-8e8a-6de6715010fe",
+    "siigo_numero": "FV-2-3462",
+    "cufe": ""
   },
   {
     "plataforma": "shopify",
@@ -1967,8 +2015,11 @@
     "nombre": "Sandra Milena Puerta Vásquez",
     "identificacion": "1020424521",
     "total": 79000,
-    "estado": "enviando",
-    "reservado_at": "2027-01-01T00:17:29.614Z"
+    "estado": "enviada",
+    "enviado_at": "2027-01-01T00:18:00.200Z",
+    "siigo_id": "a4e9b890-1d60-477d-b63f-9122f120d8e8",
+    "siigo_numero": "FV-2-3463",
+    "cufe": ""
   },
   {
     "plataforma": "shopify",
@@ -1979,8 +2030,11 @@
     "nombre": "Alejandra Arboleda",
     "identificacion": "1017237696",
     "total": 230000,
-    "estado": "enviando",
-    "reservado_at": "2027-01-01T00:17:29.614Z"
+    "estado": "enviada",
+    "enviado_at": "2027-01-01T00:18:00.200Z",
+    "siigo_id": "3dfb3a2f-8d3c-42d6-a280-da60b8bda3da",
+    "siigo_numero": "FV-2-3464",
+    "cufe": ""
   },
   {
     "plataforma": "shopify",
@@ -1991,8 +2045,11 @@
     "nombre": "Julián Cardona Roldán",
     "identificacion": "1037646726",
     "total": 157000,
-    "estado": "enviando",
-    "reservado_at": "2027-01-01T00:17:29.614Z"
+    "estado": "enviada",
+    "enviado_at": "2027-01-01T00:18:00.200Z",
+    "siigo_id": "7e65994f-d27c-4228-a56f-141ca5a24762",
+    "siigo_numero": "FV-2-3465",
+    "cufe": ""
   },
   {
     "plataforma": "shopify",
@@ -2003,8 +2060,11 @@
     "nombre": "German Eduardo Gonzalez Torres",
     "identificacion": "1013657702",
     "total": 118000,
-    "estado": "enviando",
-    "reservado_at": "2027-01-01T00:17:29.614Z"
+    "estado": "enviada",
+    "enviado_at": "2027-01-01T00:18:00.200Z",
+    "siigo_id": "6eedcbdc-18e0-409d-8b13-9361c53e82fa",
+    "siigo_numero": "FV-2-3466",
+    "cufe": ""
   },
   {
     "plataforma": "shopify",
@@ -2015,7 +2075,10 @@
     "nombre": "Mery Sandoval",
     "identificacion": "765897",
     "total": 73000,
-    "estado": "enviando",
-    "reservado_at": "2027-01-01T00:17:29.614Z"
+    "estado": "enviada",
+    "enviado_at": "2027-01-01T00:18:00.200Z",
+    "siigo_id": "c5c3bd43-e5a6-488e-9101-8ce299504aed",
+    "siigo_numero": "FV-2-3467",
+    "cufe": ""
   }
 ]
