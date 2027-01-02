@@ -3918,5 +3918,21 @@
     "Teléfono móvil de contacto": "641 52 32 30",
     "Estado": "Activo",
     "siigoId": "4a736bdc-976a-44a7-b2bd-e7459bf1f35f"
+  },
+  {
+    "Nombre tercero": "Diego Arturo Ruiz Pérez",
+    "Tipo de identificación": "13",
+    "Identificación": "1136880561",
+    "Dirección": "Cra 56 #96-115 Ed. Tempus Apto 3-A",
+    "Ciudad": "Barranquilla",
+    "Código departamento": "08",
+    "Código ciudad": "08001",
+    "Teléfono.": "3007924402",
+    "Correo electrónico": "diegoruizp.11@gmail.com",
+    "Nombres contacto": "Diego Arturo",
+    "Teléfono de oficina contacto": null,
+    "Teléfono móvil de contacto": "3007924402",
+    "Estado": "Activo",
+    "siigoId": "bdc4d883-7ac4-4291-ad16-435e00701fbb"
   }
 ]
